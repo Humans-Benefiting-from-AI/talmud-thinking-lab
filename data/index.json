@@ -1,0 +1,70 @@
+{
+  "sugyot": [
+    {
+      "id": "kiddushin-30b-31a",
+      "ref": "Kiddushin 30b–31a",
+      "title": "Three Partners & Why the Torah Flips the Order",
+      "file": "data/kiddushin-30b-31a.json"
+    },
+    {
+      "id": "kiddushin-31a",
+      "ref": "Kiddushin 31a–31b",
+      "title": "How Far Does Honor Go? Dama ben Netina & Attitude vs. Action",
+      "file": "data/kiddushin-31a.json"
+    },
+    {
+      "id": "kiddushin-31b-life-death",
+      "ref": "Kiddushin 31b (Stories & After Death)",
+      "title": "Impossible Demands & Honoring a Parent After Death",
+      "file": "data/kiddushin-31b-life-death.json"
+    },
+    {
+      "id": "kiddushin-31b",
+      "ref": "Kiddushin 31b",
+      "title": "Mora and Kibud: What Do They Require?",
+      "file": "data/kiddushin-31b.json"
+    },
+    {
+      "id": "kiddushin-32a",
+      "ref": "Kiddushin 32a",
+      "title": "Correcting a Parent, Competing Mitzvot, and Waiving Honor",
+      "file": "data/kiddushin-32a.json"
+    },
+    {
+      "id": "kiddushin-32b",
+      "ref": "Kiddushin 32b",
+      "title": "Waiving Honor Across Roles & Standing for Elders",
+      "file": "data/kiddushin-32b.json"
+    },
+    {
+      "id": "bava-metzia-32a",
+      "ref": "Bava Metzia 32a & Yevamot 5b",
+      "title": "When a Parent Tells You to Violate the Torah",
+      "file": "data/bava-metzia-32a.json"
+    },
+    {
+      "id": "bava-metzia-33a",
+      "ref": "Bava Metzia 33a",
+      "title": "Father vs. Teacher: Who Comes First?",
+      "file": "data/bava-metzia-33a.json"
+    },
+    {
+      "id": "ketubot-103a",
+      "ref": "Ketubot 103a",
+      "title": "Step-Parents, Older Siblings & Rabbi's Deathbed Charge",
+      "file": "data/ketubot-103a.json"
+    },
+    {
+      "id": "sanhedrin-84b",
+      "ref": "Sanhedrin 84b",
+      "title": "Boundaries of Harm & Medical Care for a Parent",
+      "file": "data/sanhedrin-84b.json"
+    },
+    {
+      "id": "chullin-142a",
+      "ref": "Chullin 142a & Kiddushin 39b",
+      "title": "Length of Days, Theodicy & the Broken Ladder",
+      "file": "data/chullin-142a.json"
+    }
+  ]
+}

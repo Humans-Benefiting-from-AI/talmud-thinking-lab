@@ -1,0 +1,257 @@
+{
+  "id": "kiddushin-31b-life-death",
+  "ref": "Kiddushin 31b (Stories & After Death)",
+  "title": "Impossible Demands & Honoring a Parent After Death",
+  "subtitle": "Kiddushin 31b (Rabbi Tarfon, Rav Assi & After Death)",
+  "sefariaUrl": "https://www.sefaria.org/Kiddushin.31b",
+  "compiledAt": "2026-12-28",
+  "sourceText": {
+    "refLabel": "Talmud Bavli, Kiddushin 31b",
+    "segments": [
+      {
+        "phraseKey": "tarfon",
+        "he": "רַבִּי טַרְפוֹן הֲוָה לֵיהּ הָהִיא אִמָּא דְּכֹל אֵימַת דַּהֲוָת בָּעֲיָא לְמֵיסֵק לְפוּרְיָא גָּחִין וּסְלִיק לַהּ... אֲתָא וְקָא מִשְׁתַּבַּח בֵּי מִדְרְשָׁא. אָמְרֵי לֵיהּ: עֲדָיִין לֹא הִגַּעְתָּ לַחֲצִי כִּיבּוּד."
+      },
+      {
+        "phraseKey": "rav-assi",
+        "he": "רַב אַסִּי הֲוָה לֵיהּ הָהִיא אִמָּא זְקֵינָה. אֲמַרָה לֵיהּ: בָּעֲיָנָא תַּכְשִׁיטִין. עֲבַד לַהּ. בָּעֲיָנָא גַּבְרָא: נְיעַיֵּין לָךְ. בָּעֲיָנָא גַּבְרָא דְּשַׁפִּיר כְּוָתָךְ, שַׁבְקַהּ וַאֲזַל לְאַרְעָא דְיִשְׂרָאֵל.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "life-and-death",
+        "he": "תָּנוּ רַבָּנַן: מְכַבְּדוֹ בְּחַיָּיו, וּמְכַבְּדוֹ בְּמוֹתוֹ.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "in-life",
+        "he": "בְּחַיָּיו כֵּיצַד? הַנִּשְׁמָע בִּדְבַר אָבִיו לְמָקוֹם, לֹא יֹאמַר: ״שַׁלְּחוּנִי בִּשְׁבִיל עַצְמִי״... אֶלָּא כּוּלְּהוּ: ״בִּשְׁבִיל אַבָּא״."
+      },
+      {
+        "phraseKey": "after-death",
+        "he": "בְּמוֹתוֹ כֵּיצַד? הָיָה אוֹמֵר דָּבָר שְׁמוּעָה מִפִּיו, לֹא יֹאמַר: ״כָּךְ אָמַר אַבָּא״, אֶלָּא: ״כָּךְ אָמַר אַבָּא מָרִי, הֲרֵינִי כַּפָּרַת מִשְׁכָּבוֹ״. וְהָנֵי מִילֵּי תּוֹךְ שְׁנֵים עָשָׂר חֹדֶשׁ, מִכָּאן וְאֵילָךְ אוֹמֵר: ״זִכְרוֹנוֹ לִבְרָכָה לְחַיֵּי הָעוֹלָם הַבָּא״.",
+        "lineBreakBefore": true
+      }
+    ]
+  },
+  "phrases": {
+    "tarfon": {
+      "he": "אֲתָא וְקָא מִשְׁתַּבַּח בֵּי מִדְרְשָׁא. אָמְרֵי לֵיהּ: עֲדָיִין לֹא הִגַּעְתָּ לַחֲצִי כִּיבּוּד.",
+      "translit": "Ata v'ka mishtabeach bei midrasha. Amrei lei: adain lo higata la'chatzi kibud.",
+      "literal": "He came and boasted in the study hall. They said to him: You have not yet reached half of honor.",
+      "nuance": "Mishtabeach (מִשְׁתַּבַּח) carries the sense of congratulating oneself. The sages push back not because Rabbi Tarfon did too little physically, but because honor is never a finished trophy you boast about.",
+      "moveId": 1,
+      "moveName": "Move 1: Why Push Back on Extreme Service?"
+    },
+    "rav-assi": {
+      "he": "בָּעֲיָנָא גַּבְרָא דְּשַׁפִּיר כְּוָתָךְ, שַׁבְקַהּ וַאֲזַל לְאַרְעָא דְיִשְׂרָאֵל.",
+      "translit": "Ba'ayana gavra d'shapir k'vatach, shavkah va'azal l'Ar'a d'Yisrael.",
+      "literal": "I want a husband as handsome as you—he left her and went to the Land of Israel.",
+      "nuance": "Notice the escalation: jewelry (he buys it), a husband (he offers to look), a husband as handsome as you (an impossible demand signaling cognitive decline). Leaving her is recorded without condemnation—setting the precedent for Rambam's ruling on impaired parents.",
+      "moveId": 2,
+      "moveName": "Move 2: Probe the Escalating Spectrum"
+    },
+    "life-and-death": {
+      "he": "מְכַבְּדוֹ בְּחַיָּיו, וּמְכַבְּדוֹ בְּמוֹתוֹ.",
+      "translit": "Mechabdo b'chayav, u'mechabdo b'moto.",
+      "literal": "One honors him in his life, and honors him in his death.",
+      "nuance": "If kibud were only feeding and clothing, it would end at death. Extending kibud 'b'moto' proves honor also lives in how a child speaks and carries a parent's name.",
+      "moveId": 3,
+      "moveName": "Move 3: Honor in Life vs. Honor After Death"
+    },
+    "in-life": {
+      "he": "לֹא יֹאמַר: ״שַׁלְּחוּנִי בִּשְׁבִיל עַצְמִי״... אֶלָּא כּוּלְּהוּ: ״בִּשְׁבִיל אַבָּא״.",
+      "translit": "Lo yomar 'shalchuni bi'shvil atzmi'... ela kulhu 'bi'shvil Abba.'",
+      "literal": "He should not say 'send me on my own account'... rather all of them: 'for my father's sake.'",
+      "nuance": "When a father's reputation opens doors, claiming the courtesy 'for myself' erases the parent's standing; attributing it 'for Father' keeps the parent's honor visible in public.",
+      "moveId": 3,
+      "moveName": "Move 3: Honor in Life vs. Honor After Death"
+    },
+    "after-death": {
+      "he": "״כָּךְ אָמַר אַבָּא מָרִי, הֲרֵינִי כַּפָּרַת מִשְׁכָּבוֹ״... תּוֹךְ שְׁנֵים עָשָׂר חֹדֶשׁ, מִכָּאן וְאֵילָךְ אוֹמֵר: ״זִכְרוֹנוֹ לִבְרָכָה לְחַיֵּי הָעוֹלָם הַבָּא״.",
+      "translit": "Kach amar Abba Mari, hareini kaparat mishkavo... toch shneim asar chodesh, mi'kan v'eilach: zichrono li'vrachah...",
+      "literal": "Thus said my father, my master, may I be an atonement for his resting place (within 12 months); thereafter: may his memory be for a blessing for the life of the World to Come.",
+      "nuance": "Notice the time boundary (12 months): speech shifts from active atonement during the year of judgment to lasting blessing afterward.",
+      "moveId": 4,
+      "moveName": "Move 4: Time Boundaries in Grief & Memory"
+    }
+  },
+  "moves": [
+    {
+      "id": 1,
+      "shortTitle": "Question the Pushback",
+      "title": "Rabbi Tarfon Bent Down as a Stepstool — Why Did the Sages Push Back?",
+      "kicker": "Move 1 · Beyond Self-Congratulation",
+      "hebrew": "גָּחִין וּסְלִיק לַהּ... אֲתָא וְקָא מִשְׁתַּבַּח בֵּי מִדְרְשָׁא. אָמְרֵי לֵיהּ: עֲדָיִין לֹא הִגַּעְתָּ לַחֲצִי כִּיבּוּד.",
+      "translit": "Gachin u'salik lah... ata v'ka mishtabeach bei midrasha. Amrei lei: adain lo higata la'chatzi kibud.",
+      "english": "He bent down so his mother could climb onto her bed—then came praising himself in the study hall. They told him: You have not yet reached half of honor.",
+      "nuance": "The Gemara specifically mentions 'ka mishtabeach' (he came boasting/praising himself) before reporting the sages' sharp reply.",
+      "intro": {
+        "explorer": "Rabbi Tarfon literally got down on his hands and knees so his mother could step onto his back to get into bed! When he bragged about it in the study hall, his colleagues said: 'You haven't even reached HALF of honor!' Why did they say that?",
+        "student": "Rabbi Tarfon performs extraordinary physical service, yet the study hall deflates his pride. Ask what the sages are correcting.",
+        "deep": "Interrogate the juxtaposition of 'ka mishtabeach' (self-praise) and 'adain lo higata la'chatzi kibud' (not even half)."
+      },
+      "widgetType": "choice",
+      "widgetPrompt": {
+        "explorer": "Why did the sages push back on Rabbi Tarfon instead of applauding him?",
+        "student": "What is the sages' reply targeting in Rabbi Tarfon's story?",
+        "deep": "What conceptual critique underlies 'adain lo higata la'chatzi kibud'?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Because bending down to help a mother into bed is forbidden.",
+          "feedback": "Not at all—helping a parent physically is a core act of kibud."
+        },
+        {
+          "id": "b",
+          "text": "Because treating honor as a finished achievement you boast about misses how deep the obligation runs—especially under real emotional strain (like a parent throwing a purse into the sea).",
+          "good": true,
+          "feedback": "Yes. Performing dramatic acts on your own terms is easier than maintaining quiet restraint when a parent pushes your patience to the limit."
+        },
+        {
+          "id": "c",
+          "text": "Because Rabbi Tarfon was supposed to pay someone else to help her.",
+          "feedback": "The sages immediately contrast his act with enduring a parent throwing a purse into the sea without shaming them—showing the issue is depth of restraint, not outsourcing."
+        }
+      ],
+      "insight": "Dramatic acts of service can still feed the ego. The Gemara distinguishes visible heroics from quiet, unglamorous restraint.",
+      "reflectPrompt": "When does doing something generous for a parent risk becoming more about feeling good about yourself than about their dignity?",
+      "toolkitQuestion": "When a text deflates an apparently heroic act, what subtle flaw or deeper standard is it exposing?"
+    },
+    {
+      "id": 2,
+      "shortTitle": "Probe the Escalation",
+      "title": "Rav Assi's Elderly Mother: Where Does Compliance Hit a Wall?",
+      "kicker": "Move 2 · Testing Limits Under Cognitive Decline",
+      "hebrew": "בָּעֲיָנָא תַּכְשִׁיטִין. עֲבַד לַהּ. בָּעֲיָנָא גַּבְרָא: נְיעַיֵּין לָךְ. בָּעֲיָנָא גַּבְרָא דְּשַׁפִּיר כְּוָתָךְ, שַׁבְקַהּ וַאֲזַל לְאַרְעָא דְיִשְׂרָאֵל.",
+      "translit": "Ba'ayana tachshitin — avad lah. Ba'ayana gavra — ne'ayein lach. Ba'ayana gavra d'shapir k'vatach — shavkah...",
+      "english": "'I want jewelry'—he got it for her. 'I want a husband'—'I will look for one.' 'I want a husband as handsome as you'—he left her and went to the Land of Israel.",
+      "nuance": "Look at the three-step escalation: each request moves further from what a child can realistically provide, until Rav Assi realizes staying is no longer sustainable. Even afterward, when he hears she is following him, he asks Rabbi Yochanan whether he may leave Israel to meet her—showing ongoing care despite the boundary.",
+      "intro": {
+        "explorer": "Rav Assi had a very elderly mother whose mind was slipping. Look at the three things she asked for, one after another, and see where Rav Assi kept saying yes—and where he finally realized he could not fix it.",
+        "student": "Trace the three-step escalation in Rav Assi's story. Notice that he does not walk away at the first hard request—he steps back only when the demands become impossible to fulfill.",
+        "deep": "Examine the three-tier escalation in Rav Assi's story, which later halakhah (Rambam, Mamrim 6:10) cites as the paradigm for caring for a parent whose mind has become impaired."
+      },
+      "widgetType": "spectrum",
+      "widgetPrompt": {
+        "explorer": "Click each stage to see how Rav Assi responded as the requests shifted from doable to impossible.",
+        "student": "Inspect each level of the mother's requests and Rav Assi's calibrated response.",
+        "deep": "Trace the threshold between fulfillable care, good-faith effort, and impossible demand."
+      },
+      "spectrum": [
+        { "id": "ra1", "level": "Request 1 (Doable)", "title": "'I want jewelry'", "desc": "Concrete and fulfillable—Rav Assi immediately gets it for her (avad lah)." },
+        { "id": "ra2", "level": "Request 2 (Hard but Real)", "title": "'I want a husband'", "desc": "Unusual for an elderly mother, yet he treats her with dignity and says 'I will look into it for you' (ne'ayein lach)." },
+        { "id": "ra3", "level": "Request 3 (Impossible)", "title": "'A husband as handsome as you'", "desc": "Signals that no effort can satisfy the demand—Rav Assi steps back and leaves for Israel, yet still seeks to go out to meet her when he hears she is coming." }
+      ],
+      "spectrumNote": "Notice the balance: patient accommodation as long as possible, honest recognition when a boundary is unavoidable, and grief rather than indifference when he later learns her coffin is arriving.",
+      "insight": "Talmudic realism does not pretend every parent-child situation has a painless solution. Rav Assi's story shows patience first, then a necessary boundary when cognitive decline makes direct fulfillment impossible.",
+      "reflectPrompt": "What does Rav Assi's final line ('Had I known it was her coffin, I would not have gone out') reveal about the tension between competing obligations?",
+      "toolkitQuestion": "When a story escalates through three stages, what exact threshold changes the appropriate response?"
+    },
+    {
+      "id": 3,
+      "shortTitle": "Life vs. After Death",
+      "title": "How Can You Honor a Parent Who Is No Longer Alive?",
+      "kicker": "Move 3 · Operationalizing Words & Memory",
+      "hebrew": "מְכַבְּדוֹ בְּחַיָּיו, וּמְכַבְּדוֹ בְּמוֹתוֹ.",
+      "translit": "Mechabdo b'chayav, u'mechabdo b'moto.",
+      "english": "One honors a parent in their life, and honors them after their death.",
+      "nuance": "Both examples in this Baraita—during life ('for my father's sake') and after death ('thus said my father, my master...')—center on SPEECH. Honor is not only physical service; it is how you represent a parent's name in public.",
+      "intro": {
+        "explorer": "If honoring parents meant only bringing them food and coats, it would end when they die. Yet the Talmud says you honor a parent BOTH in life and after death! Sort these everyday speech habits to see how.",
+        "student": "Notice how the Baraita defines honoring in life and after death through specific ways of speaking. Classify each case below.",
+        "deep": "Operationalize the Baraita's speech-based rules for kibud b'chayav and kibud b'moto across these four cases."
+      },
+      "widgetType": "sorter",
+      "widgetPrompt": {
+        "explorer": "Sort each example into 'Honor in Life', 'Honor After Death', or 'Fails Honor'.",
+        "student": "Classify each speech act according to the Baraita on Kiddushin 31b.",
+        "deep": "Evaluate each phrasing under the rules of mechabdo b'chayav u'b'moto."
+      },
+      "buckets": [
+        { "value": "life", "label": "Honor in Life" },
+        { "value": "death", "label": "Honor After Death" },
+        { "value": "fail", "label": "Fails Honor" }
+      ],
+      "scenarios": [
+        {
+          "id": "ld1",
+          "arena": "Public Speech (Life)",
+          "text": "When your parent's good name gets you help in town, you say 'Please help me for my father's sake' rather than 'for my own sake.'",
+          "expected": "life",
+          "note": "Keeps the parent's reputation visible rather than claiming their goodwill as your own."
+        },
+        {
+          "id": "ld2",
+          "arena": "Quoting (First 12 Months)",
+          "text": "Within 12 months of a parent's passing, you quote their teaching saying: 'Thus said my father, my master, may I be an atonement for his resting place.'",
+          "expected": "death",
+          "note": "Exact formula prescribed for the first 12 months after a parent's death."
+        },
+        {
+          "id": "ld3",
+          "arena": "Quoting (After 12 Months)",
+          "text": "Years later, you quote your parent saying: 'Thus said my mother, may her memory be for a blessing for the life of the World to Come.'",
+          "expected": "death",
+          "note": "Matches the Baraita's post-12-month formula (zichrono/ah li'vrachah l'chayei ha'olam haba)."
+        },
+        {
+          "id": "ld4",
+          "arena": "Casual Quoting",
+          "text": "After a parent passes, you casually quote them as 'Dad said X' with no mark of honor or blessing.",
+          "expected": "fail",
+          "note": "The Baraita specifically says 'lo yomar kach amar Abba'—add a phrase of honor when invoking a deceased parent's words."
+        }
+      ],
+      "insight": "Honor does not end when physical caregiving ends. How you carry a parent's name, credit their standing, and quote their wisdom keeps kibud alive in speech and memory.",
+      "reflectPrompt": "Notice also the next line on 31b (Mar bar Rav Ashi): a sage calls his own father 'Abba Mari,' while the public spokesperson says 'Rav Ashi.' Why does the same person use different words depending on who is speaking?",
+      "toolkitQuestion": "How does an obligation transform—rather than disappear—when the physical conditions change?"
+    },
+    {
+      "id": 4,
+      "shortTitle": "Human Reality & Scope",
+      "title": "From Caregiving to Memory — And Textual Boundaries",
+      "kicker": "Move 4 · Synthesis & Discipline",
+      "hebrew": "תּוֹךְ שְׁנֵים עָשָׂר חֹדֶשׁ, מִכָּאן וְאֵילָךְ",
+      "translit": "Toch shneim asar chodesh, mi'kan v'eilach.",
+      "english": "Within twelve months... from then onward.",
+      "nuance": "The 12-month marker acknowledges that grief and honor evolve over time rather than staying frozen in one mode.",
+      "intro": {
+        "explorer": "Look at how this section of Kiddushin 31b spans the toughest chapters of family life—from aging and memory loss to honoring a parent after death. Review the stages and do the discipline check.",
+        "student": "Trace the arc across these Kiddushin 31b passages, then check what they leave to other sources.",
+        "deep": "Synthesize the late-life and post-mortem honor rules on 31b and confirm their scope limits."
+      },
+      "widgetType": "arc",
+      "widgetPrompt": {
+        "explorer": "Click through the three stages, then answer the True/False question.",
+        "student": "Review the arc and complete the scope discipline check.",
+        "deep": "Verify the progression and textual boundaries of this section."
+      },
+      "stages": [
+        {
+          "id": "st1",
+          "label": "1. Humility in Service",
+          "title": "Rabbi Tarfon",
+          "desc": "Even extraordinary physical care does not turn kibud into a badge to boast about."
+        },
+        {
+          "id": "st2",
+          "label": "2. Aging & Limits",
+          "title": "Rav Assi",
+          "desc": "When cognitive decline produces impossible demands, a child accommodates as far as possible and then recognizes a real human limit."
+        },
+        {
+          "id": "st3",
+          "label": "3. Ongoing Legacy",
+          "title": "Honoring After Death",
+          "desc": "Honor continues in speech, attribution, and memory—shifting from active atonement in the first year to enduring blessing afterward."
+        }
+      ],
+      "scopeQuestion": "True or False: Rav Assi's story proves that if an elderly parent becomes difficult, a child has no further responsibility to arrange care for them.",
+      "scopeAnswer": "False. Later halakhah (such as Rambam, Hilkhot Mamrim 6:10) rules that when a child can no longer handle a mentally impaired parent directly, they must still arrange for others to care for them properly—leaving direct friction does not mean abandoning care.",
+      "insight": "A careful reader sees both the compassion in Rav Assi's boundary and the ongoing duty of care that the wider halakhic tradition builds around it.",
+      "reflectPrompt": "Which of these three moments—humility in service, boundaries in aging, or honoring in memory—feels most relevant to families today?",
+      "toolkitQuestion": "What ongoing responsibility remains even when direct personal fulfillment hits a limit?"
+    }
+  ]
+}

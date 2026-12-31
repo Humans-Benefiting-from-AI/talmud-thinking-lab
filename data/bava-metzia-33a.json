@@ -1,0 +1,188 @@
+{
+  "id": "bava-metzia-33a",
+  "ref": "Bava Metzia 33a",
+  "title": "Father vs. Teacher: Who Comes First?",
+  "subtitle": "Bava Metzia 33a (Lost Object, Burden & Ransom)",
+  "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.33a",
+  "compiledAt": "2026-12-28",
+  "sourceText": {
+    "refLabel": "Talmud Bavli, Bava Metzia 33a",
+    "segments": [
+      {
+        "phraseKey": "own-first",
+        "prefixHe": "מַתְנִי׳: ",
+        "he": "אֲבֵדָתוֹ וַאֲבֵדַת אָבִיו – אֲבֵדָתוֹ קוֹדֶמֶת. אֲבֵדָתוֹ וַאֲבֵדַת רַבּוֹ – שֶׁלּוֹ קוֹדֵם."
+      },
+      {
+        "phraseKey": "father-vs-teacher",
+        "he": "אֲבֵדַת אָבִיו וַאֲבֵדַת רַבּוֹ – שֶׁל רַבּוֹ קוֹדֶמֶת, שֶׁאָבִיו הֱבִיאוֹ לָעוֹלָם הַזֶּה, וְרַבּוֹ שֶׁלִּמְּדוֹ חׇכְמָה מְבִיאוֹ לְחַיֵּי הָעוֹלָם הַבָּא. וְאִם אָבִיו חָכָם – שֶׁל אָבִיו קוֹדֶמֶת.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "burden-ransom",
+        "he": "הָיָה אָבִיו וְרַבּוֹ נוֹשְׂאִין מַשּׂאוֹי – מַנִּיחַ אֶת שֶׁל רַבּוֹ, וְאַחַר כָּךְ מַנִּיחַ אֶת שֶׁל אָבִיו. הָיָה אָבִיו וְרַבּוֹ בְּבֵית הַשְּׁבִי – פּוֹדֶה אֶת רַבּוֹ, וְאַחַר כָּךְ פּוֹדֶה אֶת אָבִיו. וְאִם אָבִיו חָכָם – פּוֹדֶה אֶת אָבִיו, וְאַחַר כָּךְ פּוֹדֶה אֶת רַבּוֹ.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "rav-warning",
+        "he": "אָמַר קְרָא: ״אֶפֶס כִּי לֹא יִהְיֶה בְּךָ אֶבְיוֹן״, שֶׁלְּךָ קוֹדֵם לְשֶׁל כׇּל אָדָם. וְאָמַר רַב יְהוּדָה אָמַר רַב: כׇּל הַמְקַיֵּים בְּעַצְמוֹ כָּךְ, סוֹף בָּא לִידֵי כָּךְ.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "rav-muvhak",
+        "he": "וּלְעִנְיַן אֲבֵדָה בִּמְקוֹם אָבִיו, אֵינָן חוֹזְרִין אֶלָּא לְרַבּוֹ מוּבְהָק.",
+        "lineBreakBefore": true
+      }
+    ]
+  },
+  "phrases": {
+    "own-first": {
+      "he": "אֲבֵדָתוֹ וַאֲבֵדַת אָבִיו – אֲבֵדָתוֹ קוֹדֶמֶת.",
+      "translit": "Avedato v'avedat aviv — avedato kodemet.",
+      "literal": "His own lost item and his father's lost item—his own comes first.",
+      "nuance": "Legally, you are not required to absorb a direct financial loss to save someone else's property—even a parent's. Yet Rav immediately adds a chilling moral warning right below!",
+      "moveId": 1,
+      "moveName": "Move 1: Legal Right vs. Moral Character"
+    },
+    "father-vs-teacher": {
+      "he": "שֶׁאָבִיו הֱבִיאוֹ לָעוֹלָם הַזֶּה, וְרַבּוֹ שֶׁלִּמְּדוֹ חׇכְמָה מְבִיאוֹ לְחַיֵּי הָעוֹלָם הַבָּא. וְאִם אָבִיו חָכָם – שֶׁל אָבִיו קוֹדֶמֶת.",
+      "translit": "She'aviv hevi'o la'olam ha'zeh, v'rabo she'limdo chochmah mevi'o l'chayei ha'olam haba. V'im aviv chacham — shel aviv kodemet.",
+      "literal": "For his father brought him into this world, while his teacher who taught him wisdom brings him to the World to Come. Yet if his father is a scholar, his father's comes first.",
+      "nuance": "Look closely at the closing clause ('v'im aviv chacham'): the father does NOT even have to be the child's own teacher! Being a scholar tips the scale back to the father—showing how finely calibrated the priority is.",
+      "moveId": 2,
+      "moveName": "Move 2: Test the Tie-Breaker Condition"
+    },
+    "burden-ransom": {
+      "he": "נוֹשְׂאִין מַשּׂאוֹי... בְּבֵית הַשְּׁבִי",
+      "translit": "Nos'in masoi... b'veit ha'shevi.",
+      "literal": "Carrying a heavy burden... in captivity.",
+      "nuance": "The Mishnah escalates across three stakes: lost property -> physical strain -> captivity/ransom. Repeating the rule across all three proves it isn't limited to minor inconveniences.",
+      "moveId": 2,
+      "moveName": "Move 2: Test the Tie-Breaker Condition"
+    },
+    "rav-warning": {
+      "he": "כׇּל הַמְקַיֵּים בְּעַצְמוֹ כָּךְ, סוֹף בָּא לִידֵי כָּךְ.",
+      "translit": "Kol ha'mekayem b'atzmo kach, sof ba l'idei kach.",
+      "literal": "Anyone who strictly enforces this rule for himself will end up coming to poverty himself.",
+      "nuance": "Rav separates 'strictly permitted by law' (your own lost property comes first) from 'how a generous human being actually lives.' Enforcing your strict legal right against a parent or neighbor shrinks your own soul.",
+      "moveId": 1,
+      "moveName": "Move 1: Legal Right vs. Moral Character"
+    },
+    "rav-muvhak": {
+      "he": "אֵינָן חוֹזְרִין אֶלָּא לְרַבּוֹ מוּבְהָק.",
+      "translit": "Einan chozrin ela l'rabo muvhak.",
+      "literal": "They only give priority over a father to one's primary teacher (rabo muvhak).",
+      "nuance": "Rabo muvhak (רַבּוֹ מוּבְהָק, the teacher from whom most of one's wisdom comes—per Rabbi Yehudah and Rabbi Yochanan) sharply narrows the Mishnah's shocking rule: not just any teacher overrides a father!",
+      "moveId": 3,
+      "moveName": "Move 3: Probe the Limit of 'Teacher'"
+    }
+  },
+  "moves": [
+    {
+      "id": 1,
+      "shortTitle": "Legal Right vs. Character",
+      "title": "Your Own Property Comes First — So Why Does Rav Warn Against Using That Rule?",
+      "kicker": "Move 1 · Splitting Strict Law from Generosity",
+      "hebrew": "אֲבֵדָתוֹ וַאֲבֵדַת אָבִיו – אֲבֵדָתוֹ קוֹדֶמֶת... כׇּל הַמְקַיֵּים בְּעַצְמוֹ כָּךְ, סוֹף בָּא לִידֵי כָּךְ.",
+      "translit": "Avedato v'avedat aviv — avedato kodemet... kol ha'mekayem b'atzmo kach, sof ba l'idei kach.",
+      "english": "Your own lost item comes before your father's. Yet Rav says: whoever insists on this rule for himself will end up in poverty.",
+      "nuance": "Rav does NOT overturn the Mishnah's law. He holds two truths side by side: the law protects you from forced financial ruin, yet insisting on your strict legal right at every small cost erodes character.",
+      "intro": {
+        "explorer": "Wait—the Mishnah says if both you and your dad lose something, you can save YOURS first. Right underneath, Rav says anyone who actually lives by that rule will end up broke! How can both be true?",
+        "student": "Bava Metzia 33a pairs a clear legal permission ('your own comes first') with Rav's sharp warning ('whoever enforces this on himself ends up impoverished'). Separate the two layers.",
+        "deep": "Analyze the coexistence of din (strict legal priority derived from 'efes ki lo yihyeh becha evyon') and lifnim mi'shurat ha'din (Rav's warning)."
+      },
+      "widgetType": "choice",
+      "widgetPrompt": {
+        "explorer": "Why does Rav warn against using a rule the Mishnah just said is legally allowed?",
+        "student": "What distinction is Rav drawing right beside the Mishnah's ruling?",
+        "deep": "How do the Mishnah's rule and Rav's warning coexist without contradicting each other?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Rav is saying the Mishnah is mistaken and your father's property always comes first.",
+          "feedback": "No—Rav himself is the one who just derived the Mishnah's rule from the Torah verse ('efes ki lo yihyeh becha evyon')!"
+        },
+        {
+          "id": "b",
+          "text": "Strict law sets a floor so no one is forced into ruin, yet living strictly on the legal floor—always putting yourself first over a parent or neighbor—creates a stingy life.",
+          "good": true,
+          "feedback": "Exactly. Notice Rav BOTH derives the legal permission AND warns against making 'my rights first' your daily habit."
+        },
+        {
+          "id": "c",
+          "text": "Because losing things is always a sign of bad luck.",
+          "feedback": "Rav's point is about character and reciprocity, not luck."
+        }
+      ],
+      "insight": "A core Talmudic distinction: 'legally permitted' is not the same as 'how a generous person should live.'",
+      "reflectPrompt": "Where in family life is there a gap between 'I'm technically within my rights' and 'this is how I want to treat my parents'?",
+      "toolkitQuestion": "Does the text endorse this behavior as an ideal, or only permit it as a legal floor?"
+    },
+    {
+      "id": 2,
+      "shortTitle": "Test the Priority Matrix",
+      "title": "Father vs. Primary Teacher: What Flips the Order?",
+      "kicker": "Move 2 · Testing Conditions Across Cases",
+      "hebrew": "אֲבֵדַת אָבִיו וַאֲבֵדַת רַבּוֹ – שֶׁל רַבּוֹ קוֹדֶמֶת... וְאִם אָבִיו חָכָם – שֶׁל אָבִיו קוֹדֶמֶת.",
+      "translit": "Avedat aviv v'avedat rabo — shel rabo kodemet... v'im aviv chacham — shel aviv kodemet.",
+      "english": "Father's lost item vs. teacher's—teacher's comes first... Yet if the father is a scholar, the father's comes first.",
+      "nuance": "Look at the two narrowing conditions the Gemara builds around this rule: (1) ONLY a primary teacher (rabo muvhak, from whom most of one's wisdom comes) overrides a father, and (2) if the father is a scholar (even if not your own teacher!), the father comes first.",
+      "intro": {
+        "explorer": "It sounds shocking that a teacher could ever come before a father! Look closely at the fine print in Bava Metzia 33a and sort these four scenarios.",
+        "student": "Apply both the Mishnah's 'if his father is a scholar' clause and Ulla/Rabbi Yochanan's 'rabo muvhak' (primary teacher) limit to each case.",
+        "deep": "Test the two limiting conditions (rabo muvhak and aviv chacham) across four priority conflicts."
+      },
+      "widgetType": "sorter",
+      "widgetPrompt": {
+        "explorer": "Sort each case: Who comes first—Father or Teacher?",
+        "student": "Apply the Mishnah and Gemara's exact conditions to determine priority.",
+        "deep": "Resolve each conflict using Bava Metzia 33a's concluded halakhah."
+      },
+      "buckets": [
+        { "value": "father", "label": "Father Comes First" },
+        { "value": "teacher", "label": "Teacher Comes First" }
+      ],
+      "scenarios": [
+        { "id": "ft1", "arena": "Primary Teacher", "text": "Your primary Torah teacher (from whom most of your wisdom comes) and your father (who is not a scholar) both need help unloading a heavy burden.", "expected": "teacher", "note": "Teacher comes first—the exact case of the Mishnah as narrowed by Ulla and Rabbi Yochanan." },
+        { "id": "ft2", "arena": "Casual Teacher", "text": "A teacher who taught you one insightful lesson vs. your father.", "expected": "father", "note": "Father comes first: Ulla rules that against a father, ONLY a primary teacher (rabo muvhak) takes precedence." },
+        { "id": "ft3", "arena": "Scholar Father", "text": "Your primary teacher vs. your father, who is also a Torah scholar (even though he didn't teach you personally).", "expected": "father", "note": "Father comes first: 'v'im aviv chacham, shel aviv kodemet'—scholarship plus parenthood outweighs teacher alone." },
+        { "id": "ft4", "arena": "Parent Who Teaches You", "text": "Your father is both your parent AND your main Torah teacher.", "expected": "father", "note": "Father unambiguously comes first—both physical and spiritual origins unite in one person." }
+      ],
+      "insight": "Never quote a shocking Talmudic headline ('teacher before father') without checking the Gemara's narrowing conditions ('only rabo muvhak' and 'not if the father is a scholar').",
+      "reflectPrompt": "Notice how the Mishnah values both physical life ('this world') and intellectual/spiritual formation ('World to Come'). Why does that tension still feel real in mentorship today?",
+      "toolkitQuestion": "What narrowing conditions does the Gemara attach to a bold Mishnah rule?"
+    },
+    {
+      "id": 3,
+      "shortTitle": "Probe 'Who Counts as Teacher?'",
+      "title": "Three Definitions of 'Rabo' (One's Teacher)",
+      "kicker": "Move 3 · Stretching a Term Across a Spectrum",
+      "hebrew": "רַבִּי מֵאִיר: שֶׁלִּמְּדוֹ חׇכְמָה... רַבִּי יְהוּדָה: כֹּל שֶׁרוֹב חׇכְמָתוֹ הֵימֶנּוּ... רַבִּי יוֹסֵי: אֲפִילּוּ לֹא הֵאִיר עֵינָיו אֶלָּא בְּמִשְׁנָה אַחַת.",
+      "translit": "R. Meir: she'limdo chochmah... R. Yehudah: rov chochmato heimenu... R. Yosei: afilu b'mishnah achat.",
+      "english": "R. Meir: taught him Talmudic wisdom (not just Scripture/Mishnah). R. Yehudah: most of his wisdom comes from him. R. Yosei: enlightened his eyes in even one Mishnah.",
+      "nuance": "Three sages define the exact same word ('rabo') along a wide spectrum—from a single illuminating lesson to the source of most of one's wisdom. The halakhah follows Rabbi Yehudah (rov chochmato) when overriding a father.",
+      "intro": {
+        "explorer": "Who even counts as 'your teacher'? Three rabbis give three very different answers—from someone who taught you ONE great idea, to someone who taught you MOST of what you know. Inspect the spectrum.",
+        "student": "Compare the three tannaitic definitions of 'rabo' on Bava Metzia 33a and notice why the halakhah picks the strictest threshold when a father is on the other side.",
+        "deep": "Examine the three-way tannaitic spectrum on 'rabo' and its halakhic resolution via Rabbi Yochanan."
+      },
+      "widgetType": "spectrum",
+      "widgetPrompt": {
+        "explorer": "Click each definition to see how wide or narrow 'teacher' can be.",
+        "student": "Inspect the three definitions of 'rabo' across the spectrum.",
+        "deep": "Compare R. Yosei, R. Meir, and R. Yehudah's definitions of 'rabo.'"
+      },
+      "spectrum": [
+        { "id": "rb1", "level": "Broadest (R. Yosei)", "title": "Even One Mishnah", "desc": "Anyone who enlightened your eyes in even a single Mishnah (like Rava's gratitude to Rav Sechorah)." },
+        { "id": "rb2", "level": "Method-Based (R. Meir)", "title": "Taught Wisdom / Reasoning", "desc": "Specifically a teacher of analytical reasoning (chochmah), not only rote text." },
+        { "id": "rb3", "level": "Strictest (R. Yehudah — Halakhah)", "title": "Most of One's Wisdom", "desc": "Rov chochmato heimenu—the primary mentor (rabo muvhak) who shaped most of your learning." }
+      ],
+      "spectrumNote": "For general respect (standing, mourning), we honor even a teacher of one lesson; for overriding a father, only a primary mentor qualifies.",
+      "insight": "The same legal word ('rabo') can have a wide definition for showing gratitude and a narrow definition when it competes with honoring a parent.",
+      "reflectPrompt": "Who has 'enlightened your eyes' in even one idea—and how does that gratitude differ from your debt to a parent?",
+      "toolkitQuestion": "Does a key term keep the same definition everywhere, or tighten when it competes with another major duty?"
+    }
+  ]
+}

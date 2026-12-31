@@ -1,0 +1,467 @@
+{
+  "id": "kiddushin-31b",
+  "ref": "Kiddushin 31b",
+  "title": "Mora and Kibud: What Do They Require?",
+  "subtitle": "Kiddushin 31b (Mora & Kibud)",
+  "sefariaUrl": "https://www.sefaria.org/Kiddushin.31b",
+  "compiledAt": "2026-12-28",
+  "sourceText": {
+    "refLabel": "Talmud Bavli, Kiddushin 31b (Baraita & Follow-up Question)",
+    "segments": [
+      {
+        "phraseKey": "eizehu",
+        "prefixHe": "תָּנוּ רַבָּנַן: ",
+        "he": "אֵיזֶהוּ מוֹרָא וְאֵיזֶהוּ כִּבּוּד?"
+      },
+      {
+        "phraseKey": "mora-list",
+        "he": "מוֹרָא — לֹא עוֹמֵד בִּמְקוֹמוֹ, וְלֹא יוֹשֵׁב בִּמְקוֹמוֹ, וְלֹא סוֹתֵר אֶת דְּבָרָיו, וְלֹא מַכְרִיעוֹ."
+      },
+      {
+        "phraseKey": "kibud-list",
+        "he": "כִּבּוּד — מַאֲכִיל וּמַשְׁקֶה, מַלְבִּישׁ וּמְכַסֶּה, מַכְנִיס וּמוֹצִיא."
+      },
+      {
+        "phraseKey": "mishelmi",
+        "he": "אִבַּעְיָא לְהוּ: כִּבּוּד מִשֶּׁל מִי?",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "opinions",
+        "he": "רַב יְהוּדָה אָמַר: מִשֶּׁל בֵּן. רַב נַתָּן בַּר אוֹשַׁעְיָא אָמַר: מִשֶּׁל אָב."
+      }
+    ],
+    "rashiLabel": "Rashi on Kiddushin 31b–32a",
+    "rashiSegments": [
+      {
+        "phraseKey": "rashi",
+        "he": "מִשֶּׁל מִי — מַאֲכִיל וּמַשְׁקֶה שֶׁל מִי?"
+      }
+    ]
+  },
+  "phrases": {
+    "eizehu": {
+      "he": "אֵיזֶהוּ מוֹרָא וְאֵיזֶהוּ כִּבּוּד?",
+      "translit": "Eizehu mora v'eizehu kibud?",
+      "literal": "Which/what is reverence, and which/what is honor?",
+      "nuance": "English 'fear/reverence' and 'honor' sound familiar, yet they leave the actual behavior undefined. Asking 'eizehu' signals that translation alone does not tell us what the mitzvah requires in practice.",
+      "moveId": 1,
+      "moveName": "Move 1: Question the Question"
+    },
+    "mora-list": {
+      "he": "מוֹרָא — לֹא עוֹמֵד בִּמְקוֹמוֹ, וְלֹא יוֹשֵׁב בִּמְקוֹמוֹ, וְלֹא סוֹתֵר אֶת דְּבָרָיו, וְלֹא מַכְרִיעוֹ.",
+      "translit": "Mora — lo omed b'mekomo, lo yoshev b'mekomo, lo soter et devarav, lo machri'o.",
+      "literal": "Reverence: not standing in their place, not sitting in their place, not tearing down (contradicting) their words, not tipping the scale (deciding) on them.",
+      "nuance": "Every clause begins with 'lo' (not). Also, 'soter' literally means dismantling a structure, and 'machri'o' means tipping a balance scale—putting yourself in the seat of judge over your parent.",
+      "moveId": 3,
+      "moveName": "Move 3: Spot the Framing"
+    },
+    "kibud-list": {
+      "he": "כִּבּוּד — מַאֲכִיל וּמַשְׁקֶה, מַלְבִּישׁ וּמְכַסֶּה, מַכְנִיס וּמוֹצִיא.",
+      "translit": "Kibud — ma'achil u'mashkeh, malbish u'mechaseh, machnis u'motzi.",
+      "literal": "Honor: causes to eat and causes to drink; clothes and covers; brings in and takes out.",
+      "nuance": "All six verbs are causative (hif'il), arranged in three tight pairs. Because the list is so concise, it leaves open the practical spectrum (arranging vs. physically doing) and the reason for the exact order.",
+      "moveId": 4,
+      "moveName": "Moves 4 & 5: Probe Limits / Order & Pairings"
+    },
+    "mishelmi": {
+      "he": "אִבַּעְיָא לְהוּ: כִּבּוּד מִשֶּׁל מִי?",
+      "translit": "Iba'ya lehu: kibud mi shel mi?",
+      "literal": "It was asked by them: Honor—from of whom?",
+      "nuance": "The Aramaic-Hebrew phrasing omits the noun ('money' or 'food'). Testing this question across all six kibud actions shows it fits consumable food and drink much more cleanly than escorting a parent in and out.",
+      "moveId": 6,
+      "moveName": "Move 6: Test Scope Across Cases"
+    },
+    "opinions": {
+      "he": "רַב יְהוּדָה אָמַר: מִשֶּׁל בֵּן. רַב נַתָּן בַּר אוֹשַׁעְיָא אָמַר: מִשֶּׁל אָב.",
+      "translit": "Rav Yehudah amar: m'shel ben. Rav Natan bar Oshaya amar: m'shel av.",
+      "literal": "Rav Yehudah said: from the son's [resources]. Rav Natan bar Oshaya said: from the father's [resources].",
+      "nuance": "Even if the law follows 'from the father's resources,' that only answers whose property pays for the goods—not whether the child must give up earning time (opportunity cost) to perform the mitzvah.",
+      "moveId": 7,
+      "moveName": "Move 7: Split Hidden Categories"
+    },
+    "rashi": {
+      "he": "מִשֶּׁל מִי — מַאֲכִיל וּמַשְׁקֶה שֶׁל מִי?",
+      "translit": "Mi shel mi — ma'achil u'mashkeh shel mi?",
+      "literal": "From whose?—the feeding and giving drink, whose is it?",
+      "nuance": "Rashi zooms straight in on 'feeding and giving drink' (consumable resources). Rashi's own phrasing highlights why the property question is most concrete for food and drink and less obvious for the other actions.",
+      "moveId": 6,
+      "moveName": "Move 6: Test Scope Across Cases"
+    }
+  },
+  "moves": [
+    {
+      "id": 1,
+      "shortTitle": "Question the Question",
+      "title": "Why Ask What We Think We Already Know?",
+      "kicker": "Move 1 · Beyond Translation",
+      "hebrew": "אֵיזֶהוּ מוֹרָא וְאֵיזֶהוּ כִּבּוּד?",
+      "translit": "Eizehu mora v'eizehu kibud?",
+      "english": "What constitutes reverence (mora), and what constitutes honor (kibud)?",
+      "nuance": "Mora (מוֹרָא) is often translated as 'fear' or 'reverence,' and kibud (כִּבּוּד) as 'honor' (from the root כ-ב-ד, weight or significance). Neither English word tells you what to actually do at the dinner table or in a disagreement.",
+      "intro": {
+        "explorer": "If you look up 'reverence' and 'honor' in a dictionary, you get a one-word definition. Yet the Talmud stops and asks: 'What IS reverence, and what IS honor?' Why would the sages ask a question that sounds so basic?",
+        "student": "The Gemara in Kiddushin 31b opens the laws of parents with a striking question: 'Eizehu mora v'eizehu kibud?' If we already know how to translate both words, why does the Gemara have to ask what each one is?",
+        "deep": "Notice the interrogative form: 'Eizehu...' (Which/what is...). The Gemara treats lexical translation as halakhically insufficient. Before analyzing the answers, a Talmudic reader pauses to ask why the question itself is necessary."
+      },
+      "widgetType": "choice",
+      "widgetPrompt": {
+        "explorer": "Why do you think the Talmud asks 'What is reverence and what is honor?' instead of assuming everyone already knows?",
+        "student": "What does the necessity of this opening question tell us about reading mitzvot?",
+        "deep": "What gap is the Gemara exposing by opening with 'Eizehu mora v'eizehu kibud?'"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Because the Hebrew words were forgotten and needed a dictionary definition.",
+          "feedback": "Not quite—the speakers already knew the Hebrew words. Even if you know the dictionary meaning of 'honor,' you still don't know what specific conduct fulfills it."
+        },
+        {
+          "id": "b",
+          "text": "Because translation alone does not tell us what a mitzvah requires in real, observable practice.",
+          "good": true,
+          "feedback": "Exactly. Knowing that mora means reverence and kibud means honor leaves the practical obligation undefined. The Talmud moves from abstract labels to concrete conduct."
+        },
+        {
+          "id": "c",
+          "text": "Because mora and kibud mean the exact same thing and the Gemara wants to merge them.",
+          "feedback": "Look closely at the wording: it asks 'Eizehu mora' AND 'Eizehu kibud' separately—treating them as two distinct obligations that need separate practical profiles."
+        }
+      ],
+      "insight": "First habit of Talmudic thinking: never rush past a question just because you know the translation of its words. Ask why the question had to be asked. Here, the question reveals that translation is not yet practice.",
+      "reflectPrompt": "Think of another big value word (like 'respect,' 'kindness,' or 'fairness'). Where does the dictionary definition stop short of telling you what to do?",
+      "toolkitQuestion": "Why does the text need to ask this question at all? Where does translation stop short of practice?"
+    },
+    {
+      "id": 2,
+      "shortTitle": "Thoughts, Words, Actions",
+      "title": "What Would Someone Actually See?",
+      "kicker": "Move 2 · Operationalizing & Testing Both Sides",
+      "hebrew": "מוֹרָא ... כִּבּוּד",
+      "translit": "Mora ... Kibud",
+      "english": "What in my thoughts, words, or actions counts—and what fails?",
+      "nuance": "Hebrew legal discourse tests a concept from both sides: what qualifies as fulfilling the obligation, and what crosses the line into failing it.",
+      "intro": {
+        "explorer": "Imagine a camera following you around for a week. What would someone see you thinking, saying, or doing that counts as reverence (mora)? What would count as honor (kibud)? And just as important: what would fail?",
+        "student": "Once we see that translation isn't enough, we ask two mirrored questions: What in my thoughts, words, or actions counts as mora or kibud? And just as importantly, what would fail to meet those obligations?",
+        "deep": "Operationalizing a mitzvah requires specifying both positive criteria and failure modes across three arenas: internal stance (thought), speech (word), and conduct (action)."
+      },
+      "widgetType": "sorter",
+      "widgetPrompt": {
+        "explorer": "Sort each everyday moment: Does it look more like Mora (Reverence/Boundary), Kibud (Active Care/Honor), or Failing the obligation?",
+        "student": "Classify each example across thoughts, words, and actions into Mora, Kibud, or Fails Obligation.",
+        "deep": "Test the boundary between mora, kibud, and failure across these six cases."
+      },
+      "buckets": [
+        { "value": "mora", "label": "Mora (Reverence)" },
+        { "value": "kibud", "label": "Kibud (Honor)" },
+        { "value": "fail", "label": "Fails Obligation" }
+      ],
+      "scenarios": [
+        {
+          "id": "s1",
+          "arena": "Action",
+          "text": "You leave your parent's usual chair open at the table instead of taking it.",
+          "expected": "mora",
+          "note": "This fits mora: holding back from stepping into a parent's designated place."
+        },
+        {
+          "id": "s2",
+          "arena": "Action",
+          "text": "You bring your parent a warm coat and help them out the door in winter.",
+          "expected": "kibud",
+          "note": "This fits kibud: active, tangible care (clothing, covering, escorting)."
+        },
+        {
+          "id": "s3",
+          "arena": "Word",
+          "text": "In front of guests, you interrupt your parent to say, 'No, that's completely wrong.'",
+          "expected": "fail",
+          "note": "This fails mora: directly contradicting a parent's words."
+        },
+        {
+          "id": "s4",
+          "arena": "Word",
+          "text": "When your parent and someone else debate a point, you announce, 'I rule that Dad is right.'",
+          "expected": "fail",
+          "note": "Subtle case: even agreeing by 'deciding' the matter places yourself above your parent as the judge—which the Gemara lists as failing mora (lo machri'o)."
+        },
+        {
+          "id": "s5",
+          "arena": "Action",
+          "text": "You prepare a meal and bring a glass of water when your parent is tired.",
+          "expected": "kibud",
+          "note": "This fits kibud: feeding and giving drink."
+        },
+        {
+          "id": "s6",
+          "arena": "Thought / Stance",
+          "text": "You pause before speaking so you don't talk over or dismiss your parent's judgment.",
+          "expected": "mora",
+          "note": "Internal restraint before speaking reflects the boundary-keeping posture of mora—raising the question of how thoughts connect to visible actions."
+        }
+      ],
+      "insight": "Second habit: make abstract terms observable. Always ask both sides of the test—what counts as doing it, and what counts as failing it—across thoughts, words, and actions.",
+      "reflectPrompt": "Name one everyday moment (a thought, word, or action) where it is genuinely tricky to tell whether someone is honoring a parent or failing to.",
+      "toolkitQuestion": "What in thoughts, words, or actions would count as fulfilling this—and what would fail?"
+    },
+    {
+      "id": 3,
+      "shortTitle": "Spot the Framing",
+      "title": "Prohibitions vs. Affirmative Actions",
+      "kicker": "Move 3 · Noticing Asymmetry",
+      "hebrew": "מוֹרָא — לֹא עוֹמֵד בִּמְקוֹמוֹ, וְלֹא יוֹשֵׁב בִּמְקוֹמוֹ, וְלֹא סוֹתֵר אֶת דְּבָרָיו, וְלֹא מַכְרִיעוֹ. כִּבּוּד — מַאֲכִיל וּמַשְׁקֶה, מַלְבִּישׁ וּמְכַסֶּה, מַכְנִיס וּמוֹצִיא.",
+      "translit": "Mora — lo omed b'mekomo, lo yoshev b'mekomo, lo soter et devarav, lo machri'o. Kibud — ma'achil u'mashkeh, malbish u'mechaseh, machnis u'motzi.",
+      "english": "Mora: not standing in their place, not sitting in their place, not contradicting their words, not deciding a matter in their presence. Kibud: feeding and giving drink, clothing and covering, bringing in and taking out.",
+      "nuance": "Lo machri'o (לֹא מַכְרִיעוֹ) literally means 'does not tip the scale'—meaning you don't position yourself as the arbiter who decides whether your parent is right or wrong. English 'deciding a matter' captures the effect, while the Hebrew carries the image of a balance scale.",
+      "intro": {
+        "explorer": "Look closely at HOW the Talmud describes the two lists. Tap each item below to tag whether it is a 'Don't do this' rule or a 'Do this' action—and see what pattern jumps out.",
+        "student": "Don't only read what the examples say—notice how they are framed. Tag each item in the Baraita as a Prohibition ('not doing') or an Affirmative Action ('doing').",
+        "deep": "Examine the grammatical and conceptual asymmetry between the two definitions in the Baraita. Tag each clause, then consider what that framing leaves unresolved."
+      },
+      "widgetType": "pattern",
+      "widgetPrompt": {
+        "explorer": "Tap each item to label it as 'Don't Do' (Prohibition) or 'Do' (Affirmative Action).",
+        "student": "Tag each clause of Mora and Kibud to surface the structural contrast.",
+        "deep": "Classify the framing of each clause in the Baraita."
+      },
+      "patternLabels": {
+        "first": "Don't Do (Prohibition)",
+        "second": "Do (Action)"
+      },
+      "patternColumns": [
+        {
+          "heading": "Mora (Reverence)",
+          "items": [
+            { "id": "m1", "text": "Not standing in a parent's designated place", "he": "לֹא עוֹמֵד בִּמְקוֹמוֹ" },
+            { "id": "m2", "text": "Not sitting in a parent's designated place", "he": "לֹא יוֹשֵׁב בִּמְקוֹמוֹ" },
+            { "id": "m3", "text": "Not contradicting a parent's words", "he": "לֹא סוֹתֵר אֶת דְּבָרָיו" },
+            { "id": "m4", "text": "Not deciding/ruling in a parent's presence", "he": "לֹא מַכְרִיעוֹ" }
+          ]
+        },
+        {
+          "heading": "Kibud (Honor)",
+          "items": [
+            { "id": "k1", "text": "Feeding and giving drink", "he": "מַאֲכִיל וּמַשְׁקֶה" },
+            { "id": "k2", "text": "Clothing and covering", "he": "מַלְבִּישׁ וּמְכַסֶּה" },
+            { "id": "k3", "text": "Bringing in and taking out", "he": "מַכְנִיס וּמוֹצִיא" }
+          ]
+        }
+      ],
+      "insight": "Third habit: notice how the text frames its answers. Every single example of mora is a prohibition (things NOT to do), while every example of kibud is an affirmative action (things TO do). That immediately triggers a deeper question: does mora consist mainly of avoiding disrespectful acts, or are there affirmative acts of reverence that the list doesn't mention?",
+      "reflectPrompt": "Can you think of an affirmative (positive) act of reverence (mora) that isn't just 'avoiding disrespect'?",
+      "toolkitQuestion": "Are the examples framed as prohibitions ('don't') or affirmative actions ('do')? What might be missing?"
+    },
+    {
+      "id": 4,
+      "shortTitle": "Probe the Limits",
+      "title": "How Far Does One Word Stretch?",
+      "kicker": "Move 4 · Testing Practical Boundaries",
+      "hebrew": "מַאֲכִיל וּמַשְׁקֶה",
+      "translit": "Ma'achil u'mashkeh",
+      "english": "Feeding and giving drink",
+      "nuance": "Ma'achil (מַאֲכִיל) is a causative verb (hif'il)—literally 'causes to eat.' In Hebrew, that single verb can range from supplying food all the way to physically placing food in someone's mouth. English 'feeding' hides how wide that range is.",
+      "intro": {
+        "explorer": "The Talmud gives a short list for kibud—just six words. Take the first word: 'feeding.' What does 'feeding' actually mean in real life? Click the levels below that you think count.",
+        "student": "Kibud's examples are affirmative, yet their practical limits are not immediately clear. A concise list leaves room to ask what conduct qualifies. Test the word 'feeding' (ma'achil) across this spectrum.",
+        "deep": "Concise tannaitic lists under-specify their practical thresholds. Test the causative verb ma'achil across four degrees of personal involvement to see what the Baraita leaves open."
+      },
+      "widgetType": "spectrum",
+      "widgetPrompt": {
+        "explorer": "Click every level you think counts as fulfilling 'feeding' (ma'achil). Notice where it starts to feel different.",
+        "student": "Mark which levels of involvement qualify as 'feeding'—and consider what happens when a parent's needs change.",
+        "deep": "Select the thresholds you believe ma'achil encompasses, then compare with the text's silence on limits."
+      },
+      "spectrum": [
+        { "id": "sp1", "level": "Level 1", "title": "Arranging for food", "desc": "Ordering groceries or setting up meal delivery so food is available." },
+        { "id": "sp2", "level": "Level 2", "title": "Making it ready", "desc": "Cooking a meal, plating it, and setting it on the table." },
+        { "id": "sp3", "level": "Level 3", "title": "Serving personally", "desc": "Being physically present to serve and attend to the parent while they eat." },
+        { "id": "sp4", "level": "Level 4", "title": "Physically feeding", "desc": "Personally spoon-feeding a parent who cannot eat without assistance." }
+      ],
+      "spectrumNote": "Notice how a single Hebrew word (ma'achil) can cover very different real-world demands—and the Baraita itself does not tell us where the line sits.",
+      "insight": "Fourth habit: never treat a concise legal term as self-explanatory. Stretch it along a practical spectrum—from minimum arrangement to maximum personal care—and notice that the Gemara's list names the category without spelling out its exact outer limits.",
+      "reflectPrompt": "Pick one of the other kibud actions ('clothing,' 'covering,' 'bringing in,' or 'taking out'). What are two very different levels of what it could mean in practice?",
+      "toolkitQuestion": "Stretch one concise term across a spectrum from minimum arrangement to maximum personal action."
+    },
+    {
+      "id": 5,
+      "shortTitle": "Order & Pairings",
+      "title": "Why These Three Pairs, in This Order?",
+      "kicker": "Move 5 · Reading Textual Architecture",
+      "hebrew": "מַאֲכִיל וּמַשְׁקֶה · מַלְבִּישׁ וּמְכַסֶּה · מַכְנִיס וּמוֹצִיא",
+      "translit": "Ma'achil u'mashkeh · Malbish u'mechaseh · Machnis u'motzi",
+      "english": "Feeding & giving drink · Clothing & covering · Bringing in & taking out",
+      "nuance": "Malbish (מַלְבִּישׁ, dressing in garments) and mechaseh (מְכַסֶּה, covering with a blanket or outer wrap) are distinct actions in Hebrew that sound nearly synonymous in casual English.",
+      "intro": {
+        "explorer": "Notice that the six kibud actions aren't listed randomly—they come in three neat pairs. Tap each pair below to examine why those two words belong together and why the three pairs appear in this order.",
+        "student": "The order and pairing of the six terms are worth noticing. The paired wording suggests related aspects of care, yet the text does not spell out why they are arranged in this exact sequence.",
+        "deep": "Treat sequence and pairing as deliberate textual signals, while avoiding over-claiming what the text itself does not state explicitly. Inspect each pair below."
+      },
+      "widgetType": "pairs",
+      "widgetPrompt": {
+        "explorer": "Tap all three pairs to explore what connects them—and ask why they go in this order.",
+        "student": "Inspect each pair to see what it covers and what remains open about their sequence.",
+        "deep": "Examine the internal logic of each pair and the progression across the three pairs."
+      },
+      "pairs": [
+        {
+          "id": "p1",
+          "num": "Pair 1",
+          "he": "מַאֲכִיל וּמַשְׁקֶה",
+          "en": "Feeding & Giving Drink",
+          "detail": "Internal, basic survival needs. Both are consumable necessities required multiple times a day—and the clearest place where material resources are used up."
+        },
+        {
+          "id": "p2",
+          "num": "Pair 2",
+          "he": "מַלְבִּישׁ וּמְכַסֶּה",
+          "en": "Clothing & Covering",
+          "detail": "Protection, dignity, and warmth on the body. Moves one layer outward from nourishment to garments and blankets—combining material items with physical assistance."
+        },
+        {
+          "id": "p3",
+          "num": "Pair 3",
+          "he": "מַכְנִיס וּמוֹצִיא",
+          "en": "Bringing In & Taking Out",
+          "detail": "Mobility, escort, and presence in the world—moving between home and outside. This pair centers far more on physical accompaniment and time than on consumable goods."
+        }
+      ],
+      "insight": "Fifth habit: pay attention to structure—order, rhythm, and pairings—while staying honest about what the text states vs. what we are noticing. The three pairs move from nourishment to bodily care to mobility, yet the Baraita itself leaves the rationale and breadth of each term open for inquiry.",
+      "reflectPrompt": "Why might 'bringing in' come before 'taking out' (or 'feeding' before 'giving drink')? Write one hypothesis.",
+      "toolkitQuestion": "Why are these terms paired and ordered this way? What does the sequence suggest—and leave unsaid?"
+    },
+    {
+      "id": 6,
+      "shortTitle": "Test Scope Across Cases",
+      "title": "Does 'Whose Resources?' Fit Every Action?",
+      "kicker": "Move 6 · Stress-Testing a Follow-Up Question",
+      "hebrew": "אִבַּעְיָא לְהוּ: כִּבּוּד מִשֶּׁל מִי?",
+      "translit": "Iba'ya lehu: kibud mi shel mi?",
+      "english": "They asked: Honor is from whose [resources]? (Rashi: the food, drink, and other resources used in kibud.)",
+      "nuance": "Mi shel mi (מִשֶּׁל מִי) is ultra-compact—literally 'from of whom?' It doesn't even say the word 'money' or 'food.' Rashi steps in to supply the concrete referent: 'the feeding and giving drink—whose property is it?'",
+      "intro": {
+        "explorer": "Next, the Talmud asks a two-word question: 'Mi shel mi?'—Whose stuff pays for this? The child's or the parent's? That makes total sense for food and drink. Does it make just as much sense for all the other kibud actions?",
+        "student": "The Gemara asks 'Mi shel mi?' (whose resources are used?), with opinions associating the expense with the son's resources or the father's. Test that question against all three pairs from earlier.",
+        "deep": "A classic Talmudic move is checking whether a subsequent question (iba'ya lehu) maps evenly onto every case in the earlier Baraita. Test 'mi shel mi' across all three pairs."
+      },
+      "widgetType": "fit",
+      "widgetPrompt": {
+        "explorer": "For each pair, decide how clearly the question 'Whose money/resources pays for this?' applies.",
+        "student": "Rate how directly the 'whose property?' question fits each of the three kibud pairs.",
+        "deep": "Evaluate the fit of Rashi's consumable-resource framing across all three pairs."
+      },
+      "fitOptions": [
+        { "value": "direct", "label": "Direct Consumable Cost" },
+        { "value": "partial", "label": "Partial / Depends" },
+        { "value": "unclear", "label": "Not Primarily Property" }
+      ],
+      "fitItems": [
+        {
+          "id": "f1",
+          "pair": "Feeding & Giving Drink",
+          "he": "מַאֲכִיל וּמַשְׁקֶה",
+          "expected": "direct",
+          "note": "Direct fit: food and drink are consumable resources. Every meal literally uses up someone's property."
+        },
+        {
+          "id": "f2",
+          "pair": "Clothing & Covering",
+          "he": "מַלְבִּישׁ וּמְכַסֶּה",
+          "expected": "partial",
+          "note": "Less direct: buying new clothes costs money, yet helping a parent put on a coat or pulling up a blanket they already own involves no consumable expense."
+        },
+        {
+          "id": "f3",
+          "pair": "Bringing In & Taking Out",
+          "he": "מַכְנִיס וּמוֹצִיא",
+          "expected": "unclear",
+          "note": "Least obvious for 'property': escorting a parent in and out does not typically consume material goods—it draws on the child's presence, effort, and time."
+        }
+      ],
+      "insight": "Sixth habit: when the Gemara introduces a new question, test it against every earlier case, not just the easiest one. 'Whose resources?' is concrete for consumable food and drink, but becomes much less obvious for clothing, covering, or bringing a parent in and out—which points us toward a hidden distinction.",
+      "reflectPrompt": "When a rule or question fits one example cleanly but feels awkward on another, what should a careful reader suspect?",
+      "toolkitQuestion": "Test the text's follow-up question against every earlier case, not just the easiest one."
+    },
+    {
+      "id": 7,
+      "shortTitle": "Split Hidden Categories",
+      "title": "Property Cost vs. The Cost of Time",
+      "kicker": "Move 7 · Separating Blended Concepts",
+      "hebrew": "מִשֶּׁל אָב · מִשֶּׁל בֵּן",
+      "translit": "M'shel av · M'shel ben",
+      "english": "From the father's resources · From the son's resources — but what about the child's time?",
+      "nuance": "In everyday speech we say 'it costs me' for both paying money and losing work hours. Careful legal thinking separates direct property ownership (whose money buys the food) from opportunity cost (leaving work and giving up wages).",
+      "intro": {
+        "explorer": "Suppose your parent has plenty of money to buy their own groceries, so you spend $0 of your own cash. Does helping them still 'cost' you something? Let's split a real scenario into two different kinds of cost.",
+        "student": "Even if the food or resources belong to the parent, performing kibud may require the child to stop working or give up the chance to earn a living. That reveals two separate issues.",
+        "deep": "Distinguish direct proprietary expenditure (m'shel mi) from opportunity cost (bitul melachah / forgone earnings). Even where the parent funds every material input, the child's time remains an independent economic and halakhic question."
+      },
+      "widgetType": "splitter",
+      "widgetPrompt": {
+        "explorer": "Read the scenario and sort each detail into 'Property Cost (Whose Stuff/Money?)' or 'Time Cost (Lost Work/Earning?)'.",
+        "student": "Separate the two distinct issues embedded in this caregiving scenario.",
+        "deep": "Disaggregate proprietary cost from opportunity cost of labor in this scenario."
+      },
+      "splitScenario": "A parent needs help preparing lunch and getting to an appointment. The parent hands the child $40 for groceries and a cab, and the child leaves their hourly job for 3 unpaid hours to shop, cook, and escort them.",
+      "splitCategories": [
+        { "value": "property", "label": "Property Cost (Whose Money?)" },
+        { "value": "time", "label": "Time Cost (Lost Earning?)" }
+      ],
+      "splitItems": [
+        { "id": "sp_a", "text": "The $40 used to buy groceries and pay the cab", "expected": "property", "note": "Property cost: here, paid from the parent's resources (m'shel av)." },
+        { "id": "sp_b", "text": "Three unpaid hours away from an hourly job", "expected": "time", "note": "Opportunity cost of time: even though the parent paid for the food, the child sacrificed earning time." },
+        { "id": "sp_c", "text": "Whether the child must buy a new winter coat out of their own savings", "expected": "property", "note": "Property cost: whose money purchases a physical item." },
+        { "id": "sp_d", "text": "Turning down a client shift to escort a parent in and out of the house", "expected": "time", "note": "Opportunity cost of time: applies even to actions like 'bringing in and taking out' that consume no food or goods." }
+      ],
+      "insight": "Seventh habit: split concepts that ordinary language lumps together. Here, 'cost' hides two distinct questions: (1) whose property is used, and (2) whether kibud requires the child to sacrifice time that could otherwise be spent earning a living.",
+      "reflectPrompt": "Why does distinguishing property cost from time cost change how you think about 'bringing in and taking out'?",
+      "toolkitQuestion": "Separate two concepts ordinary speech blends together (like property cost vs. opportunity cost of time)."
+    },
+    {
+      "id": 8,
+      "shortTitle": "Human Reality & Limits",
+      "title": "The Human Arc — And Knowing What This Text Doesn't Answer",
+      "kicker": "Move 8 · Stepping Back with Discipline",
+      "hebrew": "כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ",
+      "translit": "Kabed et avicha v'et imecha",
+      "english": "Honor your father and your mother — seen across a human lifetime.",
+      "nuance": "A rigorous reader zooms out to see the human reality beneath the law, AND respects textual boundaries—refusing to force one passage to answer questions governed by other sources.",
+      "intro": {
+        "explorer": "Step back from the details for a second. Not everyone becomes a parent—but EVERY person starts life as a helpless child needing someone else's food and care. Later in life, the roles can flip. Toggle the life stages below, then do a quick discipline check.",
+        "student": "Behind the legal debate sits a universal human contrast: everyone begins dependent on others for food and drink, and later the relationship may partly reverse. At the same time, notice what Kiddushin 31b does NOT resolve.",
+        "deep": "Synthesize the anthropological reality behind the sugya—role reversal making 'mi shel mi' acutely tangible—while maintaining strict source discipline about what belongs to other sugyot."
+      },
+      "widgetType": "arc",
+      "widgetPrompt": {
+        "explorer": "Step 1: Click through the life stages. Step 2: Check which questions Kiddushin 31b actually addresses vs. which belong to other sources.",
+        "student": "Explore the human reversal behind the sugya, then test textual scope discipline.",
+        "deep": "Review the relational arc and demarcate the scope boundary of Kiddushin 31b."
+      },
+      "stages": [
+        {
+          "id": "st1",
+          "label": "1. Early Childhood",
+          "title": "Everyone Begins Dependent",
+          "desc": "Every human being begins life as a child, completely dependent on others for basic needs—food, drink, clothing, shelter, and being carried in and out."
+        },
+        {
+          "id": "st2",
+          "label": "2. Adulthood",
+          "title": "Not Everyone Becomes a Parent",
+          "desc": "Life paths diverge. Not everyone becomes a parent, yet every person remains someone who was once a child."
+        },
+        {
+          "id": "st3",
+          "label": "3. Role Reversal",
+          "title": "Caring for Aging Parents",
+          "desc": "Later, the relationship may partly reverse: the child becomes responsible for feeding, clothing, and escorting the parent. In that setting, 'whose food and drink are used?' becomes deeply tangible."
+        }
+      ],
+      "scopeQuestion": "True or False: Because Kiddushin 31b discusses feeding and whose resources are used, we can resolve a parent's legal duties toward their young children solely from this passage.",
+      "scopeAnswer": "False. Parental duties toward children are governed by other sources and should not be resolved solely from Kiddushin 31b. Good Talmudic thinking illuminates the human contrast without over-stretching what one passage can decide.",
+      "insight": "Eighth habit: zoom out to the lived human reality behind the law—and stay disciplined about what the passage can and cannot answer on its own. Kiddushin 31b asks what honor and reverence mean in observable practice, and who bears the material cost of carrying out that honor.",
+      "reflectPrompt": "Looking back over all 8 moves, which single move changed how you read Kiddushin 31b the most?",
+      "toolkitQuestion": "What lived human reality sits beneath the rule—and what questions belong to other sources instead?"
+    }
+  ]
+}

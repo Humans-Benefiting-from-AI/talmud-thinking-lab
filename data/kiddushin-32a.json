@@ -1,0 +1,293 @@
+{
+  "id": "kiddushin-32a",
+  "ref": "Kiddushin 32a",
+  "title": "Correcting a Parent, Competing Mitzvot, and Waiving Honor",
+  "subtitle": "Kiddushin 32a (Dignity, Speech, Priorities & Waiver)",
+  "sefariaUrl": "https://www.sefaria.org/Kiddushin.32a",
+  "compiledAt": "2026-12-28",
+  "sourceText": {
+    "refLabel": "Talmud Bavli, Kiddushin 32a",
+    "segments": [
+      {
+        "phraseKey": "bitul-melachah",
+        "he": "מָה לְהַלָּן בְּחֶסְרוֹן כִּיס, אַף כָּאן בְּחֶסְרוֹן כִּיס. וְאִי אָמְרַתְּ מִשֶּׁל אָב, מַאי נָפְקָא לֵיהּ מִינֵּיהּ? לְבִיטּוּל מְלָאכָה."
+      },
+      {
+        "phraseKey": "maaser-ani",
+        "he": "אָמַר רַבִּי יְהוּדָה: תָּבֹא מְאֵירָה לְמִי שֶׁמַּאֲכִיל אֶת אָבִיו מַעְשַׂר עָנִי. וְאִי לְהַעְדָּפָה, מַאי נָפְקָא מִינַּהּ?! אֲפִילּוּ הָכִי זִילָא בֵּיהּ מִילְּתָא.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "correcting-parent",
+        "he": "הֲרֵי שֶׁהָיָה אָבִיו עוֹבֵר עַל דִּבְרֵי תוֹרָה, אַל יֹאמַר לוֹ ״אַבָּא עָבַרְתָּ עַל דִּבְרֵי תוֹרָה״, אֶלָּא אוֹמֵר לוֹ: ״אַבָּא כָּךְ כָּתוּב בַּתּוֹרָה״. ״כָּךְ כָּתוּב בַּתּוֹרָה״ – צַעוֹרֵי קָא מְצַעַר לֵיהּ! אֶלָּא אוֹמֵר לוֹ: ״אַבָּא, מִקְרָא כָּתוּב בַּתּוֹרָה כָּךְ״.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "competing-mitzvah",
+        "he": "אִיסִי בֶּן יְהוּדָה אוֹמֵר: אִם אֶפְשָׁר לַמִּצְוָה לֵיעָשׂוֹת עַל יְדֵי אֲחֵרִים – תֵּיעָשֶׂה עַל יְדֵי אֲחֵרִים, וְיֵלֵךְ הוּא בִּכְבוֹד אָבִיו.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "waiving-honor",
+        "he": "הָאָב שֶׁמָּחַל עַל כְּבוֹדוֹ – כְּבוֹדוֹ מָחוּל. הָרַב שֶׁמָּחַל עַל כְּבוֹדוֹ – אֵין כְּבוֹדוֹ מָחוּל.",
+        "lineBreakBefore": true
+      }
+    ],
+    "rashiLabel": "Rashi on Kiddushin 32a",
+    "rashiSegments": [
+      {
+        "phraseKey": "rashi-correcting",
+        "he": "מקרא כתוב בתורה כך - ואומר לו המקרא כמו שהוא כתוב והוא עצמו יבין שטעה:"
+      }
+    ]
+  },
+  "phrases": {
+    "bitul-melachah": {
+      "he": "וְאִי אָמְרַתְּ מִשֶּׁל אָב, מַאי נָפְקָא לֵיהּ מִינֵּיהּ? לְבִיטּוּל מְלָאכָה.",
+      "translit": "V'i amrat m'shel av, mai nafka lei minei? L'bitul melachah.",
+      "literal": "And if you say it is from the father's [resources], what financial loss is there to the child? Regarding interruption of work.",
+      "nuance": "Bitul melachah (בִּיטּוּל מְלָאכָה, literally 'nullifying/stopping labor') is the Talmud's exact term for opportunity cost of time—directly confirming the distinction between paying out of pocket (chesron kis) and losing wages.",
+      "moveId": 1,
+      "moveName": "Move 1: Property vs. Lost Work Time"
+    },
+    "maaser-ani": {
+      "he": "אֲפִילּוּ הָכִי זִילָא בֵּיהּ מִילְּתָא.",
+      "translit": "Afilu hachi zila bei milta.",
+      "literal": "Even so, the matter is demeaning/cheapening to him.",
+      "nuance": "Zila (זִילָא) comes from 'cheap' or 'lightweight'—the opposite of kavod (weight/honor). Something can be technically legal (giving a father charity-tithe for extra food) and still fail honor because it cheapens his dignity.",
+      "moveId": 2,
+      "moveName": "Move 2: Technically Legal vs. Dignified"
+    },
+    "correcting-parent": {
+      "he": "אַל יֹאמַר לוֹ ״אַבָּא עָבַרְתָּ עַל דִּבְרֵי תוֹרָה״... אֶלָּא אוֹמֵר לוֹ: ״אַבָּא, מִקְרָא כָּתוּב בַּתּוֹרָה כָּךְ״.",
+      "translit": "Al yomar lo 'Abba avarta al divrei Torah'... ela omer lo 'Abba, mikra katuv ba'Torah kach.'",
+      "literal": "Do not say 'Father, you transgressed the Torah'... rather say 'Father, a verse is written in the Torah like this.'",
+      "nuance": "Notice the Gemara rejects even the middle phrasing ('Father, thus is written in the Torah!') as still too pointed (tza'orei ka'metza'er lei). Tone and phrasing are treated as halakhic precision tools.",
+      "moveId": 3,
+      "moveName": "Move 3: Precision in Speech (3 Levels)"
+    },
+    "competing-mitzvah": {
+      "he": "אִם אֶפְשָׁר לַמִּצְוָה לֵיעָשׂוֹת עַל יְדֵי אֲחֵרִים – תֵּיעָשֶׂה עַל יְדֵי אֲחֵרִים, וְיֵלֵךְ הוּא בִּכְבוֹד אָבִיו.",
+      "translit": "Im efshar la'mitzvah lei'asot al yedei acherim — tei'aseh al yedei acherim, v'yelech hu bi'chvod aviv.",
+      "literal": "If the mitzvah can be performed by others, let it be performed by others, and let him attend to his father's honor.",
+      "nuance": "Isi ben Yehudah (whom the halakhah follows) does not ask 'Which mitzvah is holier?' He asks a practical systems question: 'Can someone else cover the other mitzvah?'",
+      "moveId": 4,
+      "moveName": "Move 4: Delegable vs. Non-Delegable Duties"
+    },
+    "waiving-honor": {
+      "he": "הָאָב שֶׁמָּחַל עַל כְּבוֹדוֹ – כְּבוֹדוֹ מָחוּל. הָרַב שֶׁמָּחַל עַל כְּבוֹדוֹ – אֵין כְּבוֹדוֹ מָחוּל.",
+      "translit": "Ha'av she'machal al kevodo — kevodo machul. Ha'rav she'machal al kevodo — ein kevodo machul.",
+      "literal": "A father who waives his honor—his honor is waived. A teacher who waives his honor—his honor is not waived.",
+      "nuance": "Machal (מָחַל) is a legal term for waiving a debt or right. You can only waive what belongs to you—which immediately raises the question: whose honor is a teacher's honor?",
+      "moveId": 5,
+      "moveName": "Move 5: Who Owns the Honor?"
+    },
+    "rashi-correcting": {
+      "he": "מקרא כתוב בתורה כך - ואומר לו המקרא כמו שהוא כתוב והוא עצמו יבין שטעה:",
+      "translit": "Mikra katuv ba'Torah kach — v'omer lo ha'mikra kemo she'hu katuv v'hu atzmo yavin she'ta'ah.",
+      "literal": "He states the verse as it is written, and he himself will realize that he erred.",
+      "nuance": "Rashi highlights the relational goal: truth is preserved without putting the child in the seat of judge—letting the parent arrive at the correction with dignity intact.",
+      "moveId": 3,
+      "moveName": "Move 3: Precision in Speech (3 Levels)"
+    }
+  },
+  "moves": [
+    {
+      "id": 1,
+      "shortTitle": "Property vs. Lost Time",
+      "title": "If the Father Pays, How Is There Still a Financial Cost?",
+      "kicker": "Move 1 · Confirming a Hidden Category",
+      "hebrew": "מָה לְהַלָּן בְּחֶסְרוֹן כִּיס, אַף כָּאן בְּחֶסְרוֹן כִּיס. וְאִי אָמְרַתְּ מִשֶּׁל אָב, מַאי נָפְקָא לֵיהּ מִינֵּיהּ? לְבִיטּוּל מְלָאכָה.",
+      "translit": "Mah l'halan b'chesron kis, af kan b'chesron kis. V'i amrat m'shel av, mai nafka lei minei? L'bitul melachah.",
+      "english": "Just as honoring God involves financial loss, honoring parents involves financial loss. If you say expenses come from the father, what loss does the child have? Interruption of work (bitul melachah).",
+      "nuance": "Chesron kis (חֶסְרוֹן כִּיס, literally 'emptying/lack of the pocket') is challenged against m'shel av (from the father's property). The Gemara resolves the tension by naming bitul melachah—forgone earning time.",
+      "intro": {
+        "explorer": "Remember on Kiddushin 31b we noticed two different kinds of cost—money vs. time? On 32a, the Talmud itself makes that exact move! If a parent pays for their own food, how can honoring them still cost the child money?",
+        "student": "The Gemara rules like Rav Natan bar Oshaya (expenses come from the father's property)—then immediately challenges that ruling with a verse implying financial loss (chesron kis). Look at how it resolves the challenge.",
+        "deep": "Trace how Kiddushin 32a resolves the contradiction between 'm'shel av' and 'chesron kis' by introducing 'bitul melachah' (opportunity cost of labor)."
+      },
+      "widgetType": "choice",
+      "widgetPrompt": {
+        "explorer": "If the parent's own money pays for the groceries, what 'pocket loss' does the child still absorb?",
+        "student": "How can BOTH statements be true: (1) kibud comes from the father's property, AND (2) kibud involves financial loss for the child?",
+        "deep": "What conceptual distinction reconciles 'm'shel av' with 'chesron kis' on Kiddushin 32a?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "The two statements cannot both be true, so the Gemara rejects 'from the father's resources.'",
+          "feedback": "No—the Gemara keeps 'm'shel av' as the ruling and finds a second kind of financial loss."
+        },
+        {
+          "id": "b",
+          "text": "Even when the parent pays for the goods, the child still bears the financial cost of stopping work (bitul melachah).",
+          "good": true,
+          "feedback": "Exactly. Property expenditure and lost work time are two separate economic categories—and the Gemara explicitly names bitul melachah to distinguish them."
+        },
+        {
+          "id": "c",
+          "text": "Financial loss only means paying taxes on the parent's food.",
+          "feedback": "The Gemara's answer is specifically bitul melachah—stopping one's own work to attend to the parent."
+        }
+      ],
+      "insight": "When two sources seem to contradict ('from the father's money' vs. 'at the child's financial loss'), a Talmudic thinker splits the concept in two: direct property outlay vs. opportunity cost of labor.",
+      "reflectPrompt": "Notice also Rabbi Yehudah's remark right below this: feeding a father poor-tithe (ma'aser ani) may be technically permitted for extras, yet 'zila bei milta'—it cheapens him. Where else can something be technically legal yet still demean someone?",
+      "toolkitQuestion": "When two statements appear to collide, what hidden distinction allows both to be true simultaneously?"
+    },
+    {
+      "id": 2,
+      "shortTitle": "Precision in Speech",
+      "title": "How Do You Correct a Parent Without Humiliating Them?",
+      "kicker": "Move 2 · Testing a Spectrum of Phrasing",
+      "hebrew": "אַל יֹאמַר לוֹ ״אַבָּא עָבַרְתָּ עַל דִּבְרֵי תוֹרָה״, אֶלָּא אוֹמֵר לוֹ: ״אַבָּא כָּךְ כָּתוּב בַּתּוֹרָה״. ״כָּךְ כָּתוּב בַּתּוֹרָה״ – צַעוֹרֵי קָא מְצַעַר לֵיהּ! אֶלָּא אוֹמֵר לוֹ: ״אַבָּא, מִקְרָא כָּתוּב בַּתּוֹרָה כָּךְ״.",
+      "translit": "Al yomar lo 'Abba avarta al divrei Torah'... 'Abba kach katuv ba'Torah' — tza'orei ka'metza'er lei! Ela omer lo: 'Abba, mikra katuv ba'Torah kach.'",
+      "english": "Do not say 'Father, you broke the Torah.' Even 'Father, this is what is written in the Torah' causes him pain! Instead say: 'Father, a verse is written in the Torah like this.'",
+      "nuance": "Look at how tiny the verbal difference is between Level 2 ('kach katuv') and Level 3 ('mikra katuv... kach'). Rashi explains why Level 3 works: you place the text in front of him neutrally so 'he himself will realize he erred' (v'hu atzmo yavin she'ta'ah).",
+      "intro": {
+        "explorer": "What if your parent makes a real mistake—you can't stay silent, but you also can't embarrass them! The Talmud tests three exact ways to say it. Click through the spectrum below to feel how a few words change everything.",
+        "student": "Shmuel rebukes Rav Yehudah for bluntly telling his father 'Don't teach it that way.' The Gemara then refines how to correct a parent across three levels of speech. Inspect the spectrum.",
+        "deep": "Examine the three-step linguistic refinement on 32a (accusation -> pointed correction -> neutral citation) and Rashi's psychological rationale."
+      },
+      "widgetType": "spectrum",
+      "widgetPrompt": {
+        "explorer": "Click each level to compare how the exact same truth lands differently depending on how you phrase it.",
+        "student": "Compare the three phrasings and notice why the Gemara rejects even the second one.",
+        "deep": "Analyze the three-tier speech spectrum and what differentiates Level 2 from Level 3."
+      },
+      "spectrum": [
+        { "id": "c1", "level": "Rejected (Direct)", "title": "'Father, you broke the Torah'", "desc": "Accuses the parent directly and puts the child in the seat of judge." },
+        { "id": "c2", "level": "Still Rejected (Pointed)", "title": "'Father, THIS is written in the Torah'", "desc": "Sounds polite on the surface, yet the Gemara notes 'tza'orei ka'metza'er lei'—it still stings as an implicit accusation." },
+        { "id": "c3", "level": "Endorsed (Neutral)", "title": "'Father, a verse is written like this...'", "desc": "Poses the text neutrally (like a question or study point) so, as Rashi writes, 'he himself will realize he erred.'" }
+      ],
+      "spectrumNote": "Notice that truth is never sacrificed—the parent still learns the correct law—yet dignity is preserved by changing how the words are framed.",
+      "insight": "In Talmudic ethics, tiny differences in wording carry real weight. Preserving truth and preserving a parent's dignity are not mutually exclusive—they depend on letting the parent reach the insight themselves.",
+      "reflectPrompt": "Think of a time you had to correct someone senior to you (a parent, teacher, or colleague). What wording helped them hear it without losing face?",
+      "toolkitQuestion": "How do subtle shifts in wording change the relational impact of saying the exact same factual truth?"
+    },
+    {
+      "id": 3,
+      "shortTitle": "Competing Duties",
+      "title": "Your Parent Asks for Water — And Another Mitzvah Calls",
+      "kicker": "Move 3 · Splitting Delegable vs. Non-Delegable Work",
+      "hebrew": "אַבָּא אוֹמֵר: ״הַשְׁקֵינִי מַיִם״, וּמִצְוָה לַעֲשׂוֹת... אִם אֶפְשָׁר לַמִּצְוָה לֵיעָשׂוֹת עַל יְדֵי אֲחֵרִים – תֵּיעָשֶׂה עַל יְדֵי אֲחֵרִים, וְיֵלֵךְ הוּא בִּכְבוֹד אָבִיו.",
+      "translit": "Abba omer: hashkeini mayim, u'mitzvah la'asot... im efshar la'mitzvah lei'asot al yedei acherim...",
+      "english": "Father says 'give me water,' and there is another mitzvah to do. Isi ben Yehudah says: If the other mitzvah can be done by others, let others do it and attend to your father's honor.",
+      "nuance": "Elazar ben Matya's logic ('both my father and I are obligated in the mitzvah') gives priority to the other mitzvah; Isi ben Yehudah (the accepted halakhah) inserts a practical filter: can someone else fulfill it?",
+      "intro": {
+        "explorer": "What if your parent needs you at the exact moment another important duty comes up? Instead of guessing which duty is 'bigger,' Isi ben Yehudah asks one super practical question: Can someone else handle the other duty?",
+        "student": "Compare Elazar ben Matya's rule with Isi ben Yehudah's accepted ruling. Test the delegability filter across these concrete scenarios.",
+        "deep": "Apply Isi ben Yehudah's criterion ('efshar l'mitzvah lei'asot al yedei acherim') across four conflict scenarios."
+      },
+      "widgetType": "splitter",
+      "widgetPrompt": {
+        "explorer": "Sort each conflict: Can others handle the competing duty (stay with your parent), or can ONLY you do it (handle the other duty first)?",
+        "student": "Apply Isi ben Yehudah's filter to each competing-obligation case.",
+        "deep": "Classify each conflict under Isi ben Yehudah's delegability test."
+      },
+      "splitScenario": "Your parent asks for immediate help at the same moment another mitzvah arises.",
+      "splitCategories": [
+        { "value": "parent", "label": "Others Can Cover -> Honor Parent" },
+        { "value": "mitzvah", "label": "Only You Can Do It -> Do Mitzvah" }
+      ],
+      "splitItems": [
+        { "id": "cm1", "text": "A community funeral or charity drive already has plenty of volunteers available", "expected": "parent", "note": "Can be done by others—so Isi ben Yehudah rules: attend to your parent's honor." },
+        { "id": "cm2", "text": "The time window for a personal obligation (like Shema) is about to expire", "expected": "mitzvah", "note": "No one else can fulfill your personal time-bound mitzvah—so both you and your parent are obligated in it." },
+        { "id": "cm3", "text": "An urgent communal task where you are the only person present who can act", "expected": "mitzvah", "note": "Cannot be done by others—takes priority until handled." },
+        { "id": "cm4", "text": "A neighbor needs a ride and two other friends are already offering to drive", "expected": "parent", "note": "Delegable to others—stay and care for your parent." }
+      ],
+      "insight": "When two real obligations collide, do not only rank them in the abstract. Ask a structural question: which obligation can be covered by someone else, and which one uniquely depends on you right now?",
+      "reflectPrompt": "Notice how Isi ben Yehudah's rule avoids putting parents and other mitzvot in an unnecessary Either/Or battle. Where in daily life does asking 'can someone else cover this?' resolve a tough conflict?",
+      "toolkitQuestion": "When two legitimate obligations collide, what practical structural variable resolves the conflict without demeaning either one?"
+    },
+    {
+      "id": 4,
+      "shortTitle": "Who Owns the Honor?",
+      "title": "Why Can a Parent Waive Honor — While a Teacher's Waiver Is Debated?",
+      "kicker": "Move 4 · Framing & Ownership Contrast",
+      "hebrew": "הָאָב שֶׁמָּחַל עַל כְּבוֹדוֹ – כְּבוֹדוֹ מָחוּל. הָרַב שֶׁמָּחַל עַל כְּבוֹדוֹ – אֵין כְּבוֹדוֹ מָחוּל.",
+      "translit": "Ha'av she'machal al kevodo — kevodo machul. Ha'rav she'machal al kevodo — ein kevodo machul.",
+      "english": "A father who waives his honor—his honor is waived. A teacher who waives his honor—his honor is not waived (disputed by Rav Yosef).",
+      "nuance": "Rava explains why God can waive honor while a human teacher may not: 'Torah dilei hi'—God owns the Torah, whereas a teacher holds Torah in trust. Asking 'who can waive X?' exposes who actually owns X.",
+      "intro": {
+        "explorer": "If a parent says 'Please don't stand up for me, just relax,' can they waive their honor? The Talmud says YES. What if a Torah teacher says the same thing? Suddenly the rabbis argue! Tag the difference below.",
+        "student": "Kiddushin 32a contrasts a parent waiving honor with a teacher waiving honor. Notice how asking 'Can this right be waived?' reveals the underlying nature of the relationship.",
+        "deep": "Examine the machloket between Rav Chisda and Rav Yosef (with Rava's rejoinder) on waiving honor: waivability functions as a diagnostic test of ownership."
+      },
+      "widgetType": "pattern",
+      "widgetPrompt": {
+        "explorer": "Tap each case to label whether the honor belongs to the person (Personal Right -> Can Waive) or to something larger they represent (Held in Trust -> Debated/Cannot Waive).",
+        "student": "Classify each role's honor by whether it is personal property or held in trust.",
+        "deep": "Apply Rava's ownership test across these cases of waiving honor."
+      },
+      "patternLabels": {
+        "first": "Personal Right (Waivable)",
+        "second": "Held in Trust (Debated / Non-Waivable)"
+      },
+      "patternColumns": [
+        {
+          "heading": "Parent & God (Per Rava)",
+          "items": [
+            { "id": "w1", "text": "A father telling his child not to stand or fuss over him", "he": "הָאָב שֶׁמָּחַל עַל כְּבוֹדוֹ" },
+            { "id": "w2", "text": "God going before Israel in a pillar of cloud (God owns the world & Torah)", "he": "הַקָּדוֹשׁ בָּרוּךְ הוּא עָלְמָא דִּילֵיהּ הוּא" }
+          ]
+        },
+        {
+          "heading": "Teacher / Institutional Role",
+          "items": [
+            { "id": "w3", "text": "A Torah teacher waiving honor (per Rav Chisda: the Torah is not purely theirs)", "he": "הָרַב שֶׁמָּחַל עַל כְּבוֹדוֹ" },
+            { "id": "w4", "text": "A king or judge waiving the dignity of an office they represent", "he": "" }
+          ]
+        }
+      ],
+      "insight": "A sharp Talmudic diagnostic: ask whether a right can be waived (mechilah). A parent can waive their own honor because it is a personal relational right—giving families real breathing room when a parent genuinely prefers informality.",
+      "reflectPrompt": "How does knowing that a parent CAN waive their honor change the day-to-day reality of caring for parents?",
+      "toolkitQuestion": "Can a person waive this obligation—and what does waivability reveal about who actually owns the right?"
+    },
+    {
+      "id": 5,
+      "shortTitle": "Pulling the Whole Sugya Together",
+      "title": "The Complete Arc of Kiddushin 30b–32a",
+      "kicker": "Move 5 · Synthesis & Textual Boundaries",
+      "hebrew": "אֵיזֶהוּ מוֹרָא וְאֵיזֶהוּ כִּיבּוּד · כִּיבּוּד מִשֶּׁל מִי · הָאָב שֶׁמָּחַל עַל כְּבוֹדוֹ – כְּבוֹדוֹ מָחוּל",
+      "translit": "Eizehu mora v'eizehu kibud · Kibud mi shel mi · Ha'av she'machal al kevodo — kevodo machul.",
+      "english": "What is reverence and honor · Whose resources · A parent who waives their honor.",
+      "nuance": "Across four pages (30b–32a), the Talmud moves from theology (three partners) to psychology (word order) to extreme exemplars (Dama) to observable definitions (31b) to real-world friction (lost work time, correcting errors, competing mitzvot, and waiving honor).",
+      "intro": {
+        "explorer": "You have now walked through the Talmud's main unit on honoring parents from 30b to 32a. Review the full arc below and complete the final discipline check.",
+        "student": "Zoom out across the entire Kiddushin 30b–32a sequence to see how each page adds a layer—and what still lies outside this sugya.",
+        "deep": "Synthesize the architectural progression of Kiddushin 30b–32a and confirm its halakhic boundary."
+      },
+      "widgetType": "arc",
+      "widgetPrompt": {
+        "explorer": "Click through the three stages of the full unit, then check the final True/False question.",
+        "student": "Trace the movement across Kiddushin 30b–32a and verify textual scope.",
+        "deep": "Review the four-page arc and confirm what requires later codification."
+      },
+      "stages": [
+        {
+          "id": "st1",
+          "label": "1. Foundation (30b–31a)",
+          "title": "Partnership & Balance",
+          "desc": "Parents and God are partners in creating life, and the Torah reverses word order to keep mother and father equal."
+        },
+        {
+          "id": "st2",
+          "label": "2. Horizon & Practice (31a–31b)",
+          "title": "Stories, Stance & Definitions",
+          "desc": "Dama ben Netina and Avimi's pheasant-vs.-mill paradox pair with the concrete lists of mora (prohibitions) and kibud (actions)."
+        },
+        {
+          "id": "st3",
+          "label": "3. Real-World Friction (32a)",
+          "title": "Time, Speech, Priorities & Waiver",
+          "desc": "The Gemara tackles lost wages (bitul melachah), correcting a parent gently, competing mitzvot, and a parent's power to waive honor."
+        }
+      ],
+      "scopeQuestion": "True or False: Once you finish Kiddushin 30b–32a, you have every halakhic detail of parent-child law without needing later sources like Rambam or Shulchan Aruch.",
+      "scopeAnswer": "False. Kiddushin 30b–32a lays the foundational Talmudic structure, while practical rulings on edge cases (such as a parent who asks a child to violate Torah, or complex eldercare finances) draw on additional sugyot (like Yevamot 5b–6a) and later codifiers.",
+      "insight": "Studying a full sugya teaches how Talmud thinks: it builds from core meaning to concrete behavior to real-world friction—always distinguishing what this text settles from what requires wider sources.",
+      "reflectPrompt": "Across all four Kiddushin labs (30b–32a), what is one question you now want to carry into your next conversation or study session?",
+      "toolkitQuestion": "How do the individual pieces of this sugya build on one another—and where do we look next for unresolved edge cases?"
+    }
+  ]
+}

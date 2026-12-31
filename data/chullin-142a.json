@@ -1,0 +1,177 @@
+{
+  "id": "chullin-142a",
+  "ref": "Chullin 142a & Kiddushin 39b",
+  "title": "Length of Days, Theodicy & the Broken Ladder",
+  "subtitle": "Chullin 142a (Reward, Suffering & Risk)",
+  "sefariaUrl": "https://www.sefaria.org/Chullin.142a",
+  "compiledAt": "2026-12-28",
+  "sourceText": {
+    "refLabel": "Talmud Bavli, Chullin 142a (parallel: Kiddushin 39b)",
+    "segments": [
+      {
+        "phraseKey": "two-mitzvot",
+        "prefixHe": "תַּנְיָא, רַבִּי יַעֲקֹב אוֹמֵר: ",
+        "he": "בְּכִבּוּד אָב וָאֵם כְּתִיב: ״לְמַעַן יַאֲרִיכֻן יָמֶיךָ וּלְמַעַן יִיטַב לָךְ״, בְּשִׁילּוּחַ הַקֵּן כְּתִיב: ״לְמַעַן יִיטַב לָךְ וְהַאֲרַכְתָּ יָמִים״."
+      },
+      {
+        "phraseKey": "ladder-story",
+        "he": "הֲרֵי שֶׁאָמַר לוֹ אָבִיו: עֲלֵה לַבִּירָה וְהָבֵא לִי גּוֹזָלוֹת! וְעָלָה, וְשִׁלַּח אֶת הָאֵם וְלָקַח אֶת הַבָּנִים, וּבַחֲזָרָתוֹ נָפַל וָמֵת. הֵיכָן אֲרִיכוּת יָמָיו שֶׁל זֶה? וְהֵיכָן טוֹבָתוֹ שֶׁל זֶה?",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "olam-aroch",
+        "he": "אֶלָּא ״לְמַעַן יַאֲרִיכוּן יָמֶיךָ״ – בְּעוֹלָם שֶׁכּוּלּוֹ אָרוֹךְ, ״וּלְמַעַן יִיטַב לָךְ״ – לְעוֹלָם שֶׁכּוּלּוֹ טוֹב.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "shaky-ladder",
+        "he": "וְהָאָמַר רַבִּי אֶלְעָזָר: שְׁלוּחֵי מִצְוָה אֵינָן נִזּוֹקִים, לֹא בַּהֲלִיכָתָן וְלֹא בַּחֲזָרָתָן! סוּלָּם רָעוּעַ הֲוָה, וּמָקוֹם דְּקָבוּעַ הֶיזֵּקָא שָׁאנֵי.",
+        "lineBreakBefore": true
+      }
+    ]
+  },
+  "phrases": {
+    "two-mitzvot": {
+      "he": "בְּכִבּוּד אָב וָאֵם כְּתִיב: ״לְמַעַן יַאֲרִיכֻן יָמֶיךָ״, בְּשִׁילּוּחַ הַקֵּן כְּתִיב: ״וְהַאֲרַכְתָּ יָמִים״.",
+      "translit": "B'kibud av va'em ketiv: 'lema'an ya'arichun yamecha'... b'shiluach ha'ken ketiv: 'v'ha'arachta yamim.'",
+      "literal": "On honoring parents it is written 'so that your days may be long'; on sending away the mother bird it is written 'and you shall lengthen days.'",
+      "nuance": "The Torah attaches the exact same explicit reward—'long life'—to the weightiest mitzvah (honoring parents) and one of the lightest (sending away a mother bird before taking chicks). Putting them in one case creates an airtight stress test.",
+      "moveId": 1,
+      "moveName": "Move 1: Stress-Test a Promise Against Reality"
+    },
+    "ladder-story": {
+      "he": "עֲלֵה לַבִּירָה וְהָבֵא לִי גּוֹזָלוֹת! ... וּבַחֲזָרָתוֹ נָפַל וָמֵת. הֵיכָן אֲרִיכוּת יָמָיו שֶׁל זֶה?",
+      "translit": "Alei la'birah v'havei li gozalot... u'va'chazarato nafal va'met. Heichan arichut yamav shel zeh?",
+      "literal": "'Climb the tower and bring me fledgling birds!' ... On his way down he fell and died. Where is this person's length of days?",
+      "nuance": "The Gemara insists 'Rabbi Yaakov ma'aseh chaza'—this was not a hypothetical riddle; Rabbi Yaakov witnessed a real tragedy! And Rav Yosef notes that Elisha ben Abuyah (Acher) lost his faith witnessing this very kind of event.",
+      "moveId": 1,
+      "moveName": "Move 1: Stress-Test a Promise Against Reality"
+    },
+    "olam-aroch": {
+      "he": "״לְמַעַן יַאֲרִיכוּן יָמֶיךָ״ – בְּעוֹלָם שֶׁכּוּלּוֹ אָרוֹךְ",
+      "translit": "'Lema'an ya'arichun yamecha' — b'olam she'kulo aroch.",
+      "literal": "'So that your days may be long'—in a world that is entirely long (eternal).",
+      "nuance": "Rather than denying reality or blaming the victim (notice the Gemara explicitly rejects 'maybe he had a bad thought!'), Rabbi Yaakov re-reads 'long life' as referring to the World to Come—not a mechanical guarantee in this world.",
+      "moveId": 2,
+      "moveName": "Move 2: Reject Easy Victim-Blaming"
+    },
+    "shaky-ladder": {
+      "he": "סוּלָּם רָעוּעַ הֲוָה, וּמָקוֹם דְּקָבוּעַ הֶיזֵּקָא שָׁאנֵי.",
+      "translit": "Sulam ra'ua havah, u'makom d'kavua heizeika shanei.",
+      "literal": "It was a rickety ladder, and a place where danger is established/predictable is different.",
+      "nuance": "Sulam ra'ua (סוּלָּם רָעוּעַ, a broken/rickety ladder) introduces a vital practical distinction: doing a mitzvah—even honoring a parent—does NOT make physical danger disappear or excuse taking reckless risks.",
+      "moveId": 3,
+      "moveName": "Move 3: Separate Faith from Physical Safety"
+    }
+  },
+  "moves": [
+    {
+      "id": 1,
+      "shortTitle": "Test Promise vs. Reality",
+      "title": "A Son Obeys His Father — And Falls to His Death",
+      "kicker": "Move 1 · Confronting Real-World Contradictions",
+      "hebrew": "וְעָלָה, וְשִׁלַּח אֶת הָאֵם וְלָקַח אֶת הַבָּנִים, וּבַחֲזָרָתוֹ נָפַל וָמֵת. הֵיכָן אֲרִיכוּת יָמָיו שֶׁל זֶה?",
+      "translit": "V'alah, v'shilach et ha'em... u'va'chazarato nafal va'met. Heichan arichut yamav shel zeh?",
+      "english": "He climbed, sent away the mother bird, took the chicks—and on his way back down he fell and died. Where is his length of days?",
+      "nuance": "Notice the Gemara's intellectual honesty: it does not dodge the tragedy, and it explicitly refuses to invent a secret sin ('maybe he was thinking about sin' -> 'God does not count a bad thought as an act!').",
+      "intro": {
+        "explorer": "The Torah promises 'long life' for honoring your parents AND for sending away a mother bird before taking chicks. So Rabbi Yaakov asks a tough, honest question: What if a boy obeys his dad, climbs a tower, sends away the mother bird—doing BOTH mitzvot at once—and falls and dies? How does the Talmud handle that?",
+        "student": "Chullin 142a (and Kiddushin 39b) confronts a stark collision between the literal promise of the Fifth Commandment ('so your days may be long') and lived reality. Examine how the Gemara responds.",
+        "deep": "Trace how Rabbi Yaakov's case combines the two 'arichut yamim' mitzvot to force a theological re-reading—and watch which easy answers the Gemara rejects."
+      },
+      "widgetType": "choice",
+      "widgetPrompt": {
+        "explorer": "When the Talmud faces this tragedy, which answer does Rabbi Yaakov give?",
+        "student": "How does Rabbi Yaakov resolve the collision between 'so your days may be long' and the son's death?",
+        "deep": "What conclusion does Rabbi Yaakov draw, and what easy evasion does the Gemara reject along the way?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "The boy must have secretly had a bad thought, so he deserved to fall.",
+          "feedback": "Notice the Gemara explicitly tests and REJECTS this excuse: 'God does not punish an evil thought as an act,' and even if he had a fleeting doubt, if mitzvot paid out immediate physical protection, the two mitzvot should have protected him."
+        },
+        {
+          "id": "b",
+          "text": "There is no mechanical guarantee of physical reward in this world; 'length of days' refers to the World to Come ('a world that is entirely long').",
+          "good": true,
+          "feedback": "Exactly. Honoring parents is not a vending machine that guarantees a painless life here—and refusing to pretend otherwise protects honest faith (as Rav Yosef notes about Elisha ben Abuyah)."
+        },
+        {
+          "id": "c",
+          "text": "Honoring parents no longer carries any reward.",
+          "feedback": "Rabbi Yaakov affirms the reward—he relocates it from a naive transaction in this world to ultimate meaning beyond this world."
+        }
+      ],
+      "insight": "Honest Talmudic thinking never hides from hard facts that collide with simple readings of a verse. It rejects victim-blaming and deepens how we understand 'reward.'",
+      "reflectPrompt": "Why do you think treating mitzvot like a vending machine ('I honored my parents, so nothing bad can happen to me') can actually break someone's faith when tragedy strikes?",
+      "toolkitQuestion": "When lived reality collides with a simple reading of a text, what easy evasions does the Gemara reject before offering its real answer?"
+    },
+    {
+      "id": 2,
+      "shortTitle": "Faith vs. Physical Risk",
+      "title": "The Rickety Ladder: Mitzvot Do Not Cancel Gravity",
+      "kicker": "Move 2 · Splitting Spiritual Merit from Physical Safety",
+      "hebrew": "סוּלָּם רָעוּעַ הֲוָה, וּמָקוֹם דְּקָבוּעַ הֶיזֵּקָא שָׁאנֵי.",
+      "translit": "Sulam ra'ua havah, u'makom d'kavua heizeika shanei.",
+      "english": "It was a rickety ladder—and a place where danger is predictable is different.",
+      "nuance": "Even Rabbi Elazar's teaching ('those on a mitzvah mission are not harmed') stops at a 'sulam ra'ua' (rickety ladder) or 'makom d'kavua heizeika' (predictable danger). Doing a mitzvah never excuses ignoring physical safety.",
+      "intro": {
+        "explorer": "Wait—someone asks: 'Doesn't the Talmud say people on a mitzvah mission don't get hurt?' The Gemara answers in three words: 'It was a rickety ladder!' Sort these situations into 'Safe Mitzvah Care' vs. 'Predictable Danger (Do Not Rely on Miracles).'",
+        "student": "Chullin 142a introduces 'makom d'kavua heizeika' (established/predictable danger) as a hard limit on relying on spiritual protection. Sort each case below.",
+        "deep": "Apply the boundary of 'sulam ra'ua / makom d'kavua heizeika' across these four caregiving scenarios."
+      },
+      "widgetType": "splitter",
+      "widgetPrompt": {
+        "explorer": "Sort each scenario: Is this normal caregiving, or a 'rickety ladder' (predictable danger you must fix or avoid)?",
+        "student": "Separate ordinary mitzvah effort from predictable physical danger.",
+        "deep": "Classify each case under Chullin 142a's safety boundary."
+      },
+      "splitScenario": "A child is rushing to help a parent with errands and home repairs.",
+      "splitCategories": [
+        { "value": "safe", "label": "Normal Mitzvah Effort" },
+        { "value": "danger", "label": "Predictable Danger ('Rickety Ladder')" }
+      ],
+      "splitItems": [
+        { "id": "sl1", "text": "Climbing an unstable, broken ladder to fix a parent's roof without proper support", "expected": "danger", "note": "Literally the 'sulam ra'ua' of Chullin 142a—fix the ladder or hire a pro." },
+        { "id": "sl2", "text": "Driving in a severe ice storm at 80 mph to bring a non-urgent item to a parent", "expected": "danger", "note": "Makom d'kavua heizeika: honoring a parent never calls for reckless driving." },
+        { "id": "sl3", "text": "Taking a normal, safe trip across town to bring groceries and sit with a parent", "expected": "safe", "note": "Ordinary effort without established hazard—classic kibud." },
+        { "id": "sl4", "text": "Lifting a parent alone in a way that risks dropping them instead of using proper equipment or a second helper", "expected": "danger", "note": "Predictable physical hazard to both parent and child—use safe transfer methods." }
+      ],
+      "insight": "Spiritual merit does not suspend gravity. Honoring a parent requires practical responsibility and physical safety, never reckless reliance on miracles.",
+      "reflectPrompt": "How does 'it was a rickety ladder' protect both the child and the parent in everyday caregiving?",
+      "toolkitQuestion": "Where does the text draw a line between spiritual trust and practical physical responsibility?"
+    },
+    {
+      "id": 3,
+      "shortTitle": "Closing the Full Curriculum",
+      "title": "Honoring Parents Without Illusions",
+      "kicker": "Move 3 · Synthesis & Scope Check",
+      "hebrew": "בְּעוֹלָם שֶׁכּוּלּוֹ אָרוֹךְ... וּמָקוֹם דְּקָבוּעַ הֶיזֵּקָא שָׁאנֵי",
+      "translit": "B'olam she'kulo aroch... u'makom d'kavua heizeika shanei.",
+      "english": "In a world that is entirely long... and a place of predictable danger is different.",
+      "nuance": "Ending a comprehensive study of Kibud Av va'Em on Chullin 142a keeps the mitzvah grounded: we honor parents because it is right and meaningful, not as a magic shield against every hardship.",
+      "intro": {
+        "explorer": "Look at the big lesson of Chullin 142a and finish the final discipline check.",
+        "student": "Trace the three steps of Chullin 142a and test what it leaves open.",
+        "deep": "Synthesize Chullin 142a's theological and practical boundaries."
+      },
+      "widgetType": "arc",
+      "widgetPrompt": {
+        "explorer": "Click through the three stages, then answer the True/False check.",
+        "student": "Review the arc and verify the scope boundary.",
+        "deep": "Confirm the synthesis and scope limit."
+      },
+      "stages": [
+        { "id": "st1", "label": "1. Honest Question", "title": "Where Is His Long Life?", "desc": "Rabbi Yaakov looks straight at a tragedy without denying it or blaming the victim." },
+        { "id": "st2", "label": "2. Deeper Meaning", "title": "Beyond Simple Transactions", "desc": "Honoring parents is not a transactional insurance policy in this world; its ultimate horizon is eternal." },
+        { "id": "st3", "label": "3. Practical Realism", "title": "Fix the Rickety Ladder", "desc": "Doing a mitzvah never excuses ignoring real physical danger." }
+      ],
+      "scopeQuestion": "True or False: Because Rabbi Yaakov says 'reward for mitzvot is not in this world,' honoring parents has no positive impact on family life in this world.",
+      "scopeAnswer": "False. Rabbi Yaakov is refuting a mechanical guarantee of physical invulnerability—not denying the real human gratitude, dignity, and relational strength that honoring parents builds in this world.",
+      "insight": "A mature Talmudic outlook honors parents with full devotion, practical safety, and zero transactional illusions.",
+      "reflectPrompt": "Across all 11 sugyot on honoring parents, which single idea or thinking move will stay with you longest?",
+      "toolkitQuestion": "How does this passage deepen our motive for doing what is right when simple transactional promises fall short?"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "id": "kiddushin-31a",
+  "ref": "Kiddushin 31a–31b",
+  "title": "How Far Does Honor Go? Dama ben Netina & Attitude vs. Action",
+  "subtitle": "Kiddushin 31a–31b (Limits, Humiliation & Inner Stance)",
+  "sefariaUrl": "https://www.sefaria.org/Kiddushin.31a",
+  "compiledAt": "2026-12-28",
+  "sourceText": {
+    "refLabel": "Talmud Bavli, Kiddushin 31a–31b",
+    "segments": [
+      {
+        "phraseKey": "ad-heichan",
+        "he": "בְּעוֹ מִינֵּיהּ מֵרַב עוּלָּא: עַד הֵיכָן כִּיבּוּד אָב וָאֵם? אָמַר לָהֶם: צְאוּ וּרְאוּ מָה עָשָׂה נׇכְרִי אֶחָד בְּאַשְׁקְלוֹן, וְדָמָא בֶּן נְתִינָה שְׁמוֹ."
+      },
+      {
+        "phraseKey": "key-under-pillow",
+        "he": "בִּקְּשׁוּ מִמֶּנּוּ חֲכָמִים אֲבָנִים לָאֵפוֹד בְּשִׁשִּׁים רִיבּוֹא שָׂכָר, וְרַב כָּהֲנָא מַתְנֵי בִּשְׁמוֹנִים רִיבּוֹא, וְהָיָה מַפְתֵּחַ מוּנָּח תַּחַת מְרַאֲשׁוֹתָיו שֶׁל אָבִיו, וְלֹא צִיעֲרוֹ."
+      },
+      {
+        "phraseKey": "metzuveh",
+        "he": "גָּדוֹל מְצֻוֶּוה וְעוֹשֶׂה מִמִּי שֶׁאֵינוֹ מְצֻוֶּוה וְעוֹשֶׂה.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "public-shame",
+        "he": "פַּעַם אַחַת הָיָה לָבוּשׁ סִירְקוֹן שֶׁל זָהָב, וְהָיָה יוֹשֵׁב בֵּין גְּדוֹלֵי רוֹמִי. וּבָאתָה אִמּוֹ וּקְרָעַתּוּ מִמֶּנּוּ, וְטָפְחָה לוֹ עַל רֹאשׁוֹ, וְיָרְקָה לוֹ בְּפָנָיו, וְלֹא הִכְלִימָהּ.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "pheasant-mill",
+        "he": "תָּנֵי אֲבִימִי בְּרֵיהּ דְּרַבִּי אֲבָהוּ: יֵשׁ מַאֲכִיל לְאָבִיו פַּסְיוֹנֵי וְטוֹרְדוֹ מִן הָעוֹלָם, וְיֵשׁ מַטְחִינוֹ בָּרֵיחַיִם וּמְבִיאוֹ לְחַיֵּי הָעוֹלָם הַבָּא.",
+        "lineBreakBefore": true
+      }
+    ],
+    "rashiLabel": "Rashi on Kiddushin 31a",
+    "rashiSegments": [
+      {
+        "phraseKey": "rashi-pasyoni",
+        "he": "וטורדו מן העולם - שנענש עליו שמראה לו צרות עין על סעודתו:"
+      }
+    ]
+  },
+  "phrases": {
+    "ad-heichan": {
+      "he": "עַד הֵיכָן כִּיבּוּד אָב וָאֵם? אָמַר לָהֶם: צְאוּ וּרְאוּ...",
+      "translit": "Ad heichan kibud av va'em? Amar lahem: tze'u u're'u...",
+      "literal": "Until where (how far) is honoring father and mother? He said to them: Go out and see...",
+      "nuance": "Notice the answer format: asked for an upper limit ('ad heichan'), Rav Ulla does not give a formula or dollar cap—he points to a lived case ('go out and see') of a non-Jew who was not even commanded in the mitzvah.",
+      "moveId": 1,
+      "moveName": "Move 1: Question the Answer Format"
+    },
+    "key-under-pillow": {
+      "he": "וְהָיָה מַפְתֵּחַ מוּנָּח תַּחַת מְרַאֲשׁוֹתָיו שֶׁל אָבִיו, וְלֹא צִיעֲרוֹ.",
+      "translit": "V'hayah mafteach munach tachat me'ra'ashotav shel aviv, v'lo tzi'aro.",
+      "literal": "And the key was resting under his father's pillow, and he did not distress/disturb him.",
+      "nuance": "Lo tzi'aro (לֹא צִיעֲרוֹ) means he did not cause him discomfort—even waking him from sleep—and note that Dama lost a potential profit (prevented gain), not cash taken out of his pocket.",
+      "moveId": 2,
+      "moveName": "Move 2: Separate Types of Cost"
+    },
+    "metzuveh": {
+      "he": "גָּדוֹל מְצֻוֶּוה וְעוֹשֶׂה מִמִּי שֶׁאֵינוֹ מְצֻוֶּוה וְעוֹשֶׂה.",
+      "translit": "Gadol metzuveh v'oseh mi'mi she'eino metzuveh v'oseh.",
+      "literal": "Greater is one who is commanded and does than one who is not commanded and does.",
+      "nuance": "Modern intuition often assumes volunteering freely is nobler than acting under obligation. Rabbi Chanina flips that intuition—and Rav Yosef publicly reverses his own earlier view because of it.",
+      "moveId": 4,
+      "moveName": "Move 4: Challenge Intuition (Commanded vs. Voluntary)"
+    },
+    "public-shame": {
+      "he": "וּבָאתָה אִמּוֹ וּקְרָעַתּוּ מִמֶּנּוּ, וְטָפְחָה לוֹ עַל רֹאשׁוֹ, וְיָרְקָה לוֹ בְּפָנָיו, וְלֹא הִכְלִימָהּ.",
+      "translit": "U'vatah imo u'kera'atu mimenu, v'tafchah lo al rosho, v'yarkah lo b'fanav, v'lo hichlimah.",
+      "literal": "His mother came and tore it off him, struck him on his head, and spat in his face—and he did not shame her.",
+      "nuance": "Lo hichlimah (לֹא הִכְלִימָהּ, did not humiliate/reproach her) is framed as restraint, not praise of the mother's act. The Gemara distinguishes enduring public embarrassment from humiliating a parent in return.",
+      "moveId": 2,
+      "moveName": "Move 2: Separate Types of Cost"
+    },
+    "pheasant-mill": {
+      "he": "יֵשׁ מַאֲכִיל לְאָבִיו פַּסְיוֹנֵי וְטוֹרְדוֹ מִן הָעוֹלָם, וְיֵשׁ מַטְחִינוֹ בָּרֵיחַיִם וּמְבִיאוֹ לְחַיֵּי הָעוֹלָם הַבָּא.",
+      "translit": "Yesh ma'achil l'aviv pasyonei v'tordo min ha'olam, v'yesh matchino ba'rechayim u'mevi'o l'chayei ha'olam haba.",
+      "literal": "There is one who feeds his father pheasants and drives himself from the world, and one who has him grind at the mill and brings himself to the World to Come.",
+      "nuance": "Look at the verb ma'achil (מַאֲכִיל, feeding)—the exact same verb from Kiddushin 31b! Here Avimi shows that external action alone cannot be judged without the words, tone, and intention behind it.",
+      "moveId": 5,
+      "moveName": "Move 5: Flip Action vs. Inner Stance"
+    },
+    "rashi-pasyoni": {
+      "he": "וטורדו מן העולם - שנענש עליו שמראה לו צרות עין על סעודתו:",
+      "translit": "V'tordo min ha'olam — she'ne'enash alav she'mar'eh lo tzarut ayin al se'udato.",
+      "literal": "Drives him from the world—he is punished for showing him a 'narrow eye' (grudging resentment) over his meal.",
+      "nuance": "Tzarut ayin (צָרוּת עַיִן, literally 'narrowness of eye') is visible grudgingness. Feeding luxury food while making a parent feel like a burden turns an act of kibud into its opposite.",
+      "moveId": 5,
+      "moveName": "Move 5: Flip Action vs. Inner Stance"
+    }
+  },
+  "moves": [
+    {
+      "id": 1,
+      "shortTitle": "Question the Answer Format",
+      "title": "Asked for a Limit ('How Far?'), Why Answer with a Story?",
+      "kicker": "Move 1 · Beyond Rules and Formulas",
+      "hebrew": "בְּעוֹ מִינֵּיהּ מֵרַב עוּלָּא: עַד הֵיכָן כִּיבּוּד אָב וָאֵם? אָמַר לָהֶם: צְאוּ וּרְאוּ מָה עָשָׂה נׇכְרִי אֶחָד בְּאַשְׁקְלוֹן",
+      "translit": "Be'u minei me'Rav Ulla: ad heichan kibud av va'em? Amar lahem: tze'u u're'u mah asah nochri echad b'Ashkelon.",
+      "english": "They asked Rav Ulla: How far does honoring parents go? He said to them: Go out and see what a non-Jew in Ashkelon did.",
+      "nuance": "'Ad heichan' (עַד הֵיכָן) asks for an outer boundary. Answering 'tze'u u're'u' ('go out and see') deliberately avoids giving a fixed ceiling—and picks someone outside the covenant as the benchmark.",
+      "intro": {
+        "explorer": "When someone asks 'How far do I have to go to honor my parents?', you might expect a clear limit like 'up to 10% of your money.' Instead, the rabbis say: 'Go look at what Dama ben Netina did.' Why answer a limit question with a story?",
+        "student": "The students ask a boundary question: 'Ad heichan?' (How far?). Both Rav Ulla and Rabbi Eliezer refuse to state a neat formula and instead point to Dama ben Netina. Pause and ask why.",
+        "deep": "Interrogate the mismatch between the question ('ad heichan'—seeking a quantitative cap) and the response ('tze'u u're'u'—an extreme narrative exemplar of a non-Jew)."
+      },
+      "widgetType": "choice",
+      "widgetPrompt": {
+        "explorer": "Why do you think the sages answered 'How far does honoring parents go?' with a real story about someone who wasn't even commanded in the mitzvah?",
+        "student": "What does answering 'ad heichan' with Dama ben Netina's story accomplish that a numeric rule would miss?",
+        "deep": "What conceptual point is encoded in choosing both a narrative exemplar and a non-commanded protagonist?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Because the sages did not know any actual laws of honoring parents.",
+          "feedback": "Kiddushin 31b–32a has very detailed halakhic rules. The choice of a story here is deliberate."
+        },
+        {
+          "id": "b",
+          "text": "Because showing extreme restraint in a real human moment—especially by someone not even commanded—exposes how small our usual excuses are before we even draw legal lines.",
+          "good": true,
+          "feedback": "Yes. A story makes the standard concrete and visible, and picking a non-Jew sets up Rabbi Chanina's argument: if someone not commanded goes this far, what does that say about someone who is commanded?"
+        },
+        {
+          "id": "c",
+          "text": "Because every child is legally required to lose 600,000 gold coins.",
+          "feedback": "Notice the Gemara later debates whether kibud requires spending the child's own money at all (m'shel av vs. m'shel ben). The story sets a horizon of restraint rather than a literal dollar quota."
+        }
+      ],
+      "insight": "When the Talmud answers a legal 'how far?' question with a story instead of a number, ask what a concrete example shows that an abstract cap cannot—and still check later how the halakhah defines the formal boundary.",
+      "reflectPrompt": "When does a concrete example teach you more about a value than a written rule?",
+      "toolkitQuestion": "Why did the text answer with a story, analogy, or case instead of an abstract rule?"
+    },
+    {
+      "id": 2,
+      "shortTitle": "Split Types of Cost",
+      "title": "Missed Profit vs. Public Humiliation",
+      "kicker": "Move 2 · Separating Different Tests of Restraint",
+      "hebrew": "בְּשִׁשִּׁים רִיבּוֹא שָׂכָר... וְלֹא צִיעֲרוֹ · וְטָפְחָה לוֹ עַל רֹאשׁוֹ, וְיָרְקָה לוֹ בְּפָנָיו, וְלֹא הִכְלִימָהּ.",
+      "translit": "B'shishim ribo sachar... v'lo tzi'aro · V'tafchah lo al rosho, v'yarkah lo b'fanav, v'lo hichlimah.",
+      "english": "Forgoing 600,000 in profit so as not to wake his father · Enduring his mother tearing his robe and spitting in his face before Roman dignitaries without shaming her.",
+      "nuance": "Look at the two closing verbs: 'v'lo tzi'aro' (did not disturb/distress him) vs. 'v'lo hichlimah' (did not humiliate her). The first tests financial sacrifice; the second tests ego and public dignity.",
+      "intro": {
+        "explorer": "The Talmud tells TWO different stories about Dama ben Netina—one with his father and one with his mother. Why tell both? Sort the details below to see the two completely different kinds of pressure they test.",
+        "student": "The Gemara brings two separate episodes about Dama ben Netina. Rather than treating them as repetitive praise, separate what each episode actually tests.",
+        "deep": "Disaggregate the two Dama ben Netina traditions (forgone commercial profit vs. public humiliation among Roman elites) into distinct axes of restraint."
+      },
+      "widgetType": "splitter",
+      "widgetPrompt": {
+        "explorer": "Sort each test into 'Financial Cost' or 'Ego & Public Dignity.'",
+        "student": "Separate the material/financial tests from the dignity/ego tests.",
+        "deep": "Classify each pressure point in the Dama ben Netina traditions."
+      },
+      "splitScenario": "Dama ben Netina faces two extreme moments: losing a massive gem sale while his father sleeps, and being publicly struck and spat on by his mother in front of Roman leaders.",
+      "splitCategories": [
+        { "value": "money", "label": "Financial / Material Cost" },
+        { "value": "ego", "label": "Ego / Public Dignity Cost" }
+      ],
+      "splitItems": [
+        { "id": "d1", "text": "Passing up 600,000 in profit rather than waking a sleeping father for a key", "expected": "money", "note": "Financial cost—specifically forgone profit (meniat revach), not even direct out-of-pocket loss." },
+        { "id": "d2", "text": "Having a gold silk robe torn off in front of Roman dignitaries without snapping back", "expected": "ego", "note": "Ego and public dignity—harder for many people than losing money." },
+        { "id": "d3", "text": "Charging the sages only the exact amount lost when the red heifer is born", "expected": "money", "note": "Financial restraint—treating honor as non-profit rather than cashing in." },
+        { "id": "d4", "text": "Being struck and spat on in public and refusing to humiliate the parent in return (lo hichlimah)", "expected": "ego", "note": "Emotional restraint under acute public shame—notice it asks for 'not shaming her,' not pretending the act was pleasant." }
+      ],
+      "insight": "When the Talmud tells two stories on the same topic, check whether they test different human vulnerabilities. Here, one tests attachment to money and the other tests attachment to public status and ego.",
+      "reflectPrompt": "Which is harder in real life: absorbing a financial inconvenience for a parent, or absorbing embarrassment in front of peers without humiliating them back?",
+      "toolkitQuestion": "When a passage gives two cases or stories, what distinct pressure or variable does each one test?"
+    },
+    {
+      "id": 3,
+      "shortTitle": "Commanded vs. Voluntary",
+      "title": "Why Is Doing What You Are Commanded 'Greater' Than Volunteering?",
+      "kicker": "Move 3 · Challenging Everyday Intuition",
+      "hebrew": "גָּדוֹל מְצֻוֶּוה וְעוֹשֶׂה מִמִּי שֶׁאֵינוֹ מְצֻוֶּוה וְעוֹשֶׂה.",
+      "translit": "Gadol metzuveh v'oseh mi'mi she'eino metzuveh v'oseh.",
+      "english": "Greater is one who is commanded and acts than one who is not commanded and acts.",
+      "nuance": "Rav Yosef (who was blind) originally wanted to throw a party if the law exempted him from mitzvot so he could do them voluntarily—then completely reversed himself after hearing Rabbi Chanina. The Gemara surfaces our natural intuition before overturning it.",
+      "intro": {
+        "explorer": "Most people think: 'If nobody makes me do something good and I do it anyway, that's MORE impressive!' Rav Yosef thought the exact same thing—until he changed his mind. Look at the spectrum below to think about why obligation changes the act.",
+        "student": "Right after praising Dama ben Netina (who was not commanded), Rabbi Chanina states a counterintuitive principle: being commanded and acting is greater than acting without obligation. Probe what changes when a duty is commanded.",
+        "deep": "Examine Rav Yosef's reversal on 'gadol metzuveh v'oseh.' Select the psychological and structural factors that make commanded action heavier than voluntary action."
+      },
+      "widgetType": "spectrum",
+      "widgetPrompt": {
+        "explorer": "Click the reasons why doing something you HAVE to do can actually be harder and deeper than doing it only when you feel like it.",
+        "student": "Select which aspects of obligation separate 'commanded and acts' from 'voluntary.'",
+        "deep": "Identify the structural dimensions that distinguish metzuveh v'oseh from eino metzuveh v'oseh."
+      },
+      "spectrum": [
+        { "id": "mv1", "level": "Factor 1", "title": "No Exit Option", "desc": "A volunteer can stop when tired or annoyed; a commanded person must show up even when they do not feel like it." },
+        { "id": "mv2", "level": "Factor 2", "title": "Inner Resistance", "desc": "Being told 'you must' triggers human pushback (yetzer); overcoming that resistance takes steadier discipline." },
+        { "id": "mv3", "level": "Factor 3", "title": "Accountability", "desc": "Failure carries real responsibility, not just a missed bonus." },
+        { "id": "mv4", "level": "Factor 4", "title": "Relationship to the Commander", "desc": "Acting under command turns the deed into an answer to a relationship, not only personal self-expression." }
+      ],
+      "spectrumNote": "Rav Yosef's willingness to reverse his own earlier view models intellectual honesty: test your intuition against a deeper argument.",
+      "insight": "Talmudic thinking often flips comfortable intuitions. Volunteering feels noble because you stay in control; obligation removes the exit ramp, which makes steady performance harder and weightier.",
+      "reflectPrompt": "Think of a responsibility in your life where you cannot simply walk away when you are not in the mood. How does that feel different from volunteering?",
+      "toolkitQuestion": "Where does this passage challenge a comfortable everyday intuition—and what argument flips it?"
+    },
+    {
+      "id": 4,
+      "shortTitle": "Action vs. Inner Stance",
+      "title": "Feeding Pheasant vs. Grinding at the Mill",
+      "kicker": "Move 4 · Thoughts, Words, and Actions Inverted",
+      "hebrew": "יֵשׁ מַאֲכִיל לְאָבִיו פַּסְיוֹנֵי וְטוֹרְדוֹ מִן הָעוֹלָם, וְיֵשׁ מַטְחִינוֹ בָּרֵיחַיִם וּמְבִיאוֹ לְחַיֵּי הָעוֹלָם הַבָּא.",
+      "translit": "Yesh ma'achil l'aviv pasyonei v'tordo min ha'olam, v'yesh matchino ba'rechayim u'mevi'o l'chayei ha'olam haba.",
+      "english": "One may feed his father pheasant and be driven from the world, while another may have his father grind at the mill and enter the World to Come.",
+      "nuance": "Rashi explains the pheasant case: 'she'mar'eh lo tzarut ayin al se'udato' (showing him grudging resentment over his meal). External luxury plus humiliating words fails kibud; hard work that protects a parent from something far worse fulfills it.",
+      "intro": {
+        "explorer": "Wait a second! On the next page, the Talmud says 'feeding your parent' IS honoring them. Yet here it says someone can feed their father fancy pheasant and get punished—while someone who makes their father do hard mill work gets rewarded! Sort these scenarios to see why.",
+        "student": "Avimi introduces a sharp paradox using the exact verb 'ma'achil' (feeding) from Kiddushin 31b. Test how external action and internal/verbal stance interact in each case.",
+        "deep": "Examine how Avimi's paradox qualifies externalist readings of Kiddushin 31b's 'ma'achil u'mashkeh.' Classify each scenario by what makes it succeed or fail."
+      },
+      "widgetType": "sorter",
+      "widgetPrompt": {
+        "explorer": "Sort each scenario: Does it truly Honor the parent, or does the attitude/wording ruin it (Fails Honor)?",
+        "student": "Classify each case as True Kibud or Fails Kibud, paying attention to tone and intent.",
+        "deep": "Evaluate each case along the axis of external act vs. relational dignity."
+      },
+      "buckets": [
+        { "value": "honor", "label": "True Kibud" },
+        { "value": "fail", "label": "Fails Kibud" }
+      ],
+      "scenarios": [
+        {
+          "id": "pm1",
+          "arena": "Action + Words",
+          "text": "Serving an expensive delicacy, then snapping when asked where it came from: 'Just eat and be quiet—dogs eat too.'",
+          "expected": "fail",
+          "note": "The classic pheasant case (Yerushalmi / Rashi's tzarut ayin): luxury food paired with contempt destroys honor."
+        },
+        {
+          "id": "pm2",
+          "arena": "Protective Substitution",
+          "text": "When royal officers conscript men for brutal forced labor, a son takes the harsh assignment himself and leaves his father to grind grain safely at home.",
+          "expected": "honor",
+          "note": "The classic mill case: from the outside it looks like hard labor, yet it shields the father from far greater danger and indignity."
+        },
+        {
+          "id": "pm3",
+          "arena": "Tone / Facial Expression",
+          "text": "Driving a parent to an appointment while sighing loudly and checking your watch every two minutes so they feel like a burden.",
+          "expected": "fail",
+          "note": "Even when performing 'bringing in and taking out,' visible resentment (tzarut ayin) undermines the mitzvah."
+        },
+        {
+          "id": "pm4",
+          "arena": "Action + Presence",
+          "text": "Serving a simple, inexpensive meal with warmth, patience, and genuine attention.",
+          "expected": "honor",
+          "note": "Modest material means paired with dignity and warmth fulfills kibud cleanly."
+        }
+      ],
+      "insight": "Observable actions are necessary (Kiddushin 31b), yet actions alone can be inverted by tone, words, and resentment. A Talmudic reader holds both pages together: what you do AND how you make the other person feel while doing it.",
+      "reflectPrompt": "How does Avimi's pheasant-vs.-mill paradox change the way you read 'ma'achil u'mashkeh' (feeding and giving drink) on Kiddushin 31b?",
+      "toolkitQuestion": "How can two people perform the same external act with opposite moral results—and what hidden variable flips the outcome?"
+    },
+    {
+      "id": 5,
+      "shortTitle": "Human Reality & Limits",
+      "title": "High Ideals — And Knowing What a Story Does Not Mandate",
+      "kicker": "Move 5 · Textual Discipline",
+      "hebrew": "צְאוּ וּרְאוּ מָה עָשָׂה נׇכְרִי אֶחָד בְּאַשְׁקְלוֹן",
+      "translit": "Tze'u u're'u mah asah nochri echad b'Ashkelon.",
+      "english": "Go out and see what a non-Jew in Ashkelon did.",
+      "nuance": "Aggadic stories in the Talmud set a moral horizon, while halakhic sugyot (like Kiddushin 32a) work out practical obligations and limits—including cases where a parent is abusive or mentally unwell (as Rav Assi's story on 31b illustrates).",
+      "intro": {
+        "explorer": "Stories like Dama ben Netina are dramatic. Before walking away thinking 'I have to let someone hurt me,' check the full picture across these stages and do the discipline check.",
+        "student": "Trace the arc of Kiddushin 31a–31b from extreme restraint to inner attitude, then check what this passage does and does not decide on its own.",
+        "deep": "Integrate the narrative exemplars of 31a with the halakhic boundary discipline required when reading aggadah alongside law."
+      },
+      "widgetType": "arc",
+      "widgetPrompt": {
+        "explorer": "Click through the three stages, then answer the True/False discipline check.",
+        "student": "Review the movement across 31a–31b and test textual scope discipline.",
+        "deep": "Trace the progression and verify what this passage leaves to other sources."
+      },
+      "stages": [
+        {
+          "id": "st1",
+          "label": "1. The Outer Horizon",
+          "title": "Dama ben Netina",
+          "desc": "Extreme restraint under financial loss and public shame shows how far dignity-protecting patience can stretch."
+        },
+        {
+          "id": "st2",
+          "label": "2. The Weight of Duty",
+          "title": "Commanded and Acting",
+          "desc": "Rabbi Chanina and Rav Yosef show that standing inside obligation is weightier than acting only when it feels easy."
+        },
+        {
+          "id": "st3",
+          "label": "3. The Inner Core",
+          "title": "Pheasant vs. Mill",
+          "desc": "Avimi brings the focus back inside: even luxury care fails if delivered with resentment, while hard choices can honor a parent when guided by care."
+        }
+      ],
+      "scopeQuestion": "True or False: Because Dama ben Netina sat silently when his mother struck him, Kiddushin 31a proves a child may never set boundaries or seek help with an unsafe or severely impaired parent.",
+      "scopeAnswer": "False. Even on the very next page (Kiddushin 31b, the story of Rav Assi and his elderly mother), the Gemara itself confronts a parent whose demands become impossible and Rav Assi leaves. Practical boundaries for harm or impairment are governed by wider halakhic sources, not resolved by one aggadic story alone.",
+      "insight": "Reading Talmud well means letting an inspiring story stretch your standard of patience—while refusing to turn one extreme story into an unqualified rule that ignores the rest of the sugya.",
+      "reflectPrompt": "What is the difference between admiring Dama ben Netina's restraint and turning it into a rigid rule for every family situation?",
+      "toolkitQuestion": "What moral horizon does a story illuminate, and where do we need wider legal sources to set practical boundaries?"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "ketubot-103a",
+  "ref": "Ketubot 103a",
+  "title": "Step-Parents, Older Siblings & Rabbi's Deathbed Charge",
+  "subtitle": "Ketubot 103a (Blended Families & Extended Honor)",
+  "sefariaUrl": "https://www.sefaria.org/Ketubot.103a",
+  "compiledAt": "2026-12-28",
+  "sourceText": {
+    "refLabel": "Talmud Bavli, Ketubot 103a",
+    "segments": [
+      {
+        "phraseKey": "rabbi-charge",
+        "prefixHe": "תָּנוּ רַבָּנַן: ",
+        "he": "בִּשְׁעַת פְּטִירָתוֹ שֶׁל רַבִּי... נִכְנְסוּ בָּנָיו אֶצְלוֹ. אָמַר לָהֶם: הִזָּהֲרוּ בִּכְבוֹד אִמְּכֶם."
+      },
+      {
+        "phraseKey": "why-say-it",
+        "he": "הִזָּהֲרוּ בִּכְבוֹד אִמְּכֶם. דְּאוֹרָיְיתָא הִיא, דִּכְתִיב: ״כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ״! אֵשֶׁת אָב הֲוַאי.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "extra-words",
+        "he": "אֵשֶׁת אָב נָמֵי דְּאוֹרָיְיתָא הִיא, דְּתַנְיָא: ״כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ״, ״אֶת אָבִיךָ״ — זוֹ אֵשֶׁת אָבִיךָ, ״וְאֶת אִמֶּךָ״ — זוֹ בַּעַל אִמֶּךָ, וָיו יְתֵירָה — לְרַבּוֹת אֶת אָחִיךָ הַגָּדוֹל!",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "after-death-limit",
+        "he": "הָנֵי מִילֵּי מֵחַיִּים, אֲבָל לְאַחַר מִיתָה לָא.",
+        "lineBreakBefore": true
+      }
+    ],
+    "rashiLabel": "Rashi on Ketubot 103a",
+    "rashiSegments": [
+      {
+        "phraseKey": "rashi-et",
+        "he": "את אביך - כל אתין רבויין: וי\"ו יתירה - דואת אמך:"
+      },
+      {
+        "phraseKey": "rashi-life",
+        "he": "ה\"מ - דחייב בכבוד אשת אביו בחיי אביו:"
+      }
+    ]
+  },
+  "phrases": {
+    "rabbi-charge": {
+      "he": "בִּשְׁעַת פְּטִירָתוֹ שֶׁל רַבִּי... אָמַר לָהֶם: הִזָּהֲרוּ בִּכְבוֹד אִמְּכֶם.",
+      "translit": "Bi'sh'at petirato shel Rabbi... amar lahem: hizaharu bi'chvod imchem.",
+      "literal": "At the hour of Rabbi Yehudah HaNasi's passing, he told his sons: Be careful with your mother's honor.",
+      "nuance": "Notice Rabbi calls his wife 'imchem' (your mother) even though the Gemara reveals she was their stepmother (eshet av)—modeling dignity in a blended family.",
+      "moveId": 1,
+      "moveName": "Move 1: Question Why He Had to Say It"
+    },
+    "why-say-it": {
+      "he": "דְּאוֹרָיְיתָא הִיא... אֵשֶׁת אָב הֲוַאי.",
+      "translit": "D'Oraita hi... eshet av havai.",
+      "literal": "That's already a Torah law! — She was a father's wife (stepmother).",
+      "nuance": "The Gemara's immediate question ('Why command what the Torah already commands?') uncovers a hidden family fact that changes the entire legal analysis.",
+      "moveId": 1,
+      "moveName": "Move 1: Question Why He Had to Say It"
+    },
+    "extra-words": {
+      "he": "״אֶת אָבִיךָ״ — זוֹ אֵשֶׁת אָבִיךָ, ״וְאֶת אִמֶּךָ״ — זוֹ בַּעַל אִמֶּךָ, וָיו יְתֵירָה — לְרַבּוֹת אֶת אָחִיךָ הַגָּדוֹל!",
+      "translit": "'Et avicha' — zo eshet avicha; 'v'et imecha' — zo ba'al imecha; vav yeteirah — l'rabot et achicha ha'gadol.",
+      "literal": "'Et your father' includes your father's wife; 'and et your mother' includes your mother's husband; the extra 'and' (vav) includes your older brother.",
+      "nuance": "In Hebrew, 'et' (אֶת) is a direct-object marker that disappears completely in English translation! Without reading the primary Hebrew, you would never see how the sages derive step-parents and older siblings from the exact wording of the Fifth Commandment.",
+      "moveId": 2,
+      "moveName": "Move 2: Read Words English Drops"
+    },
+    "after-death-limit": {
+      "he": "הָנֵי מִילֵּי מֵחַיִּים, אֲבָל לְאַחַר מִיתָה לָא.",
+      "translit": "Hanei milei me'chayim, aval l'achar mitah lo.",
+      "literal": "That Torah obligation applies during the parent's lifetime, but not after the parent's death.",
+      "nuance": "A razor-sharp distinction: honoring a stepmother during your father's lifetime is part of honoring your father; once he dies, the formal Torah obligation ends—which is precisely why Rabbi asked his sons on his deathbed to keep honoring her anyway!",
+      "moveId": 3,
+      "moveName": "Move 3: Separate Direct vs. Derived Obligations"
+    },
+    "rashi-et": {
+      "he": "את אביך - כל אתין רבויין: וי\"ו יתירה - דואת אמך:",
+      "translit": "Kol etin ribuyin; vav yeteirah d'v'et imecha.",
+      "literal": "Every 'et' is an inclusion; the extra 'vav' is the 'and' in 'and your mother.'",
+      "nuance": "Rashi points directly to the Hebrew particles that carry legal meaning unavailable in English.",
+      "moveId": 2,
+      "moveName": "Move 2: Read Words English Drops"
+    },
+    "rashi-life": {
+      "he": "ה\"מ - דחייב בכבוד אשת אביו בחיי אביו:",
+      "translit": "Hanei milei — d'chayav bi'chvod eshet aviv b'chayei aviv.",
+      "literal": "This applies—that one is obligated in honoring his father's wife during his father's lifetime.",
+      "nuance": "Rashi clarifies whose lifetime matters: the father's lifetime, because the duty flows through the father.",
+      "moveId": 3,
+      "moveName": "Move 3: Separate Direct vs. Derived Obligations"
+    }
+  },
+  "moves": [
+    {
+      "id": 1,
+      "shortTitle": "Question the Deathbed Charge",
+      "title": "Why Did Rabbi Have to Tell His Sons to Honor Their Mother?",
+      "kicker": "Move 1 · Questioning an Obvious Statement",
+      "hebrew": "אָמַר לָהֶם: הִזָּהֲרוּ בִּכְבוֹד אִמְּכֶם... דְּאוֹרָיְיתָא הִיא! אֵשֶׁת אָב הֲוַאי... הָנֵי מִילֵּי מֵחַיִּים, אֲבָל לְאַחַר מִיתָה לָא.",
+      "translit": "Hizaharu bi'chvod imchem... d'Oraita hi! Eshet av havai... hanei milei me'chayim, aval l'achar mitah lo.",
+      "english": "He told them: 'Be careful with your mother's honor.' Isn't that already a Torah law? She was their stepmother! Isn't that ALSO a Torah law? Only during his lifetime—not after his death.",
+      "nuance": "Watch the two-step Talmudic peel: the Gemara asks 'Why say that?' twice in a row until it uncovers the exact legal gap Rabbi was closing on his deathbed.",
+      "intro": {
+        "explorer": "On his deathbed, Rabbi Yehudah HaNasi tells his sons: 'Be careful to honor your mother.' The Talmud immediately interrupts: 'Wait—doesn't the Torah ALREADY say that?!' Follow the two clues to see why his request wasn't obvious at all.",
+        "student": "Ketubot 103a refuses to treat Rabbi's deathbed words as mere sentiment. It probes twice ('Isn't that already Torah law?') until it uncovers the precise legal boundary.",
+        "deep": "Trace the two-step shakla v'tarya on Ketubot 103a that peels back 'hizaharu bi'chvod imchem' to reveal the temporal limit of honoring a step-parent."
+      },
+      "widgetType": "choice",
+      "widgetPrompt": {
+        "explorer": "Why did Rabbi specifically ask his sons on his deathbed to keep honoring his wife?",
+        "student": "What exact legal gap was Rabbi closing with his final instruction to his sons?",
+        "deep": "How does the second answer ('hanei milei me'chayim') resolve the Gemara's double challenge?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Because his sons had forgotten the Ten Commandments.",
+          "feedback": "No—his sons were major scholars (Rabban Gamliel and Rabbi Shimon). There was a specific legal boundary."
+        },
+        {
+          "id": "b",
+          "text": "Because she was their stepmother, and the formal Torah obligation to honor a step-parent applies during the biological parent's lifetime—so Rabbi was asking them to keep honoring her even after he was gone.",
+          "good": true,
+          "feedback": "Exactly. Honoring a stepmother flows through honoring your father while he lives. Once Rabbi died, that formal obligation would lapse—so he explicitly asked them to continue."
+        },
+        {
+          "id": "c",
+          "text": "Because step-parents never need to be honored at all.",
+          "feedback": "The opposite—Ketubot 103a explicitly derives a Torah obligation to honor step-parents during the parent's lifetime."
+        }
+      ],
+      "insight": "When a great sage gives a seemingly obvious instruction, ask what legal boundary is about to shift. Here, Rabbi's deathbed request reveals how family duties change—and how loving commitment can extend past the formal cutoff.",
+      "reflectPrompt": "Notice how Rabbi still called his wife 'your mother' (imchem) when speaking to his sons. What does that say about blended families?",
+      "toolkitQuestion": "When a text records an instruction that sounds obvious, what hidden edge case makes it necessary?"
+    },
+    {
+      "id": 2,
+      "shortTitle": "Words English Drops",
+      "title": "Three Hidden Family Duties Inside One Hebrew Verse",
+      "kicker": "Move 2 · Reading Primary Hebrew Particles",
+      "hebrew": "״כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ״ — ״אֶת אָבִיךָ״ זוֹ אֵשֶׁת אָבִיךָ, ״וְאֶת אִמֶּךָ״ זוֹ בַּעַל אִמֶּךָ, וָיו יְתֵירָה לְרַבּוֹת אֶת אָחִיךָ הַגָּדוֹל",
+      "translit": "'Et avicha' — eshet avicha; 'v'et imecha' — ba'al imecha; vav yeteirah — achicha ha'gadol.",
+      "english": "'Honor [et] your father [and et] your mother' — expands to stepmother, stepfather, and older brother.",
+      "nuance": "English translates 'כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ' simply as 'Honor your father and your mother'—completely erasing both occurrences of 'et' (אֶת). Primary Hebrew is indispensable here.",
+      "intro": {
+        "explorer": "In English, 'Honor your father and your mother' mentions only two people. In Hebrew, there are three tiny extra markers that English doesn't even translate! Tap all three pairs below to see who else is tucked inside the verse.",
+        "student": "Inspect how the Baraita on Ketubot 103a maps three Hebrew particles in Exodus 20:12 onto extended family relationships.",
+        "deep": "Examine the three midrashic inclusions (ribuyim) in the Baraita and why none of them are visible in English translation."
+      },
+      "widgetType": "pairs",
+      "widgetPrompt": {
+        "explorer": "Tap each Hebrew marker to see which family member it includes.",
+        "student": "Inspect all three textual inclusions derived from Exodus 20:12.",
+        "deep": "Review each Hebrew particle and the relational duty it generates."
+      },
+      "pairs": [
+        { "id": "k1", "num": "Marker 1", "he": "אֶת אָבִיךָ", "en": "Your Father's Wife (Stepmother)", "detail": "The untranslated particle 'et' before 'your father' extends honor to the person married to your father." },
+        { "id": "k2", "num": "Marker 2", "he": "אֶת אִמֶּךָ", "en": "Your Mother's Husband (Stepfather)", "detail": "The second 'et' before 'your mother' symmetrically includes your mother's spouse." },
+        { "id": "k3", "num": "Marker 3", "he": "וְ (וָיו יְתֵירָה)", "en": "Your Older Brother / Sibling", "detail": "The extra 'vav' ('and') extends a measure of honor to an older brother—recognizing family hierarchy and responsibility." }
+      ],
+      "insight": "This is why primary Hebrew is authoritative: entire halakhic obligations (step-parents, older siblings) sit inside Hebrew grammatical markers that vanish in English.",
+      "reflectPrompt": "How does honoring a parent's spouse (even when the relationship is complex) directly honor the parent?",
+      "toolkitQuestion": "What grammatical markers or extra words in the primary Hebrew carry meaning that English translation erases?"
+    },
+    {
+      "id": 3,
+      "shortTitle": "Direct vs. Derived Duty",
+      "title": "Why Does Honoring a Parent Continue After Death, While a Step-Parent's Formal Duty Shifts?",
+      "kicker": "Move 3 · Comparing Two Sugyot",
+      "hebrew": "מְכַבְּדוֹ בְּחַיָּיו, וּמְכַבְּדוֹ בְּמוֹתוֹ · הָנֵי מִילֵּי מֵחַיִּים, אֲבָל לְאַחַר מִיתָה לָא",
+      "translit": "Mechabdo b'chayav u'b'moto (Kiddushin 31b) · Hanei milei me'chayim, aval l'achar mitah lo (Ketubot 103a).",
+      "english": "A biological parent is honored in life and after death (Kiddushin 31b); a step-parent's Torah obligation is during the parent's lifetime (Ketubot 103a).",
+      "nuance": "Comparing Kiddushin 31b with Ketubot 103a highlights the difference between a direct obligation (which never expires) and a derived obligation (which flows through the living parent—though voluntary kindness remains praiseworthy, as Rabbi modeled).",
+      "intro": {
+        "explorer": "Compare what we learned on Kiddushin 31b with Ketubot 103a! Sort these cases into 'Direct Obligation (Life & After Death)' vs. 'Derived / Voluntary Beyond the Cutoff.'",
+        "student": "Hold Kiddushin 31b and Ketubot 103a side by side to separate direct obligations from derived ones.",
+        "deep": "Disaggregate direct parental kibud from derived kibud (eshet av / ba'al em) across life and post-mortem contexts."
+      },
+      "widgetType": "splitter",
+      "widgetPrompt": {
+        "explorer": "Sort each case into 'Direct Torah Duty' or 'Derived Duty / Voluntary Kindness.'",
+        "student": "Separate direct obligations from obligations derived through a living parent.",
+        "deep": "Classify each relationship's halakhic basis per Kiddushin 31b and Ketubot 103a."
+      },
+      "splitScenario": "A blended family navigates duties during a parent's life and after a parent's passing.",
+      "splitCategories": [
+        { "value": "direct", "label": "Direct Duty (Life & After Death)" },
+        { "value": "derived", "label": "Derived / Continues by Choice" }
+      ],
+      "splitItems": [
+        { "id": "kd1", "text": "Honoring your biological father or mother during their lifetime", "expected": "direct", "note": "Direct Fifth Commandment obligation." },
+        { "id": "kd2", "text": "Honoring your biological parent's memory and name after they pass away", "expected": "direct", "note": "Direct obligation (Kiddushin 31b: mechabdo b'chayav u'b'moto)." },
+        { "id": "kd3", "text": "Honoring a father's wife (stepmother) while your father is alive", "expected": "derived", "note": "Torah obligation derived via 'et avicha' during the father's lifetime." },
+        { "id": "kd4", "text": "Continuing to honor a stepmother after your father has passed (as Rabbi asked his sons)", "expected": "derived", "note": "No longer a formal Torah mandate per Ketubot 103a, yet deeply proper and honoring of a father's wishes." }
+      ],
+      "insight": "Knowing where a formal obligation ends does not mean kindness ends—it clarifies the difference between what law requires and what love chooses to continue.",
+      "reflectPrompt": "Why might it actually help a blended family to know both the formal boundary and the room for voluntary honor?",
+      "toolkitQuestion": "Is this obligation direct, or derived through another relationship—and what changes when that mediating relationship ends?"
+    }
+  ]
+}

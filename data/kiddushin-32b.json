@@ -1,0 +1,226 @@
+{
+  "id": "kiddushin-32b",
+  "ref": "Kiddushin 32b",
+  "title": "Waiving Honor Across Roles & Standing for Elders",
+  "subtitle": "Kiddushin 32b (Teacher, Nasi, King & Mipnei Seivah Takum)",
+  "sefariaUrl": "https://www.sefaria.org/Kiddushin.32b",
+  "compiledAt": "2026-12-28",
+  "sourceText": {
+    "refLabel": "Talmud Bavli, Kiddushin 32b",
+    "segments": [
+      {
+        "phraseKey": "rava-torah",
+        "he": "הֲדַר אָמַר רָבָא: אִין, תּוֹרָה דִּילֵיהּ הִיא, דִּכְתִיב: ״וּבְתוֹרָתוֹ יֶהְגֶּה יוֹמָם וָלָיְלָה״."
+      },
+      {
+        "phraseKey": "hidur",
+        "he": "אֲפִילּוּ הָכִי – הִידּוּר מֶיעְבַּד לֵיהּ בָּעוּ."
+      },
+      {
+        "phraseKey": "king-waiver",
+        "he": "אֲפִילּוּ לְמַאן דְּאָמַר: נָשִׂיא שֶׁמָּחַל עַל כְּבוֹדוֹ – כְּבוֹדוֹ מָחוּל, מֶלֶךְ שֶׁמָּחַל עַל כְּבוֹדוֹ – אֵין כְּבוֹדוֹ מָחוּל, שֶׁנֶּאֱמַר: ״שׂוֹם תָּשִׂים עָלֶיךָ מֶלֶךְ״ – שֶׁתְּהֵא אֵימָתוֹ עָלֶיךָ.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "mipnei-seivah",
+        "he": "תָּנוּ רַבָּנַן: ״מִפְּנֵי שֵׂיבָה תָּקוּם״... ״תָּקוּם וְהָדַרְתָּ״ – לֹא אָמַרְתִּי קִימָה אֶלָּא בִּמְקוֹם שֶׁיֵּשׁ הִידּוּר.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "closing-eyes",
+        "he": "יָכוֹל יַעֲצִים עֵינָיו כְּמִי שֶׁלֹּא רָאָהוּ? תַּלְמוּד לוֹמַר: ״תָּקוּם... וְיָרֵאתָ״ – דָּבָר הַמָּסוּר לַלֵּב נֶאֱמַר בּוֹ: ״וְיָרֵאתָ מֵאֱלֹהֶיךָ״.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "dont-burden",
+        "he": "רַבִּי שִׁמְעוֹן בֶּן אֶלְעָזָר אוֹמֵר: מִנַּיִן לְזָקֵן שֶׁלֹּא יַטְרִיחַ? תַּלְמוּד לוֹמַר: ״זָקֵן וְיָרֵאתָ״."
+      }
+    ]
+  },
+  "phrases": {
+    "rava-torah": {
+      "he": "הֲדַר אָמַר רָבָא: אִין, תּוֹרָה דִּילֵיהּ הִיא",
+      "translit": "Hadar amar Rava: in, Torah dilei hi.",
+      "literal": "Rava reversed himself and said: Yes, the Torah becomes his own.",
+      "nuance": "Notice Rava's intellectual turn: on 32a he argued a teacher does not own Torah; on 32b he reverses himself from Psalms 1:2 ('in HIS Torah he meditates')—once someone labors in Torah, it becomes theirs enough to waive.",
+      "moveId": 1,
+      "moveName": "Move 1: Test Waivability Across 4 Roles"
+    },
+    "hidur": {
+      "he": "אֲפִילּוּ הָכִי – הִידּוּר מֶיעְבַּד לֵיהּ בָּעוּ.",
+      "translit": "Afilu hachi — hidur mei'bad lei ba'u.",
+      "literal": "Even so, they still had to show him a gesture of deference (hidur).",
+      "nuance": "Hidur (הִידּוּר, a subtle rising or gesture of respect) distinguishes full formal standing from completely ignoring someone who waived their honor.",
+      "moveId": 2,
+      "moveName": "Move 2: Waiving Formality vs. Erasing Respect"
+    },
+    "king-waiver": {
+      "he": "מֶלֶךְ שֶׁמָּחַל עַל כְּבוֹדוֹ – אֵין כְּבוֹדוֹ מָחוּל",
+      "translit": "Melech she'machal al kevodo — ein kevodo machul.",
+      "literal": "A king who waives his honor—his honor is not waived.",
+      "nuance": "A king's authority protects public order ('that his awe be upon you'), so he cannot waive an office that belongs to the nation—contrasting sharply with a parent's personal honor.",
+      "moveId": 1,
+      "moveName": "Move 1: Test Waivability Across 4 Roles"
+    },
+    "mipnei-seivah": {
+      "he": "לֹא אָמַרְתִּי קִימָה אֶלָּא בִּמְקוֹם שֶׁיֵּשׁ הִידּוּר.",
+      "translit": "Lo amarti kimah ela b'makom she'yesh hidur.",
+      "literal": "I did not command rising except in a place where rising actually confers honor.",
+      "nuance": "Rising in a bathhouse or from far away looks mechanical rather than respectful. The Gemara binds the physical act (kimah) to its social meaning (hidur).",
+      "moveId": 3,
+      "moveName": "Move 3: Mechanical Rule vs. Actual Honor"
+    },
+    "closing-eyes": {
+      "he": "יָכוֹל יַעֲצִים עֵינָיו כְּמִי שֶׁלֹּא רָאָהוּ? ... דָּבָר הַמָּסוּר לַלֵּב",
+      "translit": "Yachol ya'atzim einav k'mi she'lo ra'ahu? ... Davar ha'masur la'lev.",
+      "literal": "Could one close his eyes as if he did not see him? ... A matter entrusted to the heart.",
+      "nuance": "Davar ha'masur la'lev (דָּבָר הַמָּסוּר לַלֵּב) names things no human court can police—like pretending to look down at your phone so you don't have to stand for an elder or parent.",
+      "moveId": 4,
+      "moveName": "Move 4: Matters Entrusted to the Heart"
+    },
+    "dont-burden": {
+      "he": "מִנַּיִן לְזָקֵן שֶׁלֹּא יַטְרִיחַ? תַּלְמוּד לוֹמַר: ״זָקֵן וְיָרֵאתָ״.",
+      "translit": "Minayin l'zaken she'lo yatriach? Talmud lomar: 'zaken v'yareta.'",
+      "literal": "From where do we learn that an elder should not burden others? Scripture says 'elder, and you shall fear [God].'",
+      "nuance": "A stunning two-way rule: just as the younger person cannot pretend not to see, the elder/parent should not needlessly walk past people just to force them to keep standing up.",
+      "moveId": 4,
+      "moveName": "Move 4: Matters Entrusted to the Heart"
+    }
+  },
+  "moves": [
+    {
+      "id": 1,
+      "shortTitle": "Test Waivability Across Roles",
+      "title": "Parent, Teacher, Nasi, King — Where Does Waiving Honor Stop?",
+      "kicker": "Move 1 · Testing a Principle Across Cases",
+      "hebrew": "הָאָב שֶׁמָּחַל... הָרַב שֶׁמָּחַל... נָשִׂיא שֶׁמָּחַל... מֶלֶךְ שֶׁמָּחַל עַל כְּבוֹדוֹ – אֵין כְּבוֹדוֹ מָחוּל.",
+      "translit": "Ha'av... ha'rav... nasi... melech she'machal al kevodo — ein kevodo machul.",
+      "english": "Parent, teacher, communal head (Nasi), and king—where can honor be waived, and where can it not?",
+      "nuance": "Kiddushin 32b climbs a four-step ladder of authority until it hits the one office that cannot waive its own honor: the king.",
+      "intro": {
+        "explorer": "Can someone say 'Don't make a fuss over me'? The Talmud tests four different roles: a parent, a teacher, a community leader (Nasi), and a king. Test how each one lands.",
+        "student": "Kiddushin 32a–32b builds a four-role hierarchy for waiving honor (mechilah). Rate each role to see where personal right ends and public office takes over.",
+        "deep": "Evaluate the four-role waivability ladder on 32a–32b (av, rav, nasi, melech) and notice what changes at the top."
+      },
+      "widgetType": "fit",
+      "widgetPrompt": {
+        "explorer": "Decide for each role whether their honor can be waived or cannot be waived.",
+        "student": "Test the waivability rule across all four roles in Kiddushin 32a–32b.",
+        "deep": "Classify each role's waivability per the conclusion of Kiddushin 32b."
+      },
+      "fitOptions": [
+        { "value": "waivable", "label": "Can Waive Honor" },
+        { "value": "nonwaivable", "label": "Cannot Waive Honor" }
+      ],
+      "fitItems": [
+        { "id": "r1", "pair": "Parent (Av / Em)", "he": "הָאָב שֶׁמָּחַל עַל כְּבוֹדוֹ", "expected": "waivable", "note": "Unanimously waivable: a parent's honor is a personal relational right." },
+        { "id": "r2", "pair": "Torah Teacher (Rav)", "he": "הָרַב שֶׁמָּחַל עַל כְּבוֹדוֹ", "expected": "waivable", "note": "Debated, then Rava concedes on 32b that a scholar's Torah becomes theirs—yet students still show a subtle gesture of respect (hidur)." },
+        { "id": "r3", "pair": "Nasi (Rabban Gamliel serving guests)", "he": "נָשִׂיא שֶׁמָּחַל עַל כְּבוֹדוֹ", "expected": "waivable", "note": "Waivable: proven from Rabban Gamliel standing and pouring drinks for guests at his son's wedding (citing Abraham and God)." },
+        { "id": "r4", "pair": "King (Melech)", "he": "מֶלֶךְ שֶׁמָּחַל עַל כְּבוֹדוֹ", "expected": "nonwaivable", "note": "Not waivable: public awe of the crown belongs to the civic order, not the king's private preference." }
+      ],
+      "insight": "Testing a rule across adjacent roles clarifies why a parent's honor works the way it does: family honor is relational, not a rigid royal protocol.",
+      "reflectPrompt": "Notice Rava's story at his son's wedding: even when a teacher serves drinks, he was offended when guests didn't make at least a slight gesture of respect (hidur). How does that apply when a parent says 'don't bother getting up'?",
+      "toolkitQuestion": "When you test a rule across four related roles, where does the underlying reason flip the result?"
+    },
+    {
+      "id": 2,
+      "shortTitle": "Mechanical vs. Meaningful",
+      "title": "Standing Up Only Where Standing Actually Honors",
+      "kicker": "Move 2 · Probing Practical Context",
+      "hebrew": "״תָּקוּם וְהָדַרְתָּ״ – לֹא אָמַרְתִּי קִימָה אֶלָּא בִּמְקוֹם שֶׁיֵּשׁ הִידּוּר.",
+      "translit": "Takum v'hadarta — lo amarti kimah ela b'makom she'yesh hidur.",
+      "english": "'Rise and honor'—I did not command rising except in a place where there is actual honor.",
+      "nuance": "Linking 'takum' (rise) to 'v'hadarta' (honor) prevents formalistic absurdity: an action that looks awkward or undignified (like jumping up in a bathhouse or from across a field) is not honor.",
+      "intro": {
+        "explorer": "The Torah says 'Rise before the elderly' (which also applies to parents). Does that mean jumping up in a locker room or when they're half a block away? Sort these moments to see how the Talmud keeps honor sensible.",
+        "student": "Kiddushin 32b uses the paired verbs 'takum v'hadarta' (rise and honor) to filter out mechanical compliance. Sort each case below.",
+        "deep": "Apply the Baraita's 'makom she'yesh hidur' filter across these four cases."
+      },
+      "widgetType": "sorter",
+      "widgetPrompt": {
+        "explorer": "Sort each case: Is standing here real honor, or awkward/mechanical (not required)?",
+        "student": "Classify each situation under 'makom she'yesh hidur' (confers honor vs. does not).",
+        "deep": "Test each scenario against the Baraita's criteria for kimah and hidur."
+      },
+      "buckets": [
+        { "value": "hidur", "label": "Confers Honor (Rise)" },
+        { "value": "no_hidur", "label": "No Hidur / Not Required" }
+      ],
+      "scenarios": [
+        { "id": "ms1", "arena": "Proximity", "text": "Your parent or an elder walks within four cubits (~6 feet) of where you are sitting in a room.", "expected": "hidur", "note": "Clear hidur: rising when they enter your immediate space is visibly respectful." },
+        { "id": "ms2", "arena": "Distance", "text": "You spot an elder walking 100 yards away across a parking lot where they cannot even tell why you stood.", "expected": "no_hidur", "note": "No hidur: the Baraita explicitly excludes standing from a far distance." },
+        { "id": "ms3", "arena": "Setting", "text": "In a bathhouse or restroom.", "expected": "no_hidur", "note": "No hidur: the Baraita explicitly excludes settings where standing is undignified." },
+        { "id": "ms4", "arena": "Subtle Gesture", "text": "A parent or teacher waves you to stay seated, so you rise slightly (a small gesture of deference) and then sit back down.", "expected": "hidur", "note": "Models the 32b balance: honoring their waiver while still showing a brief gesture of hidur." }
+      ],
+      "insight": "A physical gesture counts as honor only in a context where human beings actually experience it as honor.",
+      "reflectPrompt": "What is one modern setting where a small visible gesture (putting a phone face-down, standing briefly) carries clear hidur?",
+      "toolkitQuestion": "When does following a physical rule mechanically defeat the very value the rule was meant to express?"
+    },
+    {
+      "id": 3,
+      "shortTitle": "Entrusted to the Heart",
+      "title": "Pretending Not to See — And Not Burdening Others",
+      "kicker": "Move 3 · Splitting Two-Way Integrity",
+      "hebrew": "יָכוֹל יַעֲצִים עֵינָיו כְּמִי שֶׁלֹּא רָאָהוּ? ... דָּבָר הַמָּסוּר לַלֵּב · מִנַּיִן לְזָקֵן שֶׁלֹּא יַטְרִיחַ?",
+      "translit": "Yachol ya'atzim einav k'mi she'lo ra'ahu? ... Davar ha'masur la'lev · Minayin l'zaken she'lo yatriach?",
+      "english": "Could one close his eyes as if he did not see? That is a matter entrusted to the heart. And from where do we learn an elder should not burden others? 'Elder, and you shall fear [God].'",
+      "nuance": "Look at the symmetry: the exact same phrase 'v'yareta me'Elokecha' ('and you shall fear your God') polices BOTH sides—the younger person's hidden evasion AND the elder's inconsiderate pacing.",
+      "intro": {
+        "explorer": "Nobody can prove whether you genuinely didn't see your grandparent walk in—or pretended to stare at your shoes so you wouldn't have to stand up! And on the flip side, what if an elder keeps pacing back and forth just to make everyone jump up? Sort both sides below.",
+        "student": "Kiddushin 32b applies 'a matter entrusted to the heart' to both the person giving honor and the person receiving it. Separate the two duties below.",
+        "deep": "Disaggregate the reciprocal inner-integrity obligations derived from 'v'yareta me'Elokecha' on 32b."
+      },
+      "widgetType": "splitter",
+      "widgetPrompt": {
+        "explorer": "Sort each habit into 'Duty of the Younger Person' or 'Duty of the Elder / Parent.'",
+        "student": "Separate the integrity duties of the giver of honor from those of the receiver.",
+        "deep": "Classify each reciprocal obligation under 'davar ha'masur la'lev.'"
+      },
+      "splitScenario": "Respect works best when neither side games the rule.",
+      "splitCategories": [
+        { "value": "giver", "label": "Giver's Integrity (Child / Younger)" },
+        { "value": "receiver", "label": "Receiver's Consideration (Parent / Elder)" }
+      ],
+      "splitItems": [
+        { "id": "h1", "text": "Not pretending to be engrossed in your phone so you can avoid noticing an elder enter", "expected": "giver", "note": "The modern equivalent of 'closing one's eyes as if he did not see him' (ya'atzim einav)." },
+        { "id": "h2", "text": "Taking an alternate route when convenient so you don't force a whole room to keep standing up repeatedly", "expected": "receiver", "note": "Rabbi Shimon ben Elazar's rule: 'she'lo yatriach'—an elder should not needlessly burden others." },
+        { "id": "h3", "text": "Rising promptly without waiting to see if anyone else notices", "expected": "giver", "note": "Internal honesty in a matter entrusted to the heart." },
+        { "id": "h4", "text": "Waiving formal standing when you see people are in the middle of tiring work", "expected": "receiver", "note": "Uses the power of waiver thoughtfully to protect others' ease." }
+      ],
+      "insight": "Healthy honor is a two-way street: the younger person avoids silent evasion, and the elder avoids unnecessary burden.",
+      "reflectPrompt": "Why do you think the Torah places 'you shall fear your God' specifically on rules that no outside observer can verify?",
+      "toolkitQuestion": "Does this passage place obligations only on one side, or does it build a reciprocal duty on both sides?"
+    },
+    {
+      "id": 4,
+      "shortTitle": "Textual Scope Check",
+      "title": "Elders, Scholars, and Parents",
+      "kicker": "Move 4 · Discipline Check",
+      "hebrew": "״מִפְּנֵי שֵׂיבָה תָּקוּם״ – אֲפִילּוּ כׇּל שֵׂיבָה בַּמַּשְׁמָע.",
+      "translit": "Mipnei seivah takum — afilu kol seivah ba'mashma.",
+      "english": "'Before a gray head you shall rise'—Isi ben Yehudah says every elder is included.",
+      "nuance": "Notice the debate between Tanna Kamma (only an elderly scholar), Rabbi Yosei HaGelili (even a young scholar), and Isi ben Yehudah (every older person, regardless of scholarship—which the halakhah incorporates).",
+      "intro": {
+        "explorer": "Kiddushin 32b widens the lens from honoring your own parents to honoring elders and scholars in the wider community. Review the arc and do the discipline check.",
+        "student": "Connect the parent-honor unit (30b–32a) to the elder-honor unit (32b), then check what distinguishes them.",
+        "deep": "Review the transition from family honor to communal honor on 32b and test scope precision."
+      },
+      "widgetType": "arc",
+      "widgetPrompt": {
+        "explorer": "Click through the three stages, then answer the True/False check.",
+        "student": "Review the progression and test the boundary between parent-honor and elder-honor.",
+        "deep": "Synthesize 32b and verify the scope distinction."
+      },
+      "stages": [
+        { "id": "st1", "label": "1. Waiving Honor", "title": "Personal vs. Civic", "desc": "Parents, teachers, and even the Nasi can waive honor; a king cannot." },
+        { "id": "st2", "label": "2. Contextual Honor", "title": "Where Hidur Exists", "desc": "Physical standing is required only where it genuinely conveys honor." },
+        { "id": "st3", "label": "3. Reciprocal Care", "title": "Matters of the Heart", "desc": "No pretending not to see, and no needless burdening from the elder." }
+      ],
+      "scopeQuestion": "True or False: Standing for an elder requires spending money (chesron kis) just like caring for a parent.",
+      "scopeAnswer": "False. Kiddushin 32b explicitly states: 'Just as rising involves no financial loss, honoring an elder involves no financial loss' (she'ein bo chesron kis)—a direct contrast with the material care of parents discussed on 31b–32a.",
+      "insight": "Comparing adjacent sugyot sharpens both: honoring elders requires visible respect without financial outlay, whereas honoring parents involves full personal care and time.",
+      "reflectPrompt": "How does honoring elders in general reinforce (or differ from) honoring one's own parents?",
+      "toolkitQuestion": "What key difference separates this adjacent obligation from the main obligation we just studied?"
+    }
+  ]
+}

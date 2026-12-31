@@ -1,0 +1,176 @@
+{
+  "id": "bava-metzia-32a",
+  "ref": "Bava Metzia 32a & Yevamot 5b",
+  "title": "When a Parent Tells You to Violate the Torah",
+  "subtitle": "Bava Metzia 32a & Yevamot 5b (Limits of Obedience)",
+  "sefariaUrl": "https://www.sefaria.org/Bava_Metzia.32a",
+  "compiledAt": "2026-12-28",
+  "sourceText": {
+    "refLabel": "Talmud Bavli, Bava Metzia 32a & Yevamot 5b",
+    "segments": [
+      {
+        "phraseKey": "mishnah-bm32a",
+        "prefixHe": "מַתְנִי׳: ",
+        "he": "אִם אָמַר לוֹ אָבִיו ״הִיטַּמֵּא״, אוֹ שֶׁאָמַר לוֹ ״אַל תַּחְזִיר״ – לֹא יִשְׁמַע לוֹ."
+      },
+      {
+        "phraseKey": "kulchem",
+        "he": "שֶׁנֶּאֱמַר: ״אִישׁ אִמּוֹ וְאָבִיו תִּירָאוּ וְאֶת שַׁבְּתוֹתַי תִּשְׁמֹרוּ אֲנִי ה׳״, כּוּלְּכֶם חַיָּיבִין בִּכְבוֹדִי.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "why-needed",
+        "he": "אִיצְטְרִיךְ. סָלְקָא דַּעְתָּךְ אָמֵינָא: הוֹאִיל וְהוּקַּשׁ כִּיבּוּד אָב וָאֵם לִכְבוֹדוֹ שֶׁל מָקוֹם... הִלְכָּךְ לֵצִיית לֵיהּ, קָא מַשְׁמַע לַן דְּלָא לִשְׁמַע לֵיהּ.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "yevamot-shabbat",
+        "he": "יָכוֹל יְהֵא כִּבּוּד אָב וָאֵם דּוֹחֶה שַׁבָּת — תַּלְמוּד לוֹמַר: ״אִישׁ אִמּוֹ וְאָבִיו תִּירָאוּ וְאֶת שַׁבְּתוֹתַי תִּשְׁמוֹרוּ״, כּוּלְּכֶם חַיָּיבִין בִּכְבוֹדִי.",
+        "lineBreakBefore": true
+      }
+    ]
+  },
+  "phrases": {
+    "mishnah-bm32a": {
+      "he": "אִם אָמַר לוֹ אָבִיו ״הִיטַּמֵּא״, אוֹ שֶׁאָמַר לוֹ ״אַל תַּחְזִיר״ – לֹא יִשְׁמַע לוֹ.",
+      "translit": "Im amar lo aviv 'hitamei,' o she'amar lo 'al tachzir' — lo yishma lo.",
+      "literal": "If his father said to him 'become ritually impure' (for a Kohen), or said 'do not return [the lost object]'—he shall not listen to him.",
+      "nuance": "Notice the Mishnah gives TWO different kinds of Torah violations: a ritual prohibition (a Kohen entering a cemetery) and an interpersonal duty (returning a neighbor's lost property). Neither can be overridden by a parent's order.",
+      "moveId": 1,
+      "moveName": "Move 1: Spot the Two Kinds of Violations"
+    },
+    "kulchem": {
+      "he": "״אִישׁ אִמּוֹ וְאָבִיו תִּירָאוּ וְאֶת שַׁבְּתוֹתַי תִּשְׁמֹרוּ אֲנִי ה׳״, כּוּלְּכֶם חַיָּיבִין בִּכְבוֹדִי.",
+      "translit": "Ish imo v'aviv tira'u v'et Shabtotai tishmoru Ani Hashem — kulchem chayavim bi'chvodi.",
+      "literal": "Each person shall revere their mother and father, and My Sabbaths you shall keep, I am the Lord—all of you are obligated in My honor.",
+      "nuance": "Kulchem (כּוּלְּכֶם, 'all of you'—both parent and child) reframes the conflict: disobeying a parent's unlawful command is not disrespecting them, because the parent stands under the same higher law.",
+      "moveId": 2,
+      "moveName": "Move 2: Why Did We Need a Special Verse?"
+    },
+    "why-needed": {
+      "he": "הוֹאִיל וְהוּקַּשׁ כִּיבּוּד אָב וָאֵם לִכְבוֹדוֹ שֶׁל מָקוֹם... הִלְכָּךְ לֵצִיית לֵיהּ, קָא מַשְׁמַע לַן דְּלָא לִשְׁמַע לֵיהּ.",
+      "translit": "Ho'il v'hukash kibud av va'em li'chvodo shel Makom... ka mashma lan d'lo lishma lei.",
+      "literal": "Since honoring parents was equated to honoring God... I might have thought one should obey him; therefore it teaches us not to listen to him.",
+      "nuance": "This connects directly back to Kiddushin 30b! Precisely because the Torah equated honoring parents to honoring God, someone might over-read that analogy and think parental commands override Torah law. Leviticus 19:3 stops that over-reading cold.",
+      "moveId": 2,
+      "moveName": "Move 2: Why Did We Need a Special Verse?"
+    },
+    "yevamot-shabbat": {
+      "he": "יָכוֹל יְהֵא כִּבּוּד אָב וָאֵם דּוֹחֶה שַׁבָּת",
+      "translit": "Yachol yehei kibud av va'em docheh Shabbat.",
+      "literal": "One might think honoring parents overrides Shabbat (e.g., if a parent says 'slaughter for me, cook for me').",
+      "nuance": "Yevamot 5b asks an even sharper question: what if a parent asks for 'feeding' (ma'achil) on Shabbat—slaughter or cook for me? Even a core act of kibud cannot override Shabbat.",
+      "moveId": 3,
+      "moveName": "Move 3: Separate Lawful Service from Unlawful Orders"
+    }
+  },
+  "moves": [
+    {
+      "id": 1,
+      "shortTitle": "Question the Need for a Verse",
+      "title": "Why Did the Torah Even Need to Say 'Don't Break Shabbat for a Parent'?",
+      "kicker": "Move 1 · Questioning an Obvious Rule",
+      "hebrew": "סָלְקָא דַּעְתָּךְ אָמֵינָא: הוֹאִיל וְהוּקַּשׁ כִּיבּוּד אָב וָאֵם לִכְבוֹדוֹ שֶׁל מָקוֹם... קָא מַשְׁמַע לַן דְּלָא לִשְׁמַע לֵיהּ.",
+      "translit": "Salka da'atach amina: ho'il v'hukash kibud av va'em li'chvodo shel Makom...",
+      "english": "You might have thought: since honoring parents was equated to honoring God, one should obey them even against a prohibition—so the verse teaches: do not listen.",
+      "nuance": "In Talmudic law, a positive commandment (aseh) already cannot override a combined negative-and-positive commandment. So Bava Metzia 32a asks: why did we need Leviticus 19:3 at all?",
+      "intro": {
+        "explorer": "It sounds obvious that you shouldn't break a major law just because a parent told you to. Yet the Talmud asks: Why did the Torah have to write a special verse ('Revere your mother and father, AND keep My Sabbaths') to prove it?",
+        "student": "Bava Metzia 32a asks a classic Talmudic question: standard legal rules already stop a positive mitzvah from overriding a prohibition—so why is Leviticus 19:3 necessary?",
+        "deep": "Trace how Bava Metzia 32a links back to Kiddushin 30b's 'hishvah ha'katuv' to explain why Leviticus 19:3's juxtaposition is legally indispensable."
+      },
+      "widgetType": "choice",
+      "widgetPrompt": {
+        "explorer": "Why might someone have mistakenly thought they HAD to obey a parent's command to break a Torah rule?",
+        "student": "What earlier teaching about honoring parents created the exact danger that Leviticus 19:3 corrects?",
+        "deep": "Why does standard aseh-vs.-lo-ta'aseh logic fail to make Leviticus 19:3 redundant?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Because parents wrote the Torah.",
+          "feedback": "No—the Gemara points to a specific textual parallel inside the Torah itself."
+        },
+        {
+          "id": "b",
+          "text": "Because Scripture equated honoring parents with honoring God (Kiddushin 30b), someone might over-extend that analogy and treat a parent's command as equal to God's command.",
+          "good": true,
+          "feedback": "Exactly. Linking Kiddushin 30b to Bava Metzia 32a shows how the Talmud checks its own analogies: equating parents' honor to God's honor elevates respect, but never lets a parent override God's law."
+        },
+        {
+          "id": "c",
+          "text": "Because Shabbat is less important than returning a lost object.",
+          "feedback": "The opposite—Shabbat is used as the clearest case where both parent and child stand under God's authority."
+        }
+      ],
+      "insight": "Watch how sugyot across different tractates talk to each other: Kiddushin 30b elevates parent-honor by equating it to God's honor, and Bava Metzia 32a / Yevamot 5b prevents that analogy from being stretched too far.",
+      "reflectPrompt": "Where in life can taking a good principle ('always respect authority') too far lead someone to do something wrong?",
+      "toolkitQuestion": "Why does the Gemara ask whether a verse is redundant—and what hidden danger does the verse prevent?"
+    },
+    {
+      "id": 2,
+      "shortTitle": "Two Kinds of Violations",
+      "title": "Ritual Law and Interpersonal Law: Neither Yields to an Unlawful Command",
+      "kicker": "Move 2 · Testing Scope Across Cases",
+      "hebrew": "אִם אָמַר לוֹ אָבִיו ״הִיטַּמֵּא״, אוֹ שֶׁאָמַר לוֹ ״אַל תַּחְזִיר״ – לֹא יִשְׁמַע לוֹ.",
+      "translit": "Im amar lo aviv 'hitamei,' o she'amar lo 'al tachzir' — lo yishma lo.",
+      "english": "If a father says 'become ritually impure' (to a Kohen) or 'do not return the lost item'—do not listen to him.",
+      "nuance": "Giving both 'hitamei' (between person and God) and 'al tachzir' (between person and neighbor) plus Yevamot 5b's 'cook for me on Shabbat' closes every loophole.",
+      "intro": {
+        "explorer": "Sort these four requests from a parent: which ones MUST you honor, and which ones must you respectfully refuse because they cross a Torah boundary?",
+        "student": "Apply Bava Metzia 32a and Yevamot 5b to separate legitimate parental requests from commands that violate ritual or interpersonal law.",
+        "deep": "Test the boundary of 'kulchem chayavim bi'chvodi' across ritual, interpersonal, and lawful-preference cases."
+      },
+      "widgetType": "sorter",
+      "widgetPrompt": {
+        "explorer": "Sort each request into 'Must Honor Parent' or 'Must Not Listen (Crosses Torah Law).'",
+        "student": "Classify each parental request under Bava Metzia 32a and Yevamot 5b.",
+        "deep": "Separate binding kibud from unlawful commands across these four cases."
+      },
+      "buckets": [
+        { "value": "honor", "label": "Honor Parent" },
+        { "value": "refuse", "label": "Do Not Listen (Torah Boundary)" }
+      ],
+      "scenarios": [
+        { "id": "bm1", "arena": "Ritual Law", "text": "A father tells his son (a Kohen) to enter a cemetery to retrieve a lost item.", "expected": "refuse", "note": "Explicit Mishnah case: do not violate the Kohen's prohibition (hitamei)." },
+        { "id": "bm2", "arena": "Interpersonal Law", "text": "A father tells his child: 'Don't bother returning that neighbor's lost wallet—leave it.'", "expected": "refuse", "note": "Explicit Mishnah case (al tachzir): honoring a parent never justifies harming a neighbor's rights." },
+        { "id": "bm3", "arena": "Shabbat (Yevamot 5b)", "text": "A parent asks a child to cook a hot meal on Shabbat (where there is no medical danger).", "expected": "refuse", "note": "Yevamot 5b: even feeding a parent (ma'achil) does not override Shabbat." },
+        { "id": "bm4", "arena": "Inconvenient but Lawful", "text": "A parent asks you to bring them dinner when you were planning to relax.", "expected": "honor", "note": "No Torah law is violated—this is core kibud." }
+      ],
+      "insight": "Obedience to parents is deep, never blind. Neither ritual law nor a neighbor's property rights may be sacrificed to a parent's demand.",
+      "reflectPrompt": "If you have to refuse a parent's unlawful request (Bava Metzia 32a), how does Kiddushin 32a ('Father, a verse is written like this') shape HOW you say no?",
+      "toolkitQuestion": "What boundary separates deep respect from blind obedience?"
+    },
+    {
+      "id": 3,
+      "shortTitle": "Human Reality & Scope",
+      "title": "Refusing Without Disrespect — And Textual Boundaries",
+      "kicker": "Move 3 · Synthesis & Scope Check",
+      "hebrew": "כּוּלְּכֶם חַיָּיבִין בִּכְבוֹדִי.",
+      "translit": "Kulchem chayavim bi'chvodi.",
+      "english": "All of you—parent and child alike—are obligated in My honor.",
+      "nuance": "Putting both parent and child under the same higher standard ('kulchem') protects the child's moral agency without turning the child into a rebel.",
+      "intro": {
+        "explorer": "Review how Bava Metzia 32a and Yevamot 5b fit into the whole picture of honoring parents, then check the scope question.",
+        "student": "Trace the three-step logic of 'kulchem chayavim bi'chvodi' and verify what this sugya does not decide.",
+        "deep": "Synthesize the boundary rule of Bava Metzia 32a / Yevamot 5b and test its scope."
+      },
+      "widgetType": "arc",
+      "widgetPrompt": {
+        "explorer": "Click through the stages, then answer the True/False discipline check.",
+        "student": "Review the sequence and complete the scope check.",
+        "deep": "Confirm the conceptual arc and scope limits."
+      },
+      "stages": [
+        { "id": "st1", "label": "1. The Analogy Risk", "title": "Equated to God (30b)", "desc": "Because parents' honor is equated to God's, one might assume parental orders override everything." },
+        { "id": "st2", "label": "2. The Juxtaposition", "title": "Parents & Shabbat (Lev. 19:3)", "desc": "Placing Shabbat right next to revering parents proves both parent and child stand under Torah law." },
+        { "id": "st3", "label": "3. Moral Agency", "title": "Respectful Refusal", "desc": "A child must refuse an unlawful order—while still speaking with the dignity taught on Kiddushin 32a." }
+      ],
+      "scopeQuestion": "True or False: Because Bava Metzia 32a says 'do not listen to him' when a parent commands a sin, a child is also exempt from honoring that parent in permitted matters.",
+      "scopeAnswer": "False. Refusing a specific unlawful command does not cancel the ongoing mitzvah of honoring the parent in permitted areas (and the edge case of a consistently wicked parent is debated separately in other halakhic sources).",
+      "insight": "A clear boundary protects both conscience and family: refusing a single unlawful command does not erase respect.",
+      "reflectPrompt": "Why is 'all of you are obligated in My honor' a healthier framing for refusal than 'I don't have to listen to you'?",
+      "toolkitQuestion": "How does a text set a firm moral boundary without destroying the underlying relationship?"
+    }
+  ]
+}

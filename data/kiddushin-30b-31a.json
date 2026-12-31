@@ -1,0 +1,329 @@
+{
+  "id": "kiddushin-30b-31a",
+  "ref": "Kiddushin 30b–31a",
+  "title": "Three Partners & Why the Torah Flips the Order",
+  "subtitle": "Kiddushin 30b–31a (Partners, Order & Competing Requests)",
+  "sefariaUrl": "https://www.sefaria.org/Kiddushin.30b",
+  "compiledAt": "2026-12-28",
+  "sourceText": {
+    "refLabel": "Talmud Bavli, Kiddushin 30b–31a",
+    "segments": [
+      {
+        "phraseKey": "equated-kibud",
+        "prefixHe": "תָּנוּ רַבָּנַן: ",
+        "he": "נֶאֱמַר: ״כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ״, וְנֶאֱמַר: ״כַּבֵּד אֶת ה׳ מֵהוֹנֶךָ״, הִשְׁוָה הַכָּתוּב כִּבּוּד אָב וָאֵם לִכְבוֹד הַמָּקוֹם."
+      },
+      {
+        "phraseKey": "striking-limit",
+        "he": "אֲבָל בְּהַכָּאָה וַדַּאי אִי אֶפְשָׁר."
+      },
+      {
+        "phraseKey": "three-partners",
+        "he": "שְׁלֹשָׁה שׁוּתָּפִין הֵן בָּאָדָם: הַקָּדוֹשׁ בָּרוּךְ הוּא, וְאָבִיו, וְאִמּוֹ.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "order-flip",
+        "he": "גָּלוּי וְיָדוּעַ לִפְנֵי מִי שֶׁאָמַר וְהָיָה הָעוֹלָם שֶׁבֵּן מְכַבֵּד אֶת אִמּוֹ יוֹתֵר מֵאָבִיו, מִפְּנֵי שֶׁמְּשַׁדַּלְתּוֹ בִּדְבָרִים, לְפִיכָךְ הִקְדִּים הַקָּדוֹשׁ בָּרוּךְ הוּא כִּיבּוּד אָב לְכִיבּוּד אֵם. וְגָלוּי וְיָדוּעַ לִפְנֵי מִי שֶׁאָמַר וְהָיָה הָעוֹלָם שֶׁהַבֵּן מִתְיָירֵא מֵאָבִיו יוֹתֵר מֵאִמּוֹ, מִפְּנֵי שֶׁמְּלַמְּדוֹ תּוֹרָה, לְפִיכָךְ הִקְדִּים הַקָּדוֹשׁ בָּרוּךְ הוּא מוֹרָא הָאֵם לְמוֹרָא הָאָב.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "water-conflict",
+        "he": "אַבָּא אוֹמֵר: ״הַשְׁקֵינִי מַיִם״ וְאִימָּא אוֹמֶרֶת: ״הַשְׁקֵינִי מַיִם״, אֵיזֶה מֵהֶם קוֹדֵם? אֲמַר לֵיהּ: הַנַּח כְּבוֹד אִמְּךָ וַעֲשֵׂה כְּבוֹד אָבִיךָ, שֶׁאַתָּה וְאִמְּךָ חַיָּיבִים בִּכְבוֹד אָבִיךָ.",
+        "lineBreakBefore": true
+      }
+    ],
+    "rashiLabel": "Rashi on Kiddushin 30b–31a",
+    "rashiSegments": [
+      {
+        "phraseKey": "rashi-meshadelto",
+        "he": "משדלתו - מפתה אותו"
+      },
+      {
+        "phraseKey": "rashi-divorced",
+        "he": "שבן אלמנה אתה - ולא צריך אתה למעשה אלא ללמוד באת ואני אומר לך שכבוד שניהם שוה עליך:"
+      }
+    ]
+  },
+  "phrases": {
+    "equated-kibud": {
+      "he": "הִשְׁוָה הַכָּתוּב כִּבּוּד אָב וָאֵם לִכְבוֹד הַמָּקוֹם.",
+      "translit": "Hishvah ha'katuv kibud av va'em li'chvod HaMakom.",
+      "literal": "Scripture equated the honoring of father and mother to the honor of the Omnipresent (HaMakom).",
+      "nuance": "HaMakom (הַמָּקוֹם) literally means 'The Place'—a rabbinic name for God as the one who encompasses the world. Equating parents' honor to HaMakom is not poetic flattery; the Gemara derives it from identical Hebrew verbs (כבד, ירא, קלל) used for both.",
+      "moveId": 1,
+      "moveName": "Move 1: Test Where an Analogy Stops"
+    },
+    "striking-limit": {
+      "he": "אֲבָל בְּהַכָּאָה וַדַּאי אִי אֶפְשָׁר.",
+      "translit": "Aval b'haka'ah vadai i efshar.",
+      "literal": "But regarding striking, certainly it is impossible.",
+      "nuance": "The Gemara itself marks the exact point where the parallel between parents and God breaks down: you cannot physically strike God. A disciplined analogy knows its own boundary.",
+      "moveId": 1,
+      "moveName": "Move 1: Test Where an Analogy Stops"
+    },
+    "three-partners": {
+      "he": "שְׁלֹשָׁה שׁוּתָּפִין הֵן בָּאָדָם: הַקָּדוֹשׁ בָּרוּךְ הוּא, וְאָבִיו, וְאִמּוֹ.",
+      "translit": "Shloshah shutafim hen ba'adam: HaKadosh Baruch Hu, v'aviv, v'imo.",
+      "literal": "There are three partners in a person: the Holy One, blessed be He, and one's father, and one's mother.",
+      "nuance": "Shutaf (שׁוּתָּף) is a legal/commercial term for a business partner with a real stake. Rashi notes the division of contribution (physical form from parents; soul, sight, hearing, speech from God).",
+      "moveId": 2,
+      "moveName": "Move 2: Question the Basis of the Law"
+    },
+    "order-flip": {
+      "he": "הִקְדִּים הַקָּדוֹשׁ בָּרוּךְ הוּא כִּיבּוּד אָב לְכִיבּוּד אֵם... הִקְדִּים הַקָּדוֹשׁ בָּרוּךְ הוּא מוֹרָא הָאֵם לְמוֹרָא הָאָב.",
+      "translit": "Hikdim HaKadosh Baruch Hu kibud av l'kibud em... hikdim mora ha'em l'mora ha'av.",
+      "literal": "The Holy One put honoring the father before honoring the mother... and put revering the mother before revering the father.",
+      "nuance": "Hikdim (הִקְדִּים) means 'placed first in word order,' not 'ranked higher in worth.' Rabbi reads the reversed word order as a deliberate counterweight to human inclination.",
+      "moveId": 3,
+      "moveName": "Move 3: Read Reversed Word Order"
+    },
+    "water-conflict": {
+      "he": "אַבָּא אוֹמֵר: ״הַשְׁקֵינִי מַיִם״ וְאִימָּא אוֹמֶרֶת: ״הַשְׁקֵינִי מַיִם״, אֵיזֶה מֵהֶם קוֹדֵם?",
+      "translit": "Abba omer: hashkeini mayim, v'Imma omeret: hashkeini mayim, eizeh mehem kodem?",
+      "literal": "Father says 'give me water to drink' and Mother says 'give me water to drink'—which of them comes first?",
+      "nuance": "Notice the verb kodem (קוֹדֵם, precedes in sequence/priority). The question arises only because both parents are equal in obligation—so a tie-breaker is needed when requests collide.",
+      "moveId": 5,
+      "moveName": "Move 5: Isolate What Breaks a Tie"
+    },
+    "rashi-meshadelto": {
+      "he": "משדלתו - מפתה אותו",
+      "translit": "Meshadelto — mefateh oto.",
+      "literal": "Persuades him — wins him over / coaxes him gently.",
+      "nuance": "English 'speaks soothingly' misses the active relational pull in meshadelto (winning a child over through warm persuasion).",
+      "moveId": 3,
+      "moveName": "Move 3: Read Reversed Word Order"
+    },
+    "rashi-divorced": {
+      "he": "שבן אלמנה אתה - ולא צריך אתה למעשה אלא ללמוד באת ואני אומר לך שכבוד שניהם שוה עליך:",
+      "translit": "She'ben almanah atah... she'kibud shneihem shaveh alecha.",
+      "literal": "You are a widow's son—you did not need this for a live case, you came to learn, and I tell you that the honor of both is equal upon you.",
+      "nuance": "Rashi explains why Rabbi Yehoshua's playful answer ('put water in a basin and cluck like chickens') actually encodes a legal ruling: once parents are divorced, neither parent takes precedence—their honor is equal.",
+      "moveId": 5,
+      "moveName": "Move 5: Isolate What Breaks a Tie"
+    }
+  },
+  "moves": [
+    {
+      "id": 1,
+      "shortTitle": "Test the Analogy",
+      "title": "Where Does Comparing Parents to God Hold — And Where Does It Stop?",
+      "kicker": "Move 1 · Testing Scope Across Cases",
+      "hebrew": "הִשְׁוָה הַכָּתוּב כִּבּוּד אָב וָאֵם לִכְבוֹד הַמָּקוֹם... אֲבָל בְּהַכָּאָה וַדַּאי אִי אֶפְשָׁר.",
+      "translit": "Hishvah ha'katuv kibud av va'em li'chvod HaMakom... aval b'haka'ah vadai i efshar.",
+      "english": "Scripture equated honoring, revering, and cursing parents to God—but regarding striking, certainly it is impossible.",
+      "nuance": "The Baraita lists three verbal parallels (honor, reverence, cursing) and then stops itself on the fourth (striking). Notice that even a sacred analogy has explicit limits.",
+      "intro": {
+        "explorer": "The Talmud compares how we treat our parents to how we treat God across four rules: honoring, revering, cursing, and striking. Does that comparison work for all four?",
+        "student": "Kiddushin 30b sets up a systematic parallel between duties to parents and duties to God—then abruptly stops on the fourth item. Test how each of the four fits the parallel.",
+        "deep": "Evaluate the four-part structural parallel in the Baraita (kibud, mora, kelalah, haka'ah) to see how the Gemara tests an analogy against every case rather than asserting it loosely."
+      },
+      "widgetType": "fit",
+      "widgetPrompt": {
+        "explorer": "Check whether each rule about parents can also apply to God.",
+        "student": "Test the Baraita's analogy across all four parent-child categories.",
+        "deep": "Evaluate where the textual parallel holds and where physical reality halts it."
+      },
+      "fitOptions": [
+        { "value": "holds", "label": "Parallel Holds" },
+        { "value": "breaks", "label": "Parallel Breaks" }
+      ],
+      "fitItems": [
+        {
+          "id": "f1",
+          "pair": "Honoring (Kibud)",
+          "he": "כַּבֵּד אֶת אָבִיךָ · כַּבֵּד אֶת ה׳",
+          "expected": "holds",
+          "note": "Parallel holds: the Torah uses the exact same verb (kabed) for honoring parents and honoring God with one's resources."
+        },
+        {
+          "id": "f2",
+          "pair": "Revering (Mora)",
+          "he": "אִישׁ אִמּוֹ וְאָבִיו תִּירָאוּ · אֶת ה׳ אֱלֹהֶיךָ תִּירָא",
+          "expected": "holds",
+          "note": "Parallel holds: both use the root y-r-a (reverence/awe)."
+        },
+        {
+          "id": "f3",
+          "pair": "Cursing (Kelalah)",
+          "he": "מְקַלֵּל אָבִיו וְאִמּוֹ · כִּי יְקַלֵּל אֱלֹהָיו",
+          "expected": "holds",
+          "note": "Parallel holds: speech can demean either a parent or God."
+        },
+        {
+          "id": "f4",
+          "pair": "Striking (Haka'ah)",
+          "he": "אֲבָל בְּהַכָּאָה וַדַּאי אִי אֶפְשָׁר",
+          "expected": "breaks",
+          "note": "Parallel breaks: physical striking is impossible toward God. The Baraita explicitly names the limit of its own comparison."
+        }
+      ],
+      "insight": "A rigorous Talmudic reader tests an analogy against every case—and explicitly notes where it stops. Saying 'honoring parents is like honoring God' does not erase the physical difference between human parents and God.",
+      "reflectPrompt": "Why is it important that the Gemara mentions 'striking' just to say the parallel cannot apply there, instead of simply leaving it out?",
+      "toolkitQuestion": "When a text draws a parallel between two domains, where does the comparison hold and where does it break?"
+    },
+    {
+      "id": 2,
+      "shortTitle": "Spot the Word Order",
+      "title": "Why Does Honor Put Father First, While Reverence Puts Mother First?",
+      "kicker": "Move 2 · Reading Structural Asymmetry",
+      "hebrew": "כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ · אִישׁ אִמּוֹ וְאָבִיו תִּירָאוּ",
+      "translit": "Kabed et avicha v'et imecha · Ish imo v'aviv tira'u",
+      "english": "Honor your father and your mother (Exod. 20:12) · Each person shall revere their mother and their father (Lev. 19:3).",
+      "nuance": "In casual English reading, 'father and mother' vs. 'mother and father' looks like stylistic variation. Rabbi treats the reversed word order as a deliberate diagnostic clue about human psychology.",
+      "intro": {
+        "explorer": "Two famous Torah verses talk about parents—but they switch the order! One says 'father and mother,' the other says 'mother and father.' Tap the two pairs below to see why Rabbi says that switch is no accident.",
+        "student": "Compare the word order in Exodus 20:12 (kibud) and Leviticus 19:3 (mora). Before assuming one parent matters more, ask what human tendency the Torah might be counterbalancing.",
+        "deep": "Examine Rabbi's psychological reading of the textual asymmetry between Exod. 20:12 and Lev. 19:3. Inspect both pairs to see how word order functions as a corrective."
+      },
+      "widgetType": "pairs",
+      "widgetPrompt": {
+        "explorer": "Tap both verses to see the natural habit each verse is balancing out.",
+        "student": "Inspect each pairing to compare natural inclination against Torah word order.",
+        "deep": "Examine the two verses side by side and notice Rabbi's explanatory mechanism."
+      },
+      "pairs": [
+        {
+          "id": "p1",
+          "num": "Exodus 20:12 (Kibud)",
+          "he": "כַּבֵּד אֶת אָבִיךָ וְאֶת אִמֶּךָ",
+          "en": "Father First in Honor",
+          "detail": "Rabbi observes that a child naturally honors their mother more because she wins them over with warm words (meshadelto b'devarim). Therefore, the Torah puts the father first in kibud—to strengthen the harder side."
+        },
+        {
+          "id": "p2",
+          "num": "Leviticus 19:3 (Mora)",
+          "he": "אִישׁ אִמּוֹ וְאָבִיו תִּירָאוּ",
+          "en": "Mother First in Reverence",
+          "detail": "Rabbi observes that a child naturally fears/reveres their father more because he teaches them Torah (melamdo Torah). Therefore, the Torah puts the mother first in mora—to counterbalance the natural tilt."
+        }
+      ],
+      "insight": "When two parallel verses flip their word order, do not dismiss it as random—and do not assume 'first' means 'more important.' Here, putting one parent first compensates for human nature so that both parents end up equal.",
+      "reflectPrompt": "Notice Rabbi's reasons ('wins over with words' vs. 'teaches Torah'). What happens to this insight in families where the parents' roles are reversed or shared?",
+      "toolkitQuestion": "When two parallel verses or clauses flip their order, what imbalance or assumption might the text be correcting?"
+    },
+    {
+      "id": 3,
+      "shortTitle": "Separate Natural vs. Commanded",
+      "title": "What Comes Naturally vs. What Needs a Commandment?",
+      "kicker": "Move 3 · Splitting Blended Motivations",
+      "hebrew": "שֶׁבֵּן מְכַבֵּד אֶת אִמּוֹ יוֹתֵר מֵאָבִיו... שֶׁהַבֵּן מִתְיָירֵא מֵאָבִיו יוֹתֵר מֵאִמּוֹ",
+      "translit": "She'ben mechabed et imo yoter me'aviv... she'ha'ben mityarei me'aviv yoter me'imo.",
+      "english": "A child naturally honors their mother more than their father... and naturally reveres their father more than their mother.",
+      "nuance": "Rabbi's opening phrase 'Galui v'yadua' (גָּלוּי וְיָדוּעַ, 'revealed and known') signals an observed psychological fact, not an ideal. The Torah designs law around how people actually behave, not how they wish they behaved.",
+      "intro": {
+        "explorer": "Some respectful things feel easy because we already want to do them. Other respectful things take real effort because they go against our habits. Sort these moments into 'Natural Pull' vs. 'Commanded Counterweight.'",
+        "student": "Rabbi separates what a child does effortlessly out of natural inclination from where the Torah has to step in and reinforce the weaker side. Test that distinction below.",
+        "deep": "Distinguish baseline psychological inclination from normative legal reinforcement across these everyday dynamics."
+      },
+      "widgetType": "splitter",
+      "widgetPrompt": {
+        "explorer": "Sort each case: is this following a natural habit, or pushing against a habit to keep balance?",
+        "student": "Separate natural inclination from deliberate normative counterbalance.",
+        "deep": "Classify each dynamic as baseline inclination or legal counterweight."
+      },
+      "splitScenario": "A child grows up with one parent who is warm and conversational and another parent who is strict and structured.",
+      "splitCategories": [
+        { "value": "natural", "label": "Natural Inclination" },
+        { "value": "counterweight", "label": "Commanded Counterweight" }
+      ],
+      "splitItems": [
+        { "id": "sp1", "text": "Readily doing favors for the warmer, more approachable parent", "expected": "natural", "note": "Natural inclination—just as Rabbi notes with kibud toward a mother who wins a child over with words." },
+        { "id": "sp2", "text": "Making sure not to interrupt or talk over the warmer, more casual parent", "expected": "counterweight", "note": "Commanded counterweight—where familiarity makes it easier to slip on mora (reverence)." },
+        { "id": "sp3", "text": "Automatically staying quiet and cautious around the stricter parent", "expected": "natural", "note": "Natural inclination—mirroring Rabbi's observation about mora toward a strict teacher-parent." },
+        { "id": "sp4", "text": "Going out of your way to show warm, attentive care to the stricter parent", "expected": "counterweight", "note": "Commanded counterweight—where distance makes active kibud harder without deliberate effort." }
+      ],
+      "insight": "A key Talmudic move is distinguishing what happens automatically from what requires a rule. Law often places extra weight precisely where human nature tends to under-deliver.",
+      "reflectPrompt": "Where in your own relationships does familiarity make reverence harder, or formality make warmth harder?",
+      "toolkitQuestion": "What part of this behavior happens by natural inclination, and where is the text adding a deliberate counterweight?"
+    },
+    {
+      "id": 4,
+      "shortTitle": "Question the Tie-Breaker",
+      "title": "Both Parents Ask for Water at the Same Moment — Who Goes First?",
+      "kicker": "Move 4 · Stress-Testing Equal Obligations",
+      "hebrew": "אַבָּא אוֹמֵר: ״הַשְׁקֵינִי מַיִם״ וְאִימָּא אוֹמֶרֶת: ״הַשְׁקֵינִי מַיִם״, אֵיזֶה מֵהֶם קוֹדֵם?",
+      "translit": "Abba omer: hashkeini mayim, v'Imma omeret: hashkeini mayim, eizeh mehem kodem?",
+      "english": "Father says 'give me water' and Mother says 'give me water'—which of them comes first?",
+      "nuance": "Notice Rabbi Eliezer's reason: not 'your father is worth more,' but 'you AND your mother are obligated in your father's honor' (שֶׁאַתָּה וְאִמְּךָ חַיָּיבִים בִּכְבוֹד אָבִיךָ). That makes the ruling depend on a specific legal condition—which the student immediately tests!",
+      "intro": {
+        "explorer": "If Mom and Dad are equal, what do you do if BOTH ask for a glass of water at the exact same second? Rabbi Eliezer says serve Dad first—and gives a specific reason. Look at what happens when the student changes ONE fact in the story.",
+        "student": "A widow's son asks Rabbi Eliezer and Rabbi Yehoshua who comes first when both parents ask for water simultaneously. Look closely at the reason given—and why the student immediately asks: 'What if she was divorced?'",
+        "deep": "Examine the ratio decidendi ('you and your mother are obligated in your father's honor') and watch how the questioner isolates that exact variable by asking 'nitgarshah mahu?'"
+      },
+      "widgetType": "choice",
+      "widgetPrompt": {
+        "explorer": "Why did the student immediately ask 'What if my parents are divorced?' right after hearing Rabbi Eliezer's answer?",
+        "student": "What is the student testing by asking 'nitgarshah mahu?' (What if she is divorced)?",
+        "deep": "What analytical move is the widow's son performing when he follows up with 'nitgarshah mahu?'"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "He was changing the subject to family law.",
+          "feedback": "Not at all—he is staying laser-focused on the exact reason the rabbi just gave."
+        },
+        {
+          "id": "b",
+          "text": "He noticed the tie-breaker depended on the mother's marital obligation to the father, so he removed that condition to see if the tie-breaker disappears.",
+          "good": true,
+          "feedback": "Exactly. If the only reason Father came first was that the married mother also owed him honor, then divorce removes that factor—and as Rashi explains, both parents become completely equal again."
+        },
+        {
+          "id": "c",
+          "text": "He thought a divorced mother no longer needed to be honored at all.",
+          "feedback": "The opposite—he was checking whether removing the marital tie restores full equality between mother and father."
+        }
+      ],
+      "insight": "Whenever a text gives a reason for a rule, test the reason by removing the condition it depends on. Here, removing the marital tie dissolves the tie-breaker and proves that the underlying obligation to mother and father is genuinely equal.",
+      "reflectPrompt": "Notice how Rabbi Yehoshua spots that the student is a widow's son asking a theoretical question ('put water in a basin and cluck like chickens'). Why does the Gemara preserve both the legal answer and the human moment?",
+      "toolkitQuestion": "When a text gives a reason for a ruling, what happens if you remove the exact condition that reason depends on?"
+    },
+    {
+      "id": 5,
+      "shortTitle": "Human Reality & Limits",
+      "title": "Partnership, Gratitude — And What This Passage Leaves Open",
+      "kicker": "Move 5 · Stepping Back with Discipline",
+      "hebrew": "בִּזְמַן שֶׁאָדָם מְכַבֵּד אֶת אָבִיו וְאֶת אִמּוֹ אָמַר הַקָּדוֹשׁ בָּרוּךְ הוּא: מַעֲלֶה אֲנִי עֲלֵיהֶם כְּאִילּוּ דַּרְתִּי בֵּינֵיהֶם, וְכִבְּדוּנִי.",
+      "translit": "Bi'zman she'adam mechabed et aviv v'et imo... ma'aleh ani aleihem ke'ilu darti beineihem v'kibduni.",
+      "english": "When a person honors their father and mother, God says: I credit them as if I dwelled among them and they honored Me.",
+      "nuance": "Ke'ilu (כְּאִילּוּ, 'as if') is a precision marker in rabbinic Hebrew: honoring parents is credited as honoring God, without claiming parents literally are divine.",
+      "intro": {
+        "explorer": "Step back and look at the big picture of Kiddushin 30b–31a: parents and God are 'three partners' in bringing a person into the world. Toggle the stages below, then do a quick scope check.",
+        "student": "This section grounds kibud and mora in the concept of three partners and balanced equality between mother and father—while leaving practical limits for later sugyot.",
+        "deep": "Synthesize the theological and psychological framing of 30b–31a, then demarcate what questions this section does not yet answer."
+      },
+      "widgetType": "arc",
+      "widgetPrompt": {
+        "explorer": "Explore the three ideas in this section, then answer the True/False discipline check.",
+        "student": "Trace the arc from three partners to equal honor, then test textual scope.",
+        "deep": "Review the conceptual sequence of 30b–31a and verify its scope boundary."
+      },
+      "stages": [
+        {
+          "id": "st1",
+          "label": "1. Three Partners",
+          "title": "Shared Origin",
+          "desc": "No person is self-made. Parents and God are partners in creating a human life, which is why honoring parents echoes honoring God."
+        },
+        {
+          "id": "st2",
+          "label": "2. Counterbalancing Nature",
+          "title": "Equal Worth, Uneven Habits",
+          "desc": "Because children naturally tilt toward honoring one parent and fearing the other, the Torah reverses word order across Exodus and Leviticus to restore balance."
+        },
+        {
+          "id": "st3",
+          "label": "3. Real-World Collisions",
+          "title": "When Both Ask at Once",
+          "desc": "Even equal obligations can collide in real time. The Gemara tests tie-breakers carefully—and drops the tie-breaker when its underlying condition disappears."
+        }
+      ],
+      "scopeQuestion": "True or False: Kiddushin 30b–31a tells us the exact observable actions that count as mora and kibud and whose money pays for them.",
+      "scopeAnswer": "False. Those practical definitions ('eizehu mora v'eizehu kibud') and resource questions ('mi shel mi') are not answered here—they wait for Kiddushin 31b–32a. This passage establishes the framework of partnership and equal balance.",
+      "insight": "Each sugya carries its own job. Kiddushin 30b–31a establishes why parent-honor carries weight and how the Torah balances mother and father—setting the stage for the practical limits and definitions on 31a–32a.",
+      "reflectPrompt": "Which question from Kiddushin 30b–31a feels most alive to you right now?",
+      "toolkitQuestion": "What foundational framework does this passage establish—and which practical questions does it leave for later passages?"
+    }
+  ]
+}

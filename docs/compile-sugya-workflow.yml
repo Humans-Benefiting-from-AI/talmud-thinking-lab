@@ -1,0 +1,68 @@
+name: Compile Talmud Sugya
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: 'Talmud reference (e.g., "Bava Metzia 2a" or "Berakhot 2a")'
+        required: true
+        type: string
+      sugya:
+        description: '1-based sugya index on the daf'
+        required: false
+        default: '1'
+        type: string
+      provider:
+        description: 'AI provider (auto uses whichever secret is configured)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - gemini
+          - claude
+          - openai
+      focus:
+        description: 'Optional topic or phrase to focus on'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run Mode 1 Sugya Compiler
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          ARGS=("${{ inputs.ref }}" "--provider" "${{ inputs.provider }}" "--sugya" "${{ inputs.sugya }}")
+          if [ -n "${{ inputs.focus }}" ]; then
+            ARGS+=("--focus" "${{ inputs.focus }}")
+          fi
+          python3 compile_sugya.py "${ARGS[@]}"
+
+      - name: Commit compiled sugya JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Compile sugya: ${{ inputs.ref }}"
+            git push
+          fi

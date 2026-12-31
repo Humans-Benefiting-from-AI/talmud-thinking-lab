@@ -1,0 +1,215 @@
+{
+  "id": "sanhedrin-84b",
+  "ref": "Sanhedrin 84b",
+  "title": "Boundaries of Harm & Medical Care for a Parent",
+  "subtitle": "Sanhedrin 84b (Striking vs. Healing a Parent)",
+  "sefariaUrl": "https://www.sefaria.org/Sanhedrin.84b",
+  "compiledAt": "2026-12-28",
+  "sourceText": {
+    "refLabel": "Talmud Bavli, Sanhedrin 84b",
+    "segments": [
+      {
+        "phraseKey": "mishnah-sanh",
+        "prefixHe": "מַתְנִי׳: ",
+        "he": "אֵלּוּ הֵן הַנֶּחְנָקִין – הַמַּכֶּה אָבִיו וְאִמּוֹ..."
+      },
+      {
+        "phraseKey": "chaburah",
+        "he": "הַמַּכֶּה אָבִיו וְאִמּוֹ אֵינוֹ חַיָּיב עַד שֶׁיַּעֲשֶׂה בָּהֶן חַבּוּרָה!",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "medical-q",
+        "he": "דְּאִיבַּעְיָא לְהוּ: בֵּן מַהוּ שֶׁיַּקִּיז דָּם לְאָבִיו? רַב מַתְנָא אָמַר: ״וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ״. רַב דִּימִי בַּר חִינָּנָא אָמַר: מַכֵּה אָדָם וּמַכֵּה בְהֵמָה, מָה מַכֵּה בְהֵמָה לִרְפוּאָה – פָּטוּר, אַף מַכֵּה אָדָם לִרְפוּאָה – פָּטוּר.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "rav-splinter",
+        "he": "רַב לָא שָׁבֵיק לִבְרֵיהּ לְמִישְׁקַל לֵיהּ סִילְוָא. מָר בְּרֵיהּ דְּרָבִינָא לָא שָׁבֵיק לִבְרֵיהּ לְמִיפְתַּח לֵיהּ כְּוָותָא, דִּילְמָא חָבֵיל וְהָוְיָא לֵיהּ שִׁגְגַת אִיסּוּר.",
+        "lineBreakBefore": true
+      },
+      {
+        "phraseKey": "other-vs-son",
+        "he": "אִי הָכִי, אַחֵר נָמֵי? אַחֵר – שִׁיגְגַת לָאו, בְּנוֹ – שִׁגְגַת חֶנֶק."
+      }
+    ],
+    "rashiLabel": "Rashi on Sanhedrin 84b",
+    "rashiSegments": [
+      {
+        "phraseKey": "rashi-love",
+        "he": "ואהבת לרעך כמוך - לא הוזהרו ישראל מלעשות לחבריהם אלא דבר שאינו חפץ לעשות לעצמו:"
+      },
+      {
+        "phraseKey": "rashi-splinter",
+        "he": "סילוא - קוץ ישב לו בבשרו: למפתח ליה כוותא - כויה להוציא ליחה ממנה:"
+      }
+    ]
+  },
+  "phrases": {
+    "mishnah-sanh": {
+      "he": "הַמַּכֶּה אָבִיו וְאִמּוֹ",
+      "translit": "Ha'makeh aviv v'imo.",
+      "literal": "One who strikes his father or his mother.",
+      "nuance": "The Torah imposes the severest capital boundary on wounding a parent—raising an immediate practical puzzle: what about medical procedures that intentionally break skin to heal?",
+      "moveId": 1,
+      "moveName": "Move 1: Harm vs. Healing"
+    },
+    "chaburah": {
+      "he": "אֵינוֹ חַיָּיב עַד שֶׁיַּעֲשֶׂה בָּהֶן חַבּוּרָה",
+      "translit": "Eino chayav ad she'ya'aseh bahen chaburah.",
+      "literal": "Not liable [to capital punishment] unless he makes a wound/bruise (chaburah) on them.",
+      "nuance": "Chaburah (חַבּוּרָה) means drawing blood or causing a subcutaneous bruise—which is why even gentle medical acts like drawing blood or pulling a splinter fall under scrutiny!",
+      "moveId": 1,
+      "moveName": "Move 1: Harm vs. Healing"
+    },
+    "medical-q": {
+      "he": "בֵּן מַהוּ שֶׁיַּקִּיז דָּם לְאָבִיו? רַב מַתְנָא אָמַר: ״וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ״.",
+      "translit": "Ben mahu she'yakiz dam l'aviv? Rav Matna amar: 'v'ahavta l'rei'acha kamocha.'",
+      "literal": "May a son let blood (perform a medical procedure) for his father? Rav Matna said: 'Love your neighbor as yourself.'",
+      "nuance": "Rashi explains Rav Matna's brilliant move: the prohibition on wounding applies only to what a person would NOT want done to themselves—and everyone wants skilled medical care!",
+      "moveId": 1,
+      "moveName": "Move 1: Harm vs. Healing"
+    },
+    "rav-splinter": {
+      "he": "רַב לָא שָׁבֵיק לִבְרֵיהּ לְמִישְׁקַל לֵיהּ סִילְוָא... דִּילְמָא חָבֵיל וְהָוְיָא לֵיהּ שִׁגְגַת אִיסּוּר.",
+      "translit": "Rav lo shavik li'vrei l'mishkal lei silva... dilma chaveil v'havya lei shigegat isur.",
+      "literal": "Rav would not let his son pull out a splinter for him... lest he accidentally make a wound and commit an inadvertent transgression.",
+      "nuance": "Notice Rav and Mar bar Ravina do not argue that medical healing is forbidden in principle; they worry about accidental excess wounding (dilma chaveil) when someone else is available to do it!",
+      "moveId": 2,
+      "moveName": "Move 2: Separate Principle from Risk"
+    },
+    "other-vs-son": {
+      "he": "אַחֵר – שִׁיגְגַת לָאו, בְּנוֹ – שִׁגְגַת חֶנֶק.",
+      "translit": "Acher — shigegat lav; bno — shigegat chenek.",
+      "literal": "Another person risks an inadvertent ordinary prohibition; his son risks an inadvertent capital prohibition.",
+      "nuance": "Same physical slip of the hand, vastly different legal weight—which is why a child-physician lets another doctor perform invasive care on a parent when another doctor is available.",
+      "moveId": 2,
+      "moveName": "Move 2: Separate Principle from Risk"
+    },
+    "rashi-love": {
+      "he": "ואהבת לרעך כמוך - לא הוזהרו ישראל מלעשות לחבריהם אלא דבר שאינו חפץ לעשות לעצמו:",
+      "translit": "Lo huzharu Yisrael... ela davar she'eino chafetz la'asot l'atzmo.",
+      "literal": "Israel was only warned against doing to others what one does not want done to oneself.",
+      "nuance": "Rashi defines the boundary between battery and medicine through consent and benefit: what you would want for yourself is healing, not assault.",
+      "moveId": 1,
+      "moveName": "Move 1: Harm vs. Healing"
+    },
+    "rashi-splinter": {
+      "he": "סילוא - קוץ ישב לו בבשרו: למפתח ליה כוותא - כויה להוציא ליחה ממנה:",
+      "translit": "Silva — kotz yashav lo b'vesaro; l'miftach lei kavta — keviyah l'hotzi leichah mimenah.",
+      "literal": "Silva: a thorn lodged in his flesh; kavta: lancing a boil/abscess to drain fluid.",
+      "nuance": "Rashi makes the cases completely everyday—a splinter or a boil—showing how finely tuned the boundary of physical respect for a parent is.",
+      "moveId": 2,
+      "moveName": "Move 2: Separate Principle from Risk"
+    }
+  },
+  "moves": [
+    {
+      "id": 1,
+      "shortTitle": "Harm vs. Healing",
+      "title": "Drawing Blood to Harm vs. Drawing Blood to Heal",
+      "kicker": "Move 1 · Splitting Identical Physical Acts",
+      "hebrew": "בֵּן מַהוּ שֶׁיַּקִּיז דָּם לְאָבִיו? רַב מַתְנָא אָמַר: ״וְאָהַבְתָּ לְרֵעֲךָ כָּמוֹךָ״. רַב דִּימִי אָמַר... מָה מַכֵּה בְהֵמָה לִרְפוּאָה – פָּטוּר, אַף מַכֵּה אָדָם לִרְפוּאָה – פָּטוּר.",
+      "translit": "Ben mahu she'yakiz dam l'aviv? Rav Matna: 'v'ahavta l'rei'acha kamocha.' Rav Dimi: l'refu'ah patur.",
+      "english": "May a son perform a medical bloodletting for his father? Rav Matna permits it from 'Love your neighbor as yourself'; Rav Dimi permits it from the exemption for healing.",
+      "nuance": "Both sages agree on the outcome (healing is NOT striking), yet they arrive there via two completely different legal methods—one ethical ('love your neighbor as yourself'), one textual (comparing wounding a person to wounding an animal).",
+      "intro": {
+        "explorer": "Striking a parent and drawing blood is one of the gravest sins in the Torah. So what if a child is a doctor or nurse and needs to give their parent an injection or pull out a splinter? Two rabbis explain why healing is totally different from harming.",
+        "student": "Sanhedrin 84b asks whether a child may perform an invasive medical act on a parent. Notice how Rav Matna and Rav Dimi separate two physically identical acts—breaking skin—by purpose and benefit.",
+        "deep": "Compare Rav Matna's ethical derivation ('v'ahavta l'rei'acha kamocha') with Rav Dimi's textual hekesh ('makeh adam u'makeh behemah') for permitting medical intervention."
+      },
+      "widgetType": "choice",
+      "widgetPrompt": {
+        "explorer": "How does Rashi explain Rav Matna's proof from 'Love your neighbor as yourself'?",
+        "student": "Why does 'Love your neighbor as yourself' answer whether a child may draw blood medically for a parent?",
+        "deep": "What conceptual criterion does Rav Matna (via Rashi) use to distinguish medical wounding from prohibited assault?"
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Because love means a child can ignore all boundaries with a parent.",
+          "feedback": "No—the Gemara immediately adds strict caution about avoiding accidental injury."
+        },
+        {
+          "id": "b",
+          "text": "Because the prohibition on wounding only bans doing what a person would NOT want done to themselves—whereas medical healing is something a person wants for their own body.",
+          "good": true,
+          "feedback": "Exactly. Physical contact that breaks skin cannot be judged purely mechanically; therapeutic intent and the parent's own benefit transform the legal category."
+        },
+        {
+          "id": "c",
+          "text": "Because only non-family doctors are allowed to practice medicine.",
+          "feedback": "The opposite—Rav Matna permits a child to heal a parent in principle, and only afterward do Rav and Mar bar Ravina add a precaution when others are available."
+        }
+      ],
+      "insight": "Two physically identical actions (breaking skin) belong to opposite legal worlds when one is assault and the other is healing.",
+      "reflectPrompt": "Why do you think the Gemara offers BOTH an ethical argument (Rav Matna) and a technical textual argument (Rav Dimi) for the same conclusion?",
+      "toolkitQuestion": "When two actions look physically identical, what criterion separates them into opposite categories?"
+    },
+    {
+      "id": 2,
+      "shortTitle": "Principle vs. Practical Precaution",
+      "title": "Permitted in Principle — Yet Rav Would Not Let His Son Pull a Splinter",
+      "kicker": "Move 2 · Separating Law from Risk Management",
+      "hebrew": "רַב לָא שָׁבֵיק לִבְרֵיהּ לְמִישְׁקַל לֵיהּ סִילְוָא... אַחֵר – שִׁיגְגַת לָאו, בְּנוֹ – שִׁגְגַת חֶנֶק.",
+      "translit": "Rav lo shavik li'vrei l'mishkal lei silva... acher — shigegat lav; bno — shigegat chenek.",
+      "english": "Rav would not let his son remove a splinter... Why not a stranger too? A stranger risks an inadvertent ordinary prohibition; a son risks an inadvertent capital prohibition.",
+      "nuance": "Look at the precision of the risk calculus: if a procedure might accidentally draw extra blood, and someone else is available, let the other person do it—because the stakes of an error are far higher for a child. Yet if NO one else is available (as later halakhah codifies), the child heals the parent immediately!",
+      "intro": {
+        "explorer": "Even though healing a parent is allowed, Rav wouldn't let his own son pull a splinter out of his hand! Sort these four medical situations to see the smart safety rule the Talmud builds.",
+        "student": "Sanhedrin 84b distinguishes 'permitted in principle' from 'avoiding unnecessary risk when another caregiver is available.' Sort each scenario below.",
+        "deep": "Apply the risk asymmetry ('shigegat lav' vs. 'shigegat chenek') across four medical care scenarios."
+      },
+      "widgetType": "sorter",
+      "widgetPrompt": {
+        "explorer": "Sort each medical situation: Should another person handle it if available (Precaution), or should the child step in directly (Child Acts)?",
+        "student": "Apply Sanhedrin 84b's principle and precaution across these four cases.",
+        "deep": "Classify each clinical scenario per Sanhedrin 84b and its halakhic codification."
+      },
+      "buckets": [
+        { "value": "other", "label": "Let Another Caregiver Do It (Precaution)" },
+        { "value": "child", "label": "Child Steps In Directly" }
+      ],
+      "scenarios": [
+        { "id": "md1", "arena": "Routine + Others Available", "text": "A parent has a deep splinter or needs a routine blood draw, and a nurse or another doctor is right there.", "expected": "other", "note": "Matches Rav and Mar bar Ravina: avoid unnecessary risk of accidental wounding when another skilled person is available." },
+        { "id": "md2", "arena": "Emergency / Only Child Available", "text": "A parent needs urgent medical care (like an injection or wound care) and the child-doctor is the only qualified person present.", "expected": "child", "note": "Child acts immediately: healing is permitted by Rav Matna and Rav Dimi, and saving/relieving pain overrides precaution." },
+        { "id": "md3", "arena": "Non-Invasive Care", "text": "Handing a parent medication, bandaging without breaking skin, or helping them walk.", "expected": "child", "note": "No risk of chaburah (wounding)—core kibud." },
+        { "id": "md4", "arena": "Elective Invasive Procedure", "text": "An elective surgery where equally skilled non-family surgeons are available.", "expected": "other", "note": "Both halakhah (Sanhedrin 84b) and modern medical ethics favor letting another qualified surgeon operate on one's own parent." }
+      ],
+      "insight": "Remarkably, Sanhedrin 84b anticipates modern medical ethics: even when a child-physician is legally permitted to treat a parent, emotional and legal stakes make it wiser to let another qualified clinician perform invasive care whenever one is available.",
+      "reflectPrompt": "Notice how Sanhedrin 84b echoes Isi ben Yehudah's rule from Kiddushin 32a ('when others are available'). How does availability of others reshape tough decisions?",
+      "toolkitQuestion": "When something is permitted in principle, what practical risk still justifies choosing an alternative when one is available?"
+    },
+    {
+      "id": 3,
+      "shortTitle": "Human Reality & Scope",
+      "title": "Physical Reverence and Healing",
+      "kicker": "Move 3 · Synthesis & Scope Check",
+      "hebrew": "מָה מַכֵּה בְהֵמָה לִרְפוּאָה – פָּטוּר, אַף מַכֵּה אָדָם לִרְפוּאָה – פָּטוּר.",
+      "translit": "Mah makeh behemah l'refu'ah patur, af makeh adam l'refu'ah patur.",
+      "english": "Just as wounding an animal for healing is exempt, wounding a parent for healing is exempt.",
+      "nuance": "Even at the harshest legal boundary (capital punishment for wounding a parent), the Talmud builds a humane path for medical care.",
+      "intro": {
+        "explorer": "Review the three steps of Sanhedrin 84b and complete the scope discipline check.",
+        "student": "Trace the movement from strict prohibition to medical exemption to practical precaution.",
+        "deep": "Synthesize Sanhedrin 84b and confirm what it does not prohibit."
+      },
+      "widgetType": "arc",
+      "widgetPrompt": {
+        "explorer": "Click through the three stages, then answer the True/False check.",
+        "student": "Review the progression and verify the scope boundary.",
+        "deep": "Confirm the conceptual arc and halakhic limit."
+      },
+      "stages": [
+        { "id": "st1", "label": "1. The Red Line", "title": "Never Wounding a Parent", "desc": "Causing a wound (chaburah) to a parent carries the gravest boundary in Torah law." },
+        { "id": "st2", "label": "2. The Medical Carve-Out", "title": "Healing Is Not Assault", "desc": "Rav Matna and Rav Dimi separate therapeutic care from harm." },
+        { "id": "st3", "label": "3. Wise Precaution", "title": "Let Others Do Invasive Care When Available", "desc": "Rav and Mar bar Ravina add a practical safeguard when another caregiver can step in." }
+      ],
+      "scopeQuestion": "True or False: Sanhedrin 84b forbids a child who is a doctor from ever performing a life-saving procedure on their parent.",
+      "scopeAnswer": "False. Both Rav Matna and Rav Dimi permit medical care for a parent; Rav's precaution applies to avoiding unnecessary accidental wounding when someone else can perform the procedure.",
+      "insight": "Sound legal thinking holds both the red line (never harm a parent) and the human need (always ensure healing) without collapsing one into the other.",
+      "reflectPrompt": "What surprised you most about seeing the Talmud debate removing a splinter from a parent's hand?",
+      "toolkitQuestion": "How does the text protect a strict red line without blocking genuine care or emergencies?"
+    }
+  ]
+}
